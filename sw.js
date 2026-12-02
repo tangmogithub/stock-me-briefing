@@ -1,4 +1,4 @@
-const CACHE_NAME = "stock-me-pwa-v1";
+const CACHE_NAME = "stock-me-pwa-v2";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
@@ -24,7 +24,7 @@ self.addEventListener("activate", (event) => {
   self.clients.claim();
 });
 
-// Network-first so the morning 06:00 AM briefing is always fresh; fallback to cache offline.
+// Network-first so the morning 06:00 AM data JSON and app shell are always fresh; fallback to cache offline.
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
   event.respondWith(

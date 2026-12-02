@@ -1,0 +1,2600 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2026-12-01-002",
+  "market_asof_date": "2026-12-01",
+  "candidates": [
+    {
+      "ticker": "VRT",
+      "company": "Vertiv Holdings Co",
+      "sector": "Industrials",
+      "industry": "Electrical Components & Equipment",
+      "cik": "0001674101",
+      "status": "C",
+      "price_usd": 202.65,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": 7.94,
+      "five_day_return_pct": 8.81,
+      "twenty_day_return_pct": -9.58,
+      "rel_return_5d_vs_spy_pct": 6.48,
+      "vol_ratio_20d": 0.78,
+      "pct_from_52w_high": -46.08,
+      "triggers": [
+        "52W drawdown -46.08% (<= -25%)"
+      ],
+      "discovery_lanes": [
+        "1. Valuation Compression"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [],
+      "evidence_urls": [],
+      "sec_fundamentals_snapshot": {
+        "revenue": {
+          "value": 10236600000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
+          "form": "10-Q",
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "operating_income": {
+          "value": 2061800000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
+          "form": "10-Q",
+          "tag": "OperatingIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "net_income": {
+          "value": 1652400000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
+          "form": "10-Q",
+          "tag": "NetIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cfo": {
+          "value": 2660600000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
+          "form": "10-Q",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "capex": {
+          "value": 425000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
+          "form": "10-Q",
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cash": {
+          "value": 3512900000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
+          "form": "10-Q",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "stale": false
+        },
+        "long_term_debt": {
+          "value": 2925100000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
+          "form": "10-Q",
+          "tag": "LongTermDebtNoncurrent",
+          "stale": false
+        },
+        "sbc": {
+          "value": 50500000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
+          "form": "10-Q",
+          "tag": "ShareBasedCompensation",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "fcf": {
+          "value": 2235600000,
+          "start_date": "2026-01-01",
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "fcf_after_sbc": {
+          "value": 2185100000,
+          "start_date": "2026-01-01",
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "net_debt": {
+          "value": -587800000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
+          "form": "10-Q",
+          "stale": false
+        }
+      },
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "GREEN",
+        "traffic_light_label_th": "🟢 น่าเจาะลึก (พื้นฐานแกร่ง)",
+        "quality_score": 97,
+        "priority_rank_score": 105.62,
+        "metrics": {
+          "operating_margin_pct": 20.14,
+          "cash_conversion_ratio": 1.61,
+          "fcf_margin_pct": 21.84,
+          "sbc_pct_of_fcf": 2.26,
+          "net_debt_usd": -587800000.0,
+          "net_debt_to_cfo_annualized": -0.17,
+          "capex_pct_of_cfo": 15.97,
+          "data_freshness": "fresh"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "pass",
+            "detail_th": "CFO/Net Income = 1.61x (>= 0.80x) กำไรแปลงเป็นเงินสดได้ดี"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "pass",
+            "detail_th": "True FCF เป็นบวกแข็งแรง ($2.19B) และ SBC เพียง 2.3% ของ FCF"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "pass",
+            "detail_th": "เงินสดมากกว่าหนี้ระยะยาว (Net Cash $587.8M) งบดุลปลอดภัยสูง"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "pass",
+            "detail_th": "Operating Margin แข็งแรงที่ 20.1% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "pass",
+            "detail_th": "ข้อมูลงบ SEC ครบถ้วนและสดใหม่ (งวดล่าสุด 2026-09-30)"
+          }
+        ],
+        "strengths_th": [
+          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.61x)",
+          "สร้าง True FCF หลังหัก SBC ได้จริง ($2.19B)",
+          "งบดุลแกร่ง มีเงินสดสุทธิ ($587.8M)",
+          "Operating Margin แข็งแรง (20.1%)"
+        ],
+        "red_flags_th": [],
+        "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า"
+      }
+    },
+    {
+      "ticker": "NFLX",
+      "company": "Netflix, Inc.",
+      "sector": "Communication Services",
+      "industry": "Movies & Entertainment",
+      "cik": "0001065280",
+      "status": "C",
+      "price_usd": 61.02,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": -0.91,
+      "five_day_return_pct": 5.03,
+      "twenty_day_return_pct": -2.12,
+      "rel_return_5d_vs_spy_pct": 2.71,
+      "vol_ratio_20d": 0.83,
+      "pct_from_52w_high": -44.2,
+      "triggers": [
+        "52W drawdown -44.20% (<= -25%)"
+      ],
+      "discovery_lanes": [
+        "1. Valuation Compression"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [],
+      "evidence_urls": [],
+      "sec_fundamentals_snapshot": {
+        "revenue": {
+          "value": 37683871000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "tag": "Revenues",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "operating_income": {
+          "value": 12608207000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "tag": "OperatingIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "net_income": {
+          "value": 12348132000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "tag": "NetIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cfo": {
+          "value": 10196296000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "capex": {
+          "value": 693540000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cash": {
+          "value": 8194275000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "stale": false
+        },
+        "long_term_debt": {
+          "value": 12657598000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "tag": "LongTermDebtNoncurrent",
+          "stale": false
+        },
+        "sbc": {
+          "value": 405440000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "tag": "ShareBasedCompensation",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "fcf": {
+          "value": 9502756000,
+          "start_date": "2026-01-01",
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "fcf_after_sbc": {
+          "value": 9097316000,
+          "start_date": "2026-01-01",
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "net_debt": {
+          "value": 4463323000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "stale": false
+        }
+      },
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "GREEN",
+        "traffic_light_label_th": "🟢 น่าเจาะลึก (พื้นฐานแกร่ง)",
+        "quality_score": 91,
+        "priority_rank_score": 103.35,
+        "metrics": {
+          "operating_margin_pct": 33.46,
+          "cash_conversion_ratio": 0.83,
+          "fcf_margin_pct": 25.22,
+          "sbc_pct_of_fcf": 4.27,
+          "net_debt_usd": 4463323000.0,
+          "net_debt_to_cfo_annualized": 0.33,
+          "capex_pct_of_cfo": 6.8,
+          "data_freshness": "fresh"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "pass",
+            "detail_th": "CFO/Net Income = 0.83x (>= 0.80x) กำไรแปลงเป็นเงินสดได้ดี"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "pass",
+            "detail_th": "True FCF เป็นบวกแข็งแรง ($9.10B) และ SBC เพียง 4.3% ของ FCF"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "pass",
+            "detail_th": "หนี้สุทธิ $4.46B (0.33x ของ CFO ต่อปี <= 3.0x) อยู่ในระดับคุมได้"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "pass",
+            "detail_th": "Operating Margin แข็งแรงที่ 33.5% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "pass",
+            "detail_th": "ข้อมูลงบ SEC ครบถ้วนและสดใหม่ (งวดล่าสุด 2026-09-30)"
+          }
+        ],
+        "strengths_th": [
+          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 0.83x)",
+          "สร้าง True FCF หลังหัก SBC ได้จริง ($9.10B)",
+          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.33x)",
+          "Operating Margin แข็งแรง (33.5%)"
+        ],
+        "red_flags_th": [],
+        "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า"
+      }
+    },
+    {
+      "ticker": "ADBE",
+      "company": "Adobe Inc.",
+      "sector": "Information Technology",
+      "industry": "Application Software",
+      "cik": "0000796343",
+      "status": "C",
+      "price_usd": 223.14,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": -1.45,
+      "five_day_return_pct": -0.38,
+      "twenty_day_return_pct": -11.27,
+      "rel_return_5d_vs_spy_pct": -2.7,
+      "vol_ratio_20d": 0.88,
+      "pct_from_52w_high": -37.59,
+      "triggers": [
+        "52W drawdown -37.59% (<= -25%)"
+      ],
+      "discovery_lanes": [
+        "1. Valuation Compression"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [],
+      "evidence_urls": [],
+      "sec_fundamentals_snapshot": {
+        "revenue": {
+          "value": 19776000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "Revenues",
+          "stale": false,
+          "start_date": "2025-11-29",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "operating_income": {
+          "value": 7010000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "OperatingIncomeLoss",
+          "stale": false,
+          "start_date": "2025-11-29",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "net_income": {
+          "value": 5428000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "NetIncomeLoss",
+          "stale": false,
+          "start_date": "2025-11-29",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cfo": {
+          "value": 7646000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "stale": false,
+          "start_date": "2025-11-29",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "capex": {
+          "value": 180000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "stale": false,
+          "start_date": "2025-11-29",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cash": {
+          "value": 4359000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "stale": false
+        },
+        "long_term_debt": {
+          "value": 4766000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "LongTermDebt",
+          "stale": false
+        },
+        "sbc": {
+          "value": 1582000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "ShareBasedCompensation",
+          "stale": false,
+          "start_date": "2025-11-29",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "fcf": {
+          "value": 7466000000,
+          "start_date": "2025-11-29",
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "fcf_after_sbc": {
+          "value": 5884000000,
+          "start_date": "2025-11-29",
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "net_debt": {
+          "value": 407000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "stale": false
+        }
+      },
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "GREEN",
+        "traffic_light_label_th": "🟢 น่าเจาะลึก (พื้นฐานแกร่ง)",
+        "quality_score": 93,
+        "priority_rank_score": 102.3,
+        "metrics": {
+          "operating_margin_pct": 35.45,
+          "cash_conversion_ratio": 1.41,
+          "fcf_margin_pct": 37.75,
+          "sbc_pct_of_fcf": 21.19,
+          "net_debt_usd": 407000000.0,
+          "net_debt_to_cfo_annualized": 0.04,
+          "capex_pct_of_cfo": 2.35,
+          "data_freshness": "fresh"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "pass",
+            "detail_th": "CFO/Net Income = 1.41x (>= 0.80x) กำไรแปลงเป็นเงินสดได้ดี"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "pass",
+            "detail_th": "True FCF เป็นบวกแข็งแรง ($5.88B) และ SBC เพียง 21.2% ของ FCF"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "pass",
+            "detail_th": "หนี้สุทธิ $407.0M (0.04x ของ CFO ต่อปี <= 3.0x) อยู่ในระดับคุมได้"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "pass",
+            "detail_th": "Operating Margin แข็งแรงที่ 35.5% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "pass",
+            "detail_th": "ข้อมูลงบ SEC ครบถ้วนและสดใหม่ (งวดล่าสุด 2026-08-28)"
+          }
+        ],
+        "strengths_th": [
+          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.41x)",
+          "สร้าง True FCF หลังหัก SBC ได้จริง ($5.88B)",
+          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.04x)",
+          "Operating Margin แข็งแรง (35.5%)"
+        ],
+        "red_flags_th": [],
+        "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า"
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation",
+      "sector": "Information Technology",
+      "industry": "Semiconductors",
+      "cik": "0001045810",
+      "status": "C",
+      "price_usd": 156.67,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": 2.7,
+      "five_day_return_pct": -5.08,
+      "twenty_day_return_pct": -22.46,
+      "rel_return_5d_vs_spy_pct": -7.4,
+      "vol_ratio_20d": 0.63,
+      "pct_from_52w_high": -34.51,
+      "triggers": [
+        "52W drawdown -34.51% (<= -25%)",
+        "Recent SEC filing (8-K; latest 2026-11-23)"
+      ],
+      "discovery_lanes": [
+        "1. Valuation Compression",
+        "5. Capital Allocation / Event"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.63x)"
+      ],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+      ],
+      "sec_fundamentals_snapshot": {
+        "revenue": {
+          "value": 177837000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "Revenues",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 182,
+          "period_type": "ytd_6m"
+        },
+        "operating_income": {
+          "value": 117270000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "OperatingIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 182,
+          "period_type": "ytd_6m"
+        },
+        "net_income": {
+          "value": 118010000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "NetIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 182,
+          "period_type": "ytd_6m"
+        },
+        "cfo": {
+          "value": 74421000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 182,
+          "period_type": "ytd_6m"
+        },
+        "capex": {
+          "value": 4434000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "PaymentsToAcquireProductiveAssets",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 182,
+          "period_type": "ytd_6m"
+        },
+        "cash": {
+          "value": 22443000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "stale": false
+        },
+        "long_term_debt": {
+          "value": 32366000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "LongTermDebtNoncurrent",
+          "stale": false
+        },
+        "sbc": {
+          "value": 3954000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "ShareBasedCompensation",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 182,
+          "period_type": "ytd_6m"
+        },
+        "fcf": {
+          "value": 69987000000,
+          "start_date": "2026-01-26",
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "period_days": 182,
+          "period_type": "ytd_6m",
+          "stale": false
+        },
+        "fcf_after_sbc": {
+          "value": 66033000000,
+          "start_date": "2026-01-26",
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "period_days": 182,
+          "period_type": "ytd_6m",
+          "stale": false
+        },
+        "net_debt": {
+          "value": 9923000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "stale": false
+        }
+      },
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "YELLOW",
+        "traffic_light_label_th": "🟡 ต้องเช็กจุดเสี่ยงก่อน",
+        "quality_score": 84,
+        "priority_rank_score": 68.83,
+        "metrics": {
+          "operating_margin_pct": 65.94,
+          "cash_conversion_ratio": 0.63,
+          "fcf_margin_pct": 39.35,
+          "sbc_pct_of_fcf": 5.65,
+          "net_debt_usd": 9923000000.0,
+          "net_debt_to_cfo_annualized": 0.07,
+          "capex_pct_of_cfo": 5.96,
+          "data_freshness": "fresh"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "warn",
+            "detail_th": "CFO/Net Income = 0.63x (ต่ำกว่า 0.80x) เงินสดเข้าช้ากว่ากำไรทางบัญชี ควรเช็กลูกหนี้/สต็อก"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "pass",
+            "detail_th": "True FCF เป็นบวกแข็งแรง ($66.03B) และ SBC เพียง 5.7% ของ FCF"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "pass",
+            "detail_th": "หนี้สุทธิ $9.92B (0.07x ของ CFO ต่อปี <= 3.0x) อยู่ในระดับคุมได้"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "pass",
+            "detail_th": "Operating Margin แข็งแรงที่ 65.9% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "pass",
+            "detail_th": "ข้อมูลงบ SEC ครบถ้วนและสดใหม่ (งวดล่าสุด 2026-07-26)"
+          }
+        ],
+        "strengths_th": [
+          "สร้าง True FCF หลังหัก SBC ได้จริง ($66.03B)",
+          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.07x)",
+          "Operating Margin แข็งแรง (65.9%)"
+        ],
+        "red_flags_th": [
+          "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.63x)"
+        ],
+        "one_line_verdict_th": "มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (กำไรจริงเป็นเงินสดไหม) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า"
+      }
+    },
+    {
+      "ticker": "ISRG",
+      "company": "Intuitive Surgical, Inc.",
+      "sector": "Health Care",
+      "industry": "Health Care Equipment",
+      "cik": "0001035267",
+      "status": "C",
+      "price_usd": 416.49,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": -2.88,
+      "five_day_return_pct": 0.06,
+      "twenty_day_return_pct": -4.67,
+      "rel_return_5d_vs_spy_pct": -2.26,
+      "vol_ratio_20d": 0.86,
+      "pct_from_52w_high": -29.75,
+      "triggers": [
+        "52W drawdown -29.75% (<= -25%)"
+      ],
+      "discovery_lanes": [
+        "1. Valuation Compression"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [],
+      "evidence_urls": [],
+      "sec_fundamentals_snapshot": {
+        "revenue": {
+          "value": 8711800000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "operating_income": {
+          "value": 2419800000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "tag": "OperatingIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "net_income": {
+          "value": 2162400000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "tag": "NetIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cfo": {
+          "value": 3197000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "capex": {
+          "value": 329000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "tag": "PaymentsToAcquireProductiveAssets",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cash": {
+          "value": 2978100000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "stale": false
+        },
+        "long_term_debt": null,
+        "sbc": {
+          "value": 632000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "tag": "ShareBasedCompensation",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "fcf": {
+          "value": 2868000000,
+          "start_date": "2026-01-01",
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "fcf_after_sbc": {
+          "value": 2236000000,
+          "start_date": "2026-01-01",
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "net_debt": null
+      },
+      "sec_missing_fields": [
+        "long_term_debt",
+        "net_debt"
+      ],
+      "quality_assessment": {
+        "traffic_light": "YELLOW",
+        "traffic_light_label_th": "🟡 ต้องเช็กจุดเสี่ยงก่อน",
+        "quality_score": 82,
+        "priority_rank_score": 67.04,
+        "metrics": {
+          "operating_margin_pct": 27.78,
+          "cash_conversion_ratio": 1.48,
+          "fcf_margin_pct": 32.92,
+          "sbc_pct_of_fcf": 22.04,
+          "net_debt_usd": null,
+          "net_debt_to_cfo_annualized": null,
+          "capex_pct_of_cfo": 10.29,
+          "data_freshness": "partial"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "pass",
+            "detail_th": "CFO/Net Income = 1.48x (>= 0.80x) กำไรแปลงเป็นเงินสดได้ดี"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "pass",
+            "detail_th": "True FCF เป็นบวกแข็งแรง ($2.24B) และ SBC เพียง 22.0% ของ FCF"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลงบดุล (เงินสดหรือหนี้ระยะยาว) งวดล่าสุด/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "pass",
+            "detail_th": "Operating Margin แข็งแรงที่ 27.8% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "warn",
+            "detail_th": "งบหลักยังสดใหม่ (งวด 2026-09-30) แต่ขาด/เก่าบางรายการ (หนี้สินระยะยาว) ควรเปิด 10-Q ยืนยันเพิ่ม"
+          }
+        ],
+        "strengths_th": [
+          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.48x)",
+          "สร้าง True FCF หลังหัก SBC ได้จริง ($2.24B)",
+          "Operating Margin แข็งแรง (27.8%)"
+        ],
+        "red_flags_th": [],
+        "one_line_verdict_th": "มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (ฐานะหนี้สินปลอดภัยไหม / ความสดใหม่และความครบถ้วนของงบ SEC) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า"
+      }
+    },
+    {
+      "ticker": "FCX",
+      "company": "Freeport-McMoRan Inc.",
+      "sector": "Materials",
+      "industry": "Copper",
+      "cik": "0000831259",
+      "status": "C",
+      "price_usd": 52.42,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": 3.37,
+      "five_day_return_pct": 5.45,
+      "twenty_day_return_pct": -16.75,
+      "rel_return_5d_vs_spy_pct": 3.13,
+      "vol_ratio_20d": 0.84,
+      "pct_from_52w_high": -34.26,
+      "triggers": [
+        "52W drawdown -34.26% (<= -25%)",
+        "Recent SEC filing (8-K; latest 2026-11-24)"
+      ],
+      "discovery_lanes": [
+        "1. Valuation Compression",
+        "5. Capital Allocation / Event"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/831259/000083125926000055/fcx-20261124.htm",
+        "https://www.sec.gov/Archives/edgar/data/831259/000083125926000053/fcx-20261117.htm"
+      ],
+      "sec_fundamentals_snapshot": {
+        "revenue": {
+          "value": 20596000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-06",
+          "form": "10-Q",
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "operating_income": {
+          "value": 6493000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-06",
+          "form": "10-Q",
+          "tag": "OperatingIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "net_income": {
+          "value": 3039000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-06",
+          "form": "10-Q",
+          "tag": "NetIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cfo": {
+          "value": 5524000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-06",
+          "form": "10-Q",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "capex": {
+          "value": 973000000,
+          "end_date": "2026-03-31",
+          "filing_date": "2026-05-08",
+          "form": "10-Q",
+          "tag": "PaymentsToAcquireProductiveAssets",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 90,
+          "period_type": "quarter"
+        },
+        "cash": {
+          "value": 4335000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-06",
+          "form": "10-Q",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "stale": false
+        },
+        "long_term_debt": {
+          "value": 7718000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-06",
+          "form": "10-Q",
+          "tag": "LongTermDebtNoncurrent",
+          "stale": false
+        },
+        "sbc": {
+          "value": 131000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-06",
+          "form": "10-Q",
+          "tag": "ShareBasedCompensation",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "fcf": null,
+        "fcf_after_sbc": null,
+        "net_debt": {
+          "value": 3383000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-06",
+          "form": "10-Q",
+          "stale": false
+        }
+      },
+      "sec_missing_fields": [
+        "fcf",
+        "fcf_after_sbc"
+      ],
+      "quality_assessment": {
+        "traffic_light": "YELLOW",
+        "traffic_light_label_th": "🟡 ต้องเช็กจุดเสี่ยงก่อน",
+        "quality_score": 79,
+        "priority_rank_score": 62.27,
+        "metrics": {
+          "operating_margin_pct": 31.53,
+          "cash_conversion_ratio": 1.82,
+          "fcf_margin_pct": null,
+          "sbc_pct_of_fcf": null,
+          "net_debt_usd": 3383000000.0,
+          "net_debt_to_cfo_annualized": 0.46,
+          "capex_pct_of_cfo": null,
+          "data_freshness": "partial"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "pass",
+            "detail_th": "CFO/Net Income = 1.82x (>= 0.80x) กำไรแปลงเป็นเงินสดได้ดี"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "unknown",
+            "detail_th": "ไม่มีข้อมูล FCF งวดล่าสุดใน SEC XBRL (ต้องเปิดงบกระแสเงินสดใน 10-Q เช็กเอง)"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "pass",
+            "detail_th": "หนี้สุทธิ $3.38B (0.46x ของ CFO ต่อปี <= 3.0x) อยู่ในระดับคุมได้"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "pass",
+            "detail_th": "Operating Margin แข็งแรงที่ 31.5% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "warn",
+            "detail_th": "งบหลักยังสดใหม่ (งวด 2026-09-30) แต่ขาด/เก่าบางรายการ (กระแสเงินสดอิสระ (FCF)) ควรเปิด 10-Q ยืนยันเพิ่ม"
+          }
+        ],
+        "strengths_th": [
+          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.82x)",
+          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.46x)",
+          "Operating Margin แข็งแรง (31.5%)"
+        ],
+        "red_flags_th": [],
+        "one_line_verdict_th": "มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน / ความสดใหม่และความครบถ้วนของงบ SEC) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า"
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet Inc.",
+      "sector": "Communication Services",
+      "industry": "Interactive Media & Services",
+      "cik": "0001652044",
+      "status": "C",
+      "price_usd": 299.98,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": 1.63,
+      "five_day_return_pct": 6.34,
+      "twenty_day_return_pct": 7.52,
+      "rel_return_5d_vs_spy_pct": 4.02,
+      "vol_ratio_20d": 1.02,
+      "pct_from_52w_high": -25.4,
+      "triggers": [
+        "52W drawdown -25.40% (<= -25%)",
+        "Recent SEC filing (8-K; latest 2026-11-24)"
+      ],
+      "discovery_lanes": [
+        "1. Valuation Compression",
+        "5. Capital Allocation / Event"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.63x)",
+        "กระแสเงินสดอิสระ (FCF) ติดลบ (-$4.80B)"
+      ],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm"
+      ],
+      "sec_fundamentals_snapshot": {
+        "revenue": {
+          "value": 357269000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-29",
+          "form": "10-Q",
+          "tag": "Revenues",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "operating_income": {
+          "value": 121042000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-29",
+          "form": "10-Q",
+          "tag": "OperatingIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "net_income": {
+          "value": 201239000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-29",
+          "form": "10-Q",
+          "tag": "NetIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cfo": {
+          "value": 127149000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-29",
+          "form": "10-Q",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "capex": {
+          "value": 131953000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-29",
+          "form": "10-Q",
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cash": {
+          "value": 56334000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-29",
+          "form": "10-Q",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "stale": false
+        },
+        "long_term_debt": {
+          "value": 125102000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-29",
+          "form": "10-Q",
+          "tag": "LongTermDebtNoncurrent",
+          "stale": false
+        },
+        "sbc": {
+          "value": 23338000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-29",
+          "form": "10-Q",
+          "tag": "ShareBasedCompensation",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "fcf": {
+          "value": -4804000000,
+          "start_date": "2026-01-01",
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-29",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "fcf_after_sbc": {
+          "value": -28142000000,
+          "start_date": "2026-01-01",
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-29",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "net_debt": {
+          "value": 68768000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-29",
+          "form": "10-Q",
+          "stale": false
+        }
+      },
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "RED",
+        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
+        "quality_score": 58,
+        "priority_rank_score": -22.6,
+        "metrics": {
+          "operating_margin_pct": 33.88,
+          "cash_conversion_ratio": 0.63,
+          "fcf_margin_pct": -1.34,
+          "sbc_pct_of_fcf": null,
+          "net_debt_usd": 68768000000.0,
+          "net_debt_to_cfo_annualized": 0.4,
+          "capex_pct_of_cfo": 103.78,
+          "data_freshness": "fresh"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "warn",
+            "detail_th": "CFO/Net Income = 0.63x (ต่ำกว่า 0.80x) เงินสดเข้าช้ากว่ากำไรทางบัญชี ควรเช็กลูกหนี้/สต็อก"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "fail",
+            "detail_th": "FCF ติดลบ (-$4.80B) กระแสเงินสดจากการดำเนินงานไม่พอรายจ่ายลงทุน"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "pass",
+            "detail_th": "หนี้สุทธิ $68.77B (0.40x ของ CFO ต่อปี <= 3.0x) อยู่ในระดับคุมได้"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "pass",
+            "detail_th": "Operating Margin แข็งแรงที่ 33.9% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "pass",
+            "detail_th": "ข้อมูลงบ SEC ครบถ้วนและสดใหม่ (งวดล่าสุด 2026-09-30)"
+          }
+        ],
+        "strengths_th": [
+          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.40x)",
+          "Operating Margin แข็งแรง (33.9%)"
+        ],
+        "red_flags_th": [
+          "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.63x)",
+          "กระแสเงินสดอิสระ (FCF) ติดลบ (-$4.80B)"
+        ],
+        "one_line_verdict_th": "พบสัญญาณเสี่ยงสำคัญ (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน) — ระวังกับดักมูลค่า ควรข้ามหรือรอหลักฐานการฟื้นตัวก่อน"
+      }
+    },
+    {
+      "ticker": "CEG",
+      "company": "Constellation Energy Corporation",
+      "sector": "Utilities",
+      "industry": "Electric Utilities",
+      "cik": "0001868275",
+      "status": "C",
+      "price_usd": 253.43,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": 5.73,
+      "five_day_return_pct": 0.68,
+      "twenty_day_return_pct": -1.33,
+      "rel_return_5d_vs_spy_pct": -1.64,
+      "vol_ratio_20d": 0.79,
+      "pct_from_52w_high": -32.66,
+      "triggers": [
+        "52W drawdown -32.66% (<= -25%)"
+      ],
+      "discovery_lanes": [
+        "1. Valuation Compression"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.74x)",
+        "กระแสเงินสดอิสระ (FCF) ติดลบ (-$968.0M)",
+        "ภาระหนี้สูงมาก (Net Debt/CFO 5.88x)"
+      ],
+      "evidence_urls": [],
+      "sec_fundamentals_snapshot": {
+        "revenue": {
+          "value": 13384000000,
+          "end_date": "2026-06-30",
+          "filing_date": "2026-08-06",
+          "form": "10-Q",
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 181,
+          "period_type": "ytd_6m"
+        },
+        "operating_income": {
+          "value": 2912000000,
+          "end_date": "2026-06-30",
+          "filing_date": "2026-08-06",
+          "form": "10-Q",
+          "tag": "OperatingIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 181,
+          "period_type": "ytd_6m"
+        },
+        "net_income": {
+          "value": 2103000000,
+          "end_date": "2026-06-30",
+          "filing_date": "2026-08-06",
+          "form": "10-Q",
+          "tag": "NetIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 181,
+          "period_type": "ytd_6m"
+        },
+        "cfo": {
+          "value": 1553000000,
+          "end_date": "2026-06-30",
+          "filing_date": "2026-08-06",
+          "form": "10-Q",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 181,
+          "period_type": "ytd_6m"
+        },
+        "capex": {
+          "value": 2521000000,
+          "end_date": "2026-06-30",
+          "filing_date": "2026-08-06",
+          "form": "10-Q",
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 181,
+          "period_type": "ytd_6m"
+        },
+        "cash": {
+          "value": 697000000,
+          "end_date": "2026-06-30",
+          "filing_date": "2026-08-06",
+          "form": "10-Q",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "stale": false
+        },
+        "long_term_debt": {
+          "value": 19111000000,
+          "end_date": "2026-06-30",
+          "filing_date": "2026-08-06",
+          "form": "10-Q",
+          "tag": "LongTermDebtNoncurrent",
+          "stale": false
+        },
+        "sbc": {
+          "value": 385000000,
+          "end_date": "2025-12-31",
+          "filing_date": "2026-02-24",
+          "form": "10-K",
+          "tag": "AllocatedShareBasedCompensationExpense",
+          "stale": false,
+          "start_date": "2025-01-01",
+          "period_days": 365,
+          "period_type": "annual"
+        },
+        "fcf": {
+          "value": -968000000,
+          "start_date": "2026-01-01",
+          "end_date": "2026-06-30",
+          "filing_date": "2026-08-06",
+          "form": "10-Q",
+          "period_days": 181,
+          "period_type": "ytd_6m",
+          "stale": false
+        },
+        "fcf_after_sbc": null,
+        "net_debt": {
+          "value": 18414000000,
+          "end_date": "2026-06-30",
+          "filing_date": "2026-08-06",
+          "form": "10-Q",
+          "stale": false
+        }
+      },
+      "sec_missing_fields": [
+        "fcf_after_sbc"
+      ],
+      "quality_assessment": {
+        "traffic_light": "RED",
+        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
+        "quality_score": 38,
+        "priority_rank_score": -28.6,
+        "metrics": {
+          "operating_margin_pct": 21.76,
+          "cash_conversion_ratio": 0.74,
+          "fcf_margin_pct": -7.23,
+          "sbc_pct_of_fcf": null,
+          "net_debt_usd": 18414000000.0,
+          "net_debt_to_cfo_annualized": 5.88,
+          "capex_pct_of_cfo": 162.33,
+          "data_freshness": "fresh"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "warn",
+            "detail_th": "CFO/Net Income = 0.74x (ต่ำกว่า 0.80x) เงินสดเข้าช้ากว่ากำไรทางบัญชี ควรเช็กลูกหนี้/สต็อก"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "fail",
+            "detail_th": "FCF ติดลบ (-$968.0M) กระแสเงินสดจากการดำเนินงานไม่พอรายจ่ายลงทุน"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "fail",
+            "detail_th": "หนี้สุทธิสูงมาก $18.41B (5.88x ของ CFO ต่อปี > 4.5x) ภาระหนี้หนัก"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "pass",
+            "detail_th": "Operating Margin แข็งแรงที่ 21.8% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "pass",
+            "detail_th": "ข้อมูลงบ SEC ครบถ้วนและสดใหม่ (งวดล่าสุด 2026-06-30)"
+          }
+        ],
+        "strengths_th": [
+          "Operating Margin แข็งแรง (21.8%)"
+        ],
+        "red_flags_th": [
+          "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.74x)",
+          "กระแสเงินสดอิสระ (FCF) ติดลบ (-$968.0M)",
+          "ภาระหนี้สูงมาก (Net Debt/CFO 5.88x)"
+        ],
+        "one_line_verdict_th": "พบสัญญาณเสี่ยงสำคัญ (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน / ฐานะหนี้สินปลอดภัยไหม) — ระวังกับดักมูลค่า ควรข้ามหรือรอหลักฐานการฟื้นตัวก่อน"
+      }
+    },
+    {
+      "ticker": "BKNG",
+      "company": "Booking Holdings Inc.",
+      "sector": "Consumer Discretionary",
+      "industry": "Hotels, Resorts & Cruise Lines",
+      "cik": "0001075531",
+      "status": "C",
+      "price_usd": 150.78,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": 0.59,
+      "five_day_return_pct": 4.03,
+      "twenty_day_return_pct": -1.93,
+      "rel_return_5d_vs_spy_pct": 1.71,
+      "vol_ratio_20d": 0.76,
+      "pct_from_52w_high": -30.87,
+      "triggers": [
+        "52W drawdown -30.87% (<= -25%)"
+      ],
+      "discovery_lanes": [
+        "1. Valuation Compression"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "ข้อมูลงบ SEC หลักเก่าเกินเกณฑ์ (กำไรสุทธิ)"
+      ],
+      "evidence_urls": [],
+      "sec_fundamentals_snapshot": {
+        "revenue": {
+          "value": 21777000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-03",
+          "form": "10-Q",
+          "tag": "Revenues",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "operating_income": {
+          "value": 7189000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-03",
+          "form": "10-Q",
+          "tag": "OperatingIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "net_income": {
+          "value": 2551360000,
+          "end_date": "2015-12-31",
+          "filing_date": "2016-02-17",
+          "form": "10-K",
+          "tag": "ProfitLoss",
+          "stale": true,
+          "start_date": "2015-01-01",
+          "period_days": 365,
+          "period_type": "annual"
+        },
+        "cfo": {
+          "value": 8071000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-03",
+          "form": "10-Q",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "capex": {
+          "value": 251000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-03",
+          "form": "10-Q",
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cash": {
+          "value": 15814000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-03",
+          "form": "10-Q",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "stale": false
+        },
+        "long_term_debt": {
+          "value": 18074000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-03",
+          "form": "10-Q",
+          "tag": "LongTermDebtNoncurrent",
+          "stale": false
+        },
+        "sbc": {
+          "value": 427000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-03",
+          "form": "10-Q",
+          "tag": "ShareBasedCompensation",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "fcf": {
+          "value": 7820000000,
+          "start_date": "2026-01-01",
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-03",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "fcf_after_sbc": {
+          "value": 7393000000,
+          "start_date": "2026-01-01",
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-03",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "net_debt": {
+          "value": 2260000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-03",
+          "form": "10-Q",
+          "stale": false
+        }
+      },
+      "sec_missing_fields": [
+        "net_income"
+      ],
+      "quality_assessment": {
+        "traffic_light": "RED",
+        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
+        "quality_score": null,
+        "priority_rank_score": -35.0,
+        "metrics": {
+          "operating_margin_pct": 33.01,
+          "cash_conversion_ratio": null,
+          "fcf_margin_pct": 35.91,
+          "sbc_pct_of_fcf": 5.46,
+          "net_debt_usd": 2260000000.0,
+          "net_debt_to_cfo_annualized": 0.21,
+          "capex_pct_of_cfo": 3.11,
+          "data_freshness": "stale"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูล CFO หรือกำไรสุทธิในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์ จึงยังไม่คำนวณ"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "pass",
+            "detail_th": "True FCF เป็นบวกแข็งแรง ($7.39B) และ SBC เพียง 5.5% ของ FCF"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "pass",
+            "detail_th": "หนี้สุทธิ $2.26B (0.21x ของ CFO ต่อปี <= 3.0x) อยู่ในระดับคุมได้"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "pass",
+            "detail_th": "Operating Margin แข็งแรงที่ 33.0% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "fail",
+            "detail_th": "พบตัวเลขงบหลักใน SEC XBRL เก่าเกินเกณฑ์ (กำไรสุทธิ) ห้ามใช้คำนวณข้ามปี ต้องเปิดงบล่าสุดตรวจเอง"
+          }
+        ],
+        "strengths_th": [
+          "สร้าง True FCF หลังหัก SBC ได้จริง ($7.39B)",
+          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.21x)",
+          "Operating Margin แข็งแรง (33.0%)"
+        ],
+        "red_flags_th": [
+          "ข้อมูลงบ SEC หลักเก่าเกินเกณฑ์ (กำไรสุทธิ)"
+        ],
+        "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
+      }
+    },
+    {
+      "ticker": "KO",
+      "company": "The Coca-Cola Company",
+      "sector": "Consumer Staples",
+      "industry": "Soft Drinks & Non-alcoholic Beverages",
+      "cik": "0000021344",
+      "status": "C",
+      "price_usd": 93.98,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": -2.04,
+      "five_day_return_pct": -1.98,
+      "twenty_day_return_pct": -1.93,
+      "rel_return_5d_vs_spy_pct": -4.3,
+      "vol_ratio_20d": 1.11,
+      "pct_from_52w_high": -5.53,
+      "triggers": [
+        "Recent SEC filing (8-K; latest 2026-11-23)"
+      ],
+      "discovery_lanes": [
+        "5. Capital Allocation / Event"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+      ],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/21344/000155278126000567/e26458_ko-8k.htm"
+      ],
+      "sec_fundamentals_snapshot": null,
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "RED",
+        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
+        "quality_score": null,
+        "priority_rank_score": -50.0,
+        "metrics": {
+          "operating_margin_pct": null,
+          "cash_conversion_ratio": null,
+          "fcf_margin_pct": null,
+          "sbc_pct_of_fcf": null,
+          "net_debt_usd": null,
+          "net_debt_to_cfo_annualized": null,
+          "capex_pct_of_cfo": null,
+          "data_freshness": "missing"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูล CFO หรือกำไรสุทธิในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์ จึงยังไม่คำนวณ"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "unknown",
+            "detail_th": "ไม่มีข้อมูล FCF งวดล่าสุดใน SEC XBRL (ต้องเปิดงบกระแสเงินสดใน 10-Q เช็กเอง)"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลงบดุล (เงินสดหรือหนี้ระยะยาว) งวดล่าสุด/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลรายได้หรือกำไรจากการดำเนินงานในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "fail",
+            "detail_th": "ไม่มีข้อมูลงบการเงิน SEC ในรอบสแกนนี้ (ต้องดึงงบ 10-Q/10-K ก่อนวิเคราะห์)"
+          }
+        ],
+        "strengths_th": [],
+        "red_flags_th": [
+          "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+        ],
+        "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
+      }
+    },
+    {
+      "ticker": "WMT",
+      "company": "Walmart Inc.",
+      "sector": "Consumer Staples",
+      "industry": "Consumer Staples Merchandise Retail",
+      "cik": "0000104169",
+      "status": "C",
+      "price_usd": 127.35,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": -2.06,
+      "five_day_return_pct": -1.72,
+      "twenty_day_return_pct": -0.27,
+      "rel_return_5d_vs_spy_pct": -4.04,
+      "vol_ratio_20d": 1.09,
+      "pct_from_52w_high": -4.88,
+      "triggers": [
+        "Recent SEC filing (10-Q, 8-K; latest 2026-11-30)"
+      ],
+      "discovery_lanes": [
+        "5. Capital Allocation / Event"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+      ],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm",
+        "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/wmt-20261119.htm"
+      ],
+      "sec_fundamentals_snapshot": null,
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "RED",
+        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
+        "quality_score": null,
+        "priority_rank_score": -50.0,
+        "metrics": {
+          "operating_margin_pct": null,
+          "cash_conversion_ratio": null,
+          "fcf_margin_pct": null,
+          "sbc_pct_of_fcf": null,
+          "net_debt_usd": null,
+          "net_debt_to_cfo_annualized": null,
+          "capex_pct_of_cfo": null,
+          "data_freshness": "missing"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูล CFO หรือกำไรสุทธิในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์ จึงยังไม่คำนวณ"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "unknown",
+            "detail_th": "ไม่มีข้อมูล FCF งวดล่าสุดใน SEC XBRL (ต้องเปิดงบกระแสเงินสดใน 10-Q เช็กเอง)"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลงบดุล (เงินสดหรือหนี้ระยะยาว) งวดล่าสุด/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลรายได้หรือกำไรจากการดำเนินงานในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "fail",
+            "detail_th": "ไม่มีข้อมูลงบการเงิน SEC ในรอบสแกนนี้ (ต้องดึงงบ 10-Q/10-K ก่อนวิเคราะห์)"
+          }
+        ],
+        "strengths_th": [],
+        "red_flags_th": [
+          "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+        ],
+        "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
+      }
+    },
+    {
+      "ticker": "BRK-B",
+      "company": "Berkshire Hathaway Inc.",
+      "sector": "Financials",
+      "industry": "Multi-Sector Holdings",
+      "cik": "0001067983",
+      "status": "C",
+      "price_usd": 573.72,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": -0.07,
+      "five_day_return_pct": 0.24,
+      "twenty_day_return_pct": 3.17,
+      "rel_return_5d_vs_spy_pct": -2.08,
+      "vol_ratio_20d": 0.61,
+      "pct_from_52w_high": -3.24,
+      "triggers": [
+        "Recent SEC filing (8-K; latest 2026-11-19)"
+      ],
+      "discovery_lanes": [
+        "5. Capital Allocation / Event"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+      ],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526468549/d197844d8k.htm"
+      ],
+      "sec_fundamentals_snapshot": null,
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "RED",
+        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
+        "quality_score": null,
+        "priority_rank_score": -50.0,
+        "metrics": {
+          "operating_margin_pct": null,
+          "cash_conversion_ratio": null,
+          "fcf_margin_pct": null,
+          "sbc_pct_of_fcf": null,
+          "net_debt_usd": null,
+          "net_debt_to_cfo_annualized": null,
+          "capex_pct_of_cfo": null,
+          "data_freshness": "missing"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูล CFO หรือกำไรสุทธิในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์ จึงยังไม่คำนวณ"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "unknown",
+            "detail_th": "ไม่มีข้อมูล FCF งวดล่าสุดใน SEC XBRL (ต้องเปิดงบกระแสเงินสดใน 10-Q เช็กเอง)"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลงบดุล (เงินสดหรือหนี้ระยะยาว) งวดล่าสุด/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลรายได้หรือกำไรจากการดำเนินงานในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "fail",
+            "detail_th": "ไม่มีข้อมูลงบการเงิน SEC ในรอบสแกนนี้ (ต้องดึงงบ 10-Q/10-K ก่อนวิเคราะห์)"
+          }
+        ],
+        "strengths_th": [],
+        "red_flags_th": [
+          "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+        ],
+        "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
+      }
+    },
+    {
+      "ticker": "DUK",
+      "company": "Duke Energy Corporation",
+      "sector": "Utilities",
+      "industry": "Electric Utilities",
+      "cik": "0001326160",
+      "status": "C",
+      "price_usd": 130.44,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": -0.34,
+      "five_day_return_pct": 0.75,
+      "twenty_day_return_pct": 2.47,
+      "rel_return_5d_vs_spy_pct": -1.57,
+      "vol_ratio_20d": 0.84,
+      "pct_from_52w_high": -1.11,
+      "triggers": [
+        "Recent SEC filing (8-K; latest 2026-11-30)"
+      ],
+      "discovery_lanes": [
+        "5. Capital Allocation / Event"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+      ],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1326160/000110465926132820/tm2630694d1_8k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1326160/000110465926130154/tm2630241d1_8k.htm"
+      ],
+      "sec_fundamentals_snapshot": null,
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "RED",
+        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
+        "quality_score": null,
+        "priority_rank_score": -50.0,
+        "metrics": {
+          "operating_margin_pct": null,
+          "cash_conversion_ratio": null,
+          "fcf_margin_pct": null,
+          "sbc_pct_of_fcf": null,
+          "net_debt_usd": null,
+          "net_debt_to_cfo_annualized": null,
+          "capex_pct_of_cfo": null,
+          "data_freshness": "missing"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูล CFO หรือกำไรสุทธิในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์ จึงยังไม่คำนวณ"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "unknown",
+            "detail_th": "ไม่มีข้อมูล FCF งวดล่าสุดใน SEC XBRL (ต้องเปิดงบกระแสเงินสดใน 10-Q เช็กเอง)"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลงบดุล (เงินสดหรือหนี้ระยะยาว) งวดล่าสุด/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลรายได้หรือกำไรจากการดำเนินงานในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "fail",
+            "detail_th": "ไม่มีข้อมูลงบการเงิน SEC ในรอบสแกนนี้ (ต้องดึงงบ 10-Q/10-K ก่อนวิเคราะห์)"
+          }
+        ],
+        "strengths_th": [],
+        "red_flags_th": [
+          "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+        ],
+        "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
+      }
+    },
+    {
+      "ticker": "LIN",
+      "company": "Linde plc",
+      "sector": "Materials",
+      "industry": "Industrial Gases",
+      "cik": "0001707925",
+      "status": "C",
+      "price_usd": 523.75,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": -1.24,
+      "five_day_return_pct": 1.31,
+      "twenty_day_return_pct": 0.78,
+      "rel_return_5d_vs_spy_pct": -1.01,
+      "vol_ratio_20d": 1.24,
+      "pct_from_52w_high": -3.87,
+      "triggers": [
+        "Recent SEC filing (8-K; latest 2026-12-01)"
+      ],
+      "discovery_lanes": [
+        "5. Capital Allocation / Event"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+      ],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1707925/000119312526483696/d127082d8k.htm"
+      ],
+      "sec_fundamentals_snapshot": null,
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "RED",
+        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
+        "quality_score": null,
+        "priority_rank_score": -50.0,
+        "metrics": {
+          "operating_margin_pct": null,
+          "cash_conversion_ratio": null,
+          "fcf_margin_pct": null,
+          "sbc_pct_of_fcf": null,
+          "net_debt_usd": null,
+          "net_debt_to_cfo_annualized": null,
+          "capex_pct_of_cfo": null,
+          "data_freshness": "missing"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูล CFO หรือกำไรสุทธิในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์ จึงยังไม่คำนวณ"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "unknown",
+            "detail_th": "ไม่มีข้อมูล FCF งวดล่าสุดใน SEC XBRL (ต้องเปิดงบกระแสเงินสดใน 10-Q เช็กเอง)"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลงบดุล (เงินสดหรือหนี้ระยะยาว) งวดล่าสุด/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลรายได้หรือกำไรจากการดำเนินงานในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "fail",
+            "detail_th": "ไม่มีข้อมูลงบการเงิน SEC ในรอบสแกนนี้ (ต้องดึงงบ 10-Q/10-K ก่อนวิเคราะห์)"
+          }
+        ],
+        "strengths_th": [],
+        "red_flags_th": [
+          "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+        ],
+        "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
+      }
+    },
+    {
+      "ticker": "AMT",
+      "company": "American Tower Corporation",
+      "sector": "Real Estate",
+      "industry": "Telecom Tower REITs",
+      "cik": "0001053507",
+      "status": "C",
+      "price_usd": 182.17,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": -1.3,
+      "five_day_return_pct": 1.6,
+      "twenty_day_return_pct": -3.26,
+      "rel_return_5d_vs_spy_pct": -0.73,
+      "vol_ratio_20d": 0.61,
+      "pct_from_52w_high": -6.51,
+      "triggers": [
+        "Recent SEC filing (8-K; latest 2026-11-25)"
+      ],
+      "discovery_lanes": [
+        "5. Capital Allocation / Event"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+      ],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1053507/000119312526478472/d114688d8k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000169/amt-20261123.htm"
+      ],
+      "sec_fundamentals_snapshot": null,
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "RED",
+        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
+        "quality_score": null,
+        "priority_rank_score": -50.0,
+        "metrics": {
+          "operating_margin_pct": null,
+          "cash_conversion_ratio": null,
+          "fcf_margin_pct": null,
+          "sbc_pct_of_fcf": null,
+          "net_debt_usd": null,
+          "net_debt_to_cfo_annualized": null,
+          "capex_pct_of_cfo": null,
+          "data_freshness": "missing"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูล CFO หรือกำไรสุทธิในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์ จึงยังไม่คำนวณ"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "unknown",
+            "detail_th": "ไม่มีข้อมูล FCF งวดล่าสุดใน SEC XBRL (ต้องเปิดงบกระแสเงินสดใน 10-Q เช็กเอง)"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลงบดุล (เงินสดหรือหนี้ระยะยาว) งวดล่าสุด/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลรายได้หรือกำไรจากการดำเนินงานในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "fail",
+            "detail_th": "ไม่มีข้อมูลงบการเงิน SEC ในรอบสแกนนี้ (ต้องดึงงบ 10-Q/10-K ก่อนวิเคราะห์)"
+          }
+        ],
+        "strengths_th": [],
+        "red_flags_th": [
+          "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+        ],
+        "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
+      }
+    },
+    {
+      "ticker": "SHW",
+      "company": "The Sherwin-Williams Company",
+      "sector": "Materials",
+      "industry": "Specialty Chemicals",
+      "cik": "0000089800",
+      "status": "C",
+      "price_usd": 355.83,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": -1.04,
+      "five_day_return_pct": 1.82,
+      "twenty_day_return_pct": 1.21,
+      "rel_return_5d_vs_spy_pct": -0.5,
+      "vol_ratio_20d": 0.67,
+      "pct_from_52w_high": -3.6,
+      "triggers": [
+        "Recent SEC filing (8-K; latest 2026-11-30)"
+      ],
+      "discovery_lanes": [
+        "5. Capital Allocation / Event"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+      ],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/89800/000119312526481490/d157664d8k.htm"
+      ],
+      "sec_fundamentals_snapshot": null,
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "RED",
+        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
+        "quality_score": null,
+        "priority_rank_score": -50.0,
+        "metrics": {
+          "operating_margin_pct": null,
+          "cash_conversion_ratio": null,
+          "fcf_margin_pct": null,
+          "sbc_pct_of_fcf": null,
+          "net_debt_usd": null,
+          "net_debt_to_cfo_annualized": null,
+          "capex_pct_of_cfo": null,
+          "data_freshness": "missing"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูล CFO หรือกำไรสุทธิในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์ จึงยังไม่คำนวณ"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "unknown",
+            "detail_th": "ไม่มีข้อมูล FCF งวดล่าสุดใน SEC XBRL (ต้องเปิดงบกระแสเงินสดใน 10-Q เช็กเอง)"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลงบดุล (เงินสดหรือหนี้ระยะยาว) งวดล่าสุด/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลรายได้หรือกำไรจากการดำเนินงานในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "fail",
+            "detail_th": "ไม่มีข้อมูลงบการเงิน SEC ในรอบสแกนนี้ (ต้องดึงงบ 10-Q/10-K ก่อนวิเคราะห์)"
+          }
+        ],
+        "strengths_th": [],
+        "red_flags_th": [
+          "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+        ],
+        "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
+      }
+    },
+    {
+      "ticker": "HD",
+      "company": "The Home Depot, Inc.",
+      "sector": "Consumer Discretionary",
+      "industry": "Home Improvement Retail",
+      "cik": "0000354950",
+      "status": "C",
+      "price_usd": 355.28,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": -0.0,
+      "five_day_return_pct": 2.66,
+      "twenty_day_return_pct": 4.14,
+      "rel_return_5d_vs_spy_pct": 0.34,
+      "vol_ratio_20d": 0.87,
+      "pct_from_52w_high": -7.17,
+      "triggers": [
+        "Recent SEC filing (10-Q; latest 2026-11-20)"
+      ],
+      "discovery_lanes": [],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+      ],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm"
+      ],
+      "sec_fundamentals_snapshot": null,
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "RED",
+        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
+        "quality_score": null,
+        "priority_rank_score": -50.0,
+        "metrics": {
+          "operating_margin_pct": null,
+          "cash_conversion_ratio": null,
+          "fcf_margin_pct": null,
+          "sbc_pct_of_fcf": null,
+          "net_debt_usd": null,
+          "net_debt_to_cfo_annualized": null,
+          "capex_pct_of_cfo": null,
+          "data_freshness": "missing"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูล CFO หรือกำไรสุทธิในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์ จึงยังไม่คำนวณ"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "unknown",
+            "detail_th": "ไม่มีข้อมูล FCF งวดล่าสุดใน SEC XBRL (ต้องเปิดงบกระแสเงินสดใน 10-Q เช็กเอง)"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลงบดุล (เงินสดหรือหนี้ระยะยาว) งวดล่าสุด/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลรายได้หรือกำไรจากการดำเนินงานในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "fail",
+            "detail_th": "ไม่มีข้อมูลงบการเงิน SEC ในรอบสแกนนี้ (ต้องดึงงบ 10-Q/10-K ก่อนวิเคราะห์)"
+          }
+        ],
+        "strengths_th": [],
+        "red_flags_th": [
+          "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+        ],
+        "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
+      }
+    },
+    {
+      "ticker": "V",
+      "company": "Visa Inc.",
+      "sector": "Financials",
+      "industry": "Transaction & Payment Processing Services",
+      "cik": "0001403161",
+      "status": "C",
+      "price_usd": 424.97,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": -0.88,
+      "five_day_return_pct": 3.8,
+      "twenty_day_return_pct": 0.06,
+      "rel_return_5d_vs_spy_pct": 1.48,
+      "vol_ratio_20d": 0.85,
+      "pct_from_52w_high": -2.48,
+      "triggers": [
+        "Recent SEC filing (8-K; latest 2026-11-23)"
+      ],
+      "discovery_lanes": [
+        "5. Capital Allocation / Event"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+      ],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000143/v-20261118.htm"
+      ],
+      "sec_fundamentals_snapshot": null,
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "RED",
+        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
+        "quality_score": null,
+        "priority_rank_score": -50.0,
+        "metrics": {
+          "operating_margin_pct": null,
+          "cash_conversion_ratio": null,
+          "fcf_margin_pct": null,
+          "sbc_pct_of_fcf": null,
+          "net_debt_usd": null,
+          "net_debt_to_cfo_annualized": null,
+          "capex_pct_of_cfo": null,
+          "data_freshness": "missing"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูล CFO หรือกำไรสุทธิในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์ จึงยังไม่คำนวณ"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "unknown",
+            "detail_th": "ไม่มีข้อมูล FCF งวดล่าสุดใน SEC XBRL (ต้องเปิดงบกระแสเงินสดใน 10-Q เช็กเอง)"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลงบดุล (เงินสดหรือหนี้ระยะยาว) งวดล่าสุด/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลรายได้หรือกำไรจากการดำเนินงานในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "fail",
+            "detail_th": "ไม่มีข้อมูลงบการเงิน SEC ในรอบสแกนนี้ (ต้องดึงงบ 10-Q/10-K ก่อนวิเคราะห์)"
+          }
+        ],
+        "strengths_th": [],
+        "red_flags_th": [
+          "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+        ],
+        "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
+      }
+    },
+    {
+      "ticker": "META",
+      "company": "Meta Platforms, Inc.",
+      "sector": "Communication Services",
+      "industry": "Interactive Media & Services",
+      "cik": "0001326801",
+      "status": "C",
+      "price_usd": 647.97,
+      "price_asof": "2026-12-01",
+      "one_day_return_pct": 2.29,
+      "five_day_return_pct": 8.43,
+      "twenty_day_return_pct": 6.8,
+      "rel_return_5d_vs_spy_pct": 6.11,
+      "vol_ratio_20d": 0.87,
+      "pct_from_52w_high": -16.67,
+      "triggers": [
+        "Recent SEC filing (8-K; latest 2026-11-23)"
+      ],
+      "discovery_lanes": [
+        "5. Capital Allocation / Event"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+      ],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm"
+      ],
+      "sec_fundamentals_snapshot": null,
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "RED",
+        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
+        "quality_score": null,
+        "priority_rank_score": -50.0,
+        "metrics": {
+          "operating_margin_pct": null,
+          "cash_conversion_ratio": null,
+          "fcf_margin_pct": null,
+          "sbc_pct_of_fcf": null,
+          "net_debt_usd": null,
+          "net_debt_to_cfo_annualized": null,
+          "capex_pct_of_cfo": null,
+          "data_freshness": "missing"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูล CFO หรือกำไรสุทธิในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์ จึงยังไม่คำนวณ"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "unknown",
+            "detail_th": "ไม่มีข้อมูล FCF งวดล่าสุดใน SEC XBRL (ต้องเปิดงบกระแสเงินสดใน 10-Q เช็กเอง)"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลงบดุล (เงินสดหรือหนี้ระยะยาว) งวดล่าสุด/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลรายได้หรือกำไรจากการดำเนินงานในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "fail",
+            "detail_th": "ไม่มีข้อมูลงบการเงิน SEC ในรอบสแกนนี้ (ต้องดึงงบ 10-Q/10-K ก่อนวิเคราะห์)"
+          }
+        ],
+        "strengths_th": [],
+        "red_flags_th": [
+          "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+        ],
+        "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
+      }
+    }
+  ]
+}
