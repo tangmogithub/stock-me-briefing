@@ -2,7 +2,14 @@
 <html lang="th">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Stock Me">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="apple-touch-icon" href="./icon-192.png">
   <title>Stock Me Daily Briefing — 2026-12-01</title>
   <style>
     :root {
@@ -348,7 +355,68 @@
       border-radius: 4px;
       font-size: 0.92em;
     }
+    .pwa-toolbar {
+      position: sticky;
+      top: 8px;
+      z-index: 20;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 10px 12px;
+      margin: 14px 0 8px;
+      box-shadow: var(--shadow);
+    }
+    .filter-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .f-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .f-btn.active {
+      background: var(--navy-1);
+      color: #fff;
+      border-color: var(--navy-1);
+    }
+    .pwa-right { display: flex; gap: 8px; align-items: center; flex: 1 1 200px; justify-content: flex-end; }
+    .search-input {
+      width: 100%;
+      max-width: 240px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 13.5px;
+      font-family: inherit;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--navy-2); }
+    .install-btn {
+      display: none;
+      border: none;
+      background: #059669;
+      color: #fff;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: inherit;
+    }
+    .is-hidden { display: none !important; }
     @media print {
+      .pwa-toolbar { display: none !important; }
       body { background: #fff; font-size: 13px; }
       .container { max-width: 100%; padding: 0; }
       .hero { box-shadow: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -393,7 +461,7 @@
         </div>
 
         <div class="pill-row">
-          <strong>กลุ่มที่ถูกเทขายแรง (5D):</strong> <span class="pill pill-red">Information Technology (เทคโนโลยีสารสนเทศ) <strong>-1.92%</strong></span><span class="pill pill-red">Consumer Staples (สินค้าอุปโภคบริโภคจำเป็น) <strong>-0.43%</strong></span><span class="pill pill-red">Health Care (การแพทย์และสุขภาพ) <strong>+0.48%</strong></span>
+          <strong>กลุ่มที่ถูกเทขายแรง (5D):</strong> <span class="pill pill-red">- Information Technology (- Information Technology) <strong>-1.92%</strong></span><span class="pill pill-red">Consumer Staples (สินค้าอุปโภคบริโภคจำเป็น) <strong>-0.43%</strong></span><span class="pill pill-red">Health Care (การแพทย์และสุขภาพ) <strong>+0.48%</strong></span>
         </div>
         <div class="pill-row">
           <strong>กลุ่มที่ยืนแกร่ง (5D):</strong> <span class="pill pill-green">Communication Services (การสื่อสารและสื่อ) <strong>+5.69%</strong></span><span class="pill pill-green">Industrials (อุตสาหกรรม) <strong>+4.83%</strong></span><span class="pill pill-green">Energy (พลังงาน) <strong>+4.76%</strong></span>
@@ -402,11 +470,24 @@
       </div>
     </section>
 
+    <div class="pwa-toolbar" role="region" aria-label="ตัวกรองไฟจราจรและค้นหาหุ้น">
+      <div class="filter-pills">
+        <button type="button" class="f-btn active" data-filter="all">ทั้งหมด</button>
+        <button type="button" class="f-btn" data-filter="green">🟢 เขียว</button>
+        <button type="button" class="f-btn" data-filter="yellow">🟡 เหลือง</button>
+        <button type="button" class="f-btn" data-filter="red">🔴 แดง</button>
+      </div>
+      <div class="pwa-right">
+        <input id="stockSearch" class="search-input" type="search" placeholder="ค้นหาหุ้น เช่น VRT, NFLX..." aria-label="ค้นหาหุ้น">
+        <button id="installPwaBtn" type="button" class="install-btn">📲 ติดตั้งแอป</button>
+      </div>
+    </div>
+
     <section>
       <h2 class="section-title">2. Top 3 หุ้นที่คุ้มค่าเวลาอ่านที่สุดวันนี้</h2>
       <p class="section-sub">คัดเฉพาะตัวเด่นจากกลุ่ม Status C (เฝ้าดู/ซึมลงลึก — วันนี้ไม่มี Status B) เพื่อช่วยประหยัดเวลา ไม่ต้องไล่อ่านทั้งหมด 19 ตัว</p>
       
-                <article class="card stock-card light-border-green">
+                <article class="card stock-card light-border-green" data-filter-item="1" data-light="green" data-search="vrt vertiv holdings co industrials">
                   <div class="stock-head">
                     <div>
                       <div class="rank-row">
@@ -489,7 +570,7 @@
                   </div>
                 </article>
                 
-                <article class="card stock-card light-border-green">
+                <article class="card stock-card light-border-green" data-filter-item="1" data-light="green" data-search="nflx netflix, inc. communication services">
                   <div class="stock-head">
                     <div>
                       <div class="rank-row">
@@ -572,7 +653,7 @@
                   </div>
                 </article>
                 
-                <article class="card stock-card light-border-green">
+                <article class="card stock-card light-border-green" data-filter-item="1" data-light="green" data-search="adbe adobe inc. information technology">
                   <div class="stock-head">
                     <div>
                       <div class="rank-row">
@@ -660,7 +741,7 @@
     <section>
       <h2 class="section-title">3. ตารางไฟจราจรคัดกรองหุ้นอื่นที่ติดเรดาร์</h2>
       <p class="section-sub">แสดงหุ้น Status B ที่เหลือ และหุ้น Status C ที่ราคาซึมลงลึกจากจุดสูงสุด 52 สัปดาห์ (≤ -25%) เพื่อให้เห็นเหตุผลว่าทำไมยังไม่ถูกหยิบขึ้นมาเป็น Top 3</p>
-      <div class="card table-card"><div class="table-wrap"><table><thead><tr><th>หุ้น</th><th>กลุ่ม</th><th>สถานะ</th><th>ไฟจราจร</th><th class="num">ราคา</th><th class="num">5 วัน</th><th class="num">จาก 52W High</th><th>เหตุผล / ข้อสังเกตสำคัญ</th></tr></thead><tbody><tr><td><strong>NVDA</strong><div class="tbl-sub">NVIDIA Corporation</div></td><td>Information Technology</td><td><span class="chip">Status C</span></td><td><span class="badge badge-sm badge-yellow">🟡 เหลือง</span></td><td class="num">$156.67</td><td class="num num-neg">-5.08%</td><td class="num num-neg">-34.51%</td><td class="reason-col">มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (กำไรจริงเป็นเงินสดไหม) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า</td></tr><tr><td><strong>FCX</strong><div class="tbl-sub">Freeport-McMoRan Inc.</div></td><td>Materials</td><td><span class="chip">Status C</span></td><td><span class="badge badge-sm badge-yellow">🟡 เหลือง</span></td><td class="num">$52.42</td><td class="num num-pos">+5.45%</td><td class="num num-neg">-34.26%</td><td class="reason-col">มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน / ความสดใหม่และความครบถ้วนของงบ SEC) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า</td></tr><tr><td><strong>CEG</strong><div class="tbl-sub">Constellation Energy Corporation</div></td><td>Utilities</td><td><span class="chip">Status C</span></td><td><span class="badge badge-sm badge-red">🔴 แดง</span></td><td class="num">$253.43</td><td class="num num-pos">+0.68%</td><td class="num num-neg">-32.66%</td><td class="reason-col">พบสัญญาณเสี่ยงสำคัญ (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน / ฐานะหนี้สินปลอดภัยไหม) — ระวังกับดักมูลค่า ควรข้ามหรือรอหลักฐานการฟื้นตัวก่อน</td></tr><tr><td><strong>BKNG</strong><div class="tbl-sub">Booking Holdings Inc.</div></td><td>Consumer Discretionary</td><td><span class="chip">Status C</span></td><td><span class="badge badge-sm badge-red">🔴 แดง</span></td><td class="num">$150.78</td><td class="num num-pos">+4.03%</td><td class="num num-neg">-30.87%</td><td class="reason-col">ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด (⚠️ ข้อมูลเก่า: net_income (งวด 2015-12-31))</td></tr><tr><td><strong>ISRG</strong><div class="tbl-sub">Intuitive Surgical, Inc.</div></td><td>Health Care</td><td><span class="chip">Status C</span></td><td><span class="badge badge-sm badge-yellow">🟡 เหลือง</span></td><td class="num">$416.49</td><td class="num num-pos">+0.06%</td><td class="num num-neg">-29.75%</td><td class="reason-col">มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (ฐานะหนี้สินปลอดภัยไหม / ความสดใหม่และความครบถ้วนของงบ SEC) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า</td></tr><tr><td><strong>GOOGL</strong><div class="tbl-sub">Alphabet Inc.</div></td><td>Communication Services</td><td><span class="chip">Status C</span></td><td><span class="badge badge-sm badge-red">🔴 แดง</span></td><td class="num">$299.98</td><td class="num num-pos">+6.34%</td><td class="num num-neg">-25.40%</td><td class="reason-col">พบสัญญาณเสี่ยงสำคัญ (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน) — ระวังกับดักมูลค่า ควรข้ามหรือรอหลักฐานการฟื้นตัวก่อน</td></tr></tbody></table></div><p class="muted table-footnote">หมายเหตุ: ยังมีหุ้น Status C ที่ราคาลงไม่ถึง -25% จากจุดสูงสุดอีก 10 ตัว (ส่วนใหญ่ติดเรดาร์เพราะเพิ่งยื่นเอกสาร SEC ตามรอบปกติ) จึงละไว้เพื่อให้รายงานกระชับอ่านจบใน 3 นาที</p></div>
+      <div class="card table-card"><div class="table-wrap"><table><thead><tr><th>หุ้น</th><th>กลุ่ม</th><th>สถานะ</th><th>ไฟจราจร</th><th class="num">ราคา</th><th class="num">5 วัน</th><th class="num">จาก 52W High</th><th>เหตุผล / ข้อสังเกตสำคัญ</th></tr></thead><tbody><tr data-filter-item="1" data-light="yellow" data-search="nvda nvidia corporation information technology"><td><strong>NVDA</strong><div class="tbl-sub">NVIDIA Corporation</div></td><td>Information Technology</td><td><span class="chip">Status C</span></td><td><span class="badge badge-sm badge-yellow">🟡 เหลือง</span></td><td class="num">$156.67</td><td class="num num-neg">-5.08%</td><td class="num num-neg">-34.51%</td><td class="reason-col">มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (กำไรจริงเป็นเงินสดไหม) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า</td></tr><tr data-filter-item="1" data-light="yellow" data-search="fcx freeport-mcmoran inc. materials"><td><strong>FCX</strong><div class="tbl-sub">Freeport-McMoRan Inc.</div></td><td>Materials</td><td><span class="chip">Status C</span></td><td><span class="badge badge-sm badge-yellow">🟡 เหลือง</span></td><td class="num">$52.42</td><td class="num num-pos">+5.45%</td><td class="num num-neg">-34.26%</td><td class="reason-col">มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน / ความสดใหม่และความครบถ้วนของงบ SEC) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า</td></tr><tr data-filter-item="1" data-light="red" data-search="ceg constellation energy corporation utilities"><td><strong>CEG</strong><div class="tbl-sub">Constellation Energy Corporation</div></td><td>Utilities</td><td><span class="chip">Status C</span></td><td><span class="badge badge-sm badge-red">🔴 แดง</span></td><td class="num">$253.43</td><td class="num num-pos">+0.68%</td><td class="num num-neg">-32.66%</td><td class="reason-col">พบสัญญาณเสี่ยงสำคัญ (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน / ฐานะหนี้สินปลอดภัยไหม) — ระวังกับดักมูลค่า ควรข้ามหรือรอหลักฐานการฟื้นตัวก่อน</td></tr><tr data-filter-item="1" data-light="red" data-search="bkng booking holdings inc. consumer discretionary"><td><strong>BKNG</strong><div class="tbl-sub">Booking Holdings Inc.</div></td><td>Consumer Discretionary</td><td><span class="chip">Status C</span></td><td><span class="badge badge-sm badge-red">🔴 แดง</span></td><td class="num">$150.78</td><td class="num num-pos">+4.03%</td><td class="num num-neg">-30.87%</td><td class="reason-col">ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด (⚠️ ข้อมูลเก่า: net_income (งวด 2015-12-31))</td></tr><tr data-filter-item="1" data-light="yellow" data-search="isrg intuitive surgical, inc. health care"><td><strong>ISRG</strong><div class="tbl-sub">Intuitive Surgical, Inc.</div></td><td>Health Care</td><td><span class="chip">Status C</span></td><td><span class="badge badge-sm badge-yellow">🟡 เหลือง</span></td><td class="num">$416.49</td><td class="num num-pos">+0.06%</td><td class="num num-neg">-29.75%</td><td class="reason-col">มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (ฐานะหนี้สินปลอดภัยไหม / ความสดใหม่และความครบถ้วนของงบ SEC) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า</td></tr><tr data-filter-item="1" data-light="red" data-search="googl alphabet inc. communication services"><td><strong>GOOGL</strong><div class="tbl-sub">Alphabet Inc.</div></td><td>Communication Services</td><td><span class="chip">Status C</span></td><td><span class="badge badge-sm badge-red">🔴 แดง</span></td><td class="num">$299.98</td><td class="num num-pos">+6.34%</td><td class="num num-neg">-25.40%</td><td class="reason-col">พบสัญญาณเสี่ยงสำคัญ (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน) — ระวังกับดักมูลค่า ควรข้ามหรือรอหลักฐานการฟื้นตัวก่อน</td></tr></tbody></table></div><p class="muted table-footnote">หมายเหตุ: ยังมีหุ้น Status C ที่ราคาลงไม่ถึง -25% จากจุดสูงสุดอีก 10 ตัว (ส่วนใหญ่ติดเรดาร์เพราะเพิ่งยื่นเอกสาร SEC ตามรอบปกติ) จึงละไว้เพื่อให้รายงานกระชับอ่านจบใน 3 นาที</p></div>
     </section>
 
     <section>
@@ -677,7 +758,7 @@
                 <th>ภาพรวมกลุ่ม</th>
               </tr>
             </thead>
-            <tbody><tr><td><strong>Information Technology</strong> <span class="tbl-sub-inline">(เทคโนโลยีสารสนเทศ)</span></td><td class="num">4/4</td><td class="num">2</td><td class="num num-neg">-1.92%</td><td>🟠 อ่อนตัว</td></tr><tr><td><strong>Communication Services</strong> <span class="tbl-sub-inline">(การสื่อสารและสื่อ)</span></td><td class="num">4/4</td><td class="num">3</td><td class="num num-pos">+5.69%</td><td>🟢 แข็งแกร่ง</td></tr><tr><td><strong>Consumer Discretionary</strong> <span class="tbl-sub-inline">(สินค้าฟุ่มเฟือย)</span></td><td class="num">4/4</td><td class="num">2</td><td class="num num-pos">+2.72%</td><td>🟢 แข็งแกร่ง</td></tr><tr><td><strong>Consumer Staples</strong> <span class="tbl-sub-inline">(สินค้าอุปโภคบริโภคจำเป็น)</span></td><td class="num">4/4</td><td class="num">2</td><td class="num num-neg">-0.43%</td><td>⚪ ทรงตัว</td></tr><tr><td><strong>Health Care</strong> <span class="tbl-sub-inline">(การแพทย์และสุขภาพ)</span></td><td class="num">4/4</td><td class="num">1</td><td class="num num-pos">+0.48%</td><td>⚪ ทรงตัว</td></tr><tr><td><strong>Financials</strong> <span class="tbl-sub-inline">(การเงินและธนาคาร)</span></td><td class="num">4/4</td><td class="num">2</td><td class="num num-pos">+2.30%</td><td>🟢 แข็งแกร่ง</td></tr><tr><td><strong>Industrials</strong> <span class="tbl-sub-inline">(อุตสาหกรรม)</span></td><td class="num">4/4</td><td class="num">1</td><td class="num num-pos">+4.83%</td><td>🟢 แข็งแกร่ง</td></tr><tr><td><strong>Energy</strong> <span class="tbl-sub-inline">(พลังงาน)</span></td><td class="num">4/4</td><td class="num">0</td><td class="num num-pos">+4.76%</td><td>🟢 แข็งแกร่ง</td></tr><tr><td><strong>Materials</strong> <span class="tbl-sub-inline">(วัตถุดิบและเคมีภัณฑ์)</span></td><td class="num">4/4</td><td class="num">3</td><td class="num num-pos">+1.56%</td><td>🟢 แข็งแกร่ง</td></tr><tr><td><strong>Real Estate</strong> <span class="tbl-sub-inline">(อสังหาริมทรัพย์)</span></td><td class="num">4/4</td><td class="num">1</td><td class="num num-pos">+1.33%</td><td>🟢 แข็งแกร่ง</td></tr><tr><td><strong>Utilities</strong> <span class="tbl-sub-inline">(สาธารณูปโภค)</span></td><td class="num">4/4</td><td class="num">2</td><td class="num num-pos">+0.90%</td><td>⚪ ทรงตัว</td></tr></tbody>
+            <tbody><tr><td><strong>- Information Technology</strong> <span class="tbl-sub-inline">(- Information Technology)</span></td><td class="num">4/4</td><td class="num">2</td><td class="num num-neg">-1.92%</td><td>🟠 อ่อนตัว</td></tr><tr><td><strong>Communication Services</strong> <span class="tbl-sub-inline">(การสื่อสารและสื่อ)</span></td><td class="num">4/4</td><td class="num">3</td><td class="num num-pos">+5.69%</td><td>🟢 แข็งแกร่ง</td></tr><tr><td><strong>Consumer Discretionary</strong> <span class="tbl-sub-inline">(สินค้าฟุ่มเฟือย)</span></td><td class="num">4/4</td><td class="num">2</td><td class="num num-pos">+2.72%</td><td>🟢 แข็งแกร่ง</td></tr><tr><td><strong>Consumer Staples</strong> <span class="tbl-sub-inline">(สินค้าอุปโภคบริโภคจำเป็น)</span></td><td class="num">4/4</td><td class="num">2</td><td class="num num-neg">-0.43%</td><td>⚪ ทรงตัว</td></tr><tr><td><strong>Health Care</strong> <span class="tbl-sub-inline">(การแพทย์และสุขภาพ)</span></td><td class="num">4/4</td><td class="num">1</td><td class="num num-pos">+0.48%</td><td>⚪ ทรงตัว</td></tr><tr><td><strong>Financials</strong> <span class="tbl-sub-inline">(การเงินและธนาคาร)</span></td><td class="num">4/4</td><td class="num">2</td><td class="num num-pos">+2.30%</td><td>🟢 แข็งแกร่ง</td></tr><tr><td><strong>Industrials</strong> <span class="tbl-sub-inline">(อุตสาหกรรม)</span></td><td class="num">4/4</td><td class="num">1</td><td class="num num-pos">+4.83%</td><td>🟢 แข็งแกร่ง</td></tr><tr><td><strong>Energy</strong> <span class="tbl-sub-inline">(พลังงาน)</span></td><td class="num">4/4</td><td class="num">0</td><td class="num num-pos">+4.76%</td><td>🟢 แข็งแกร่ง</td></tr><tr><td><strong>Materials</strong> <span class="tbl-sub-inline">(วัตถุดิบและเคมีภัณฑ์)</span></td><td class="num">4/4</td><td class="num">3</td><td class="num num-pos">+1.56%</td><td>🟢 แข็งแกร่ง</td></tr><tr><td><strong>Real Estate</strong> <span class="tbl-sub-inline">(อสังหาริมทรัพย์)</span></td><td class="num">4/4</td><td class="num">1</td><td class="num num-pos">+1.33%</td><td>🟢 แข็งแกร่ง</td></tr><tr><td><strong>Utilities</strong> <span class="tbl-sub-inline">(สาธารณูปโภค)</span></td><td class="num">4/4</td><td class="num">2</td><td class="num num-pos">+0.90%</td><td>⚪ ทรงตัว</td></tr></tbody>
           </table>
         </div>
       </div>
@@ -698,5 +779,59 @@
       </ol>
     </footer>
   </main>
+  <script>
+    (function () {
+      var activeLight = "all";
+      var searchInput = document.getElementById("stockSearch");
+      var buttons = document.querySelectorAll(".f-btn");
+      var items = document.querySelectorAll('[data-filter-item="1"]');
+
+      function applyFilter() {
+        var q = (searchInput && searchInput.value ? searchInput.value : "").trim().toLowerCase();
+        items.forEach(function (el) {
+          var light = (el.getAttribute("data-light") || "unknown").toLowerCase();
+          var hay = (el.getAttribute("data-search") || "").toLowerCase();
+          var okLight = activeLight === "all" || light === activeLight;
+          var okSearch = !q || hay.indexOf(q) !== -1;
+          el.classList.toggle("is-hidden", !(okLight && okSearch));
+        });
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeLight = btn.getAttribute("data-filter") || "all";
+          buttons.forEach(function (b) { b.classList.toggle("active", b === btn); });
+          applyFilter();
+        });
+      });
+      if (searchInput) {
+        searchInput.addEventListener("input", applyFilter);
+      }
+
+      if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+        window.addEventListener("load", function () {
+          navigator.serviceWorker.register("./sw.js").catch(function () {});
+        });
+      }
+
+      var deferredPrompt = null;
+      var installBtn = document.getElementById("installPwaBtn");
+      window.addEventListener("beforeinstallprompt", function (e) {
+        e.preventDefault();
+        deferredPrompt = e;
+        if (installBtn) { installBtn.style.display = "inline-block"; }
+      });
+      if (installBtn) {
+        installBtn.addEventListener("click", function () {
+          if (!deferredPrompt) { return; }
+          deferredPrompt.prompt();
+          deferredPrompt.userChoice.finally(function () {
+            deferredPrompt = null;
+            installBtn.style.display = "none";
+          });
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
