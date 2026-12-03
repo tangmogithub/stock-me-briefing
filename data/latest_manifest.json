@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "run_id": "2026-12-02-001",
-  "created_at_utc": "2026-12-02T23:00:42Z",
+  "run_id": "2026-12-03-001",
+  "created_at_utc": "2026-12-03T13:44:47Z",
   "market_asof_date": "2026-12-02",
   "source_feed_status": "complete",
   "analysis_eligible": true,
@@ -20,8 +20,8 @@
     "percent_coverage": 100.0
   },
   "source_timestamps": {
-    "yfinance_prices_utc": "2026-12-02T23:00:25Z",
-    "sec_edgar_utc": "2026-12-02T23:00:27Z"
+    "yfinance_prices_utc": "2026-12-03T13:44:04Z",
+    "sec_edgar_utc": "2026-12-03T13:44:07Z"
   },
   "notes": "MVP daily scan complete; valuation_status remains not_ready until AI Research Council and DCF/multiple valuation models are completed."
 }
