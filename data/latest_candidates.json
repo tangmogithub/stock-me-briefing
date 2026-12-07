@@ -1,232 +1,27 @@
 {
   "schema_version": "1.0",
-  "run_id": "2026-12-07-001",
-  "market_asof_date": "2026-12-04",
+  "run_id": "2026-12-07-003",
+  "market_asof_date": "2026-12-07",
   "candidates": [
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA Corporation",
-      "sector": "Information Technology",
-      "industry": "Semiconductors",
-      "cik": "0001045810",
-      "status": "B",
-      "price_usd": 138.81,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": -7.81,
-      "five_day_return_pct": -7.61,
-      "twenty_day_return_pct": -23.44,
-      "rel_return_5d_vs_spy_pct": -7.58,
-      "vol_ratio_20d": 0.9,
-      "pct_from_52w_high": -41.89,
-      "triggers": [
-        "1D drop -7.81% (<= -7%)",
-        "52W drawdown -41.89% (<= -25%)",
-        "Recent SEC filing (8-K; latest 2026-11-23)"
-      ],
-      "discovery_lanes": [
-        "1. Valuation Compression",
-        "5. Capital Allocation / Event"
-      ],
-      "valuation_status": "not_ready",
-      "fair_value_bear": null,
-      "fair_value_base": null,
-      "fair_value_bull": null,
-      "business_thesis": null,
-      "variant_perception": null,
-      "falsifiers": [],
-      "value_trap_flags": [
-        "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.63x)"
-      ],
-      "evidence_urls": [
-        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
-      ],
-      "sec_fundamentals_snapshot": {
-        "revenue": {
-          "value": 177837000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "Revenues",
-          "stale": false,
-          "start_date": "2026-01-26",
-          "period_days": 182,
-          "period_type": "ytd_6m"
-        },
-        "operating_income": {
-          "value": 117270000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "OperatingIncomeLoss",
-          "stale": false,
-          "start_date": "2026-01-26",
-          "period_days": 182,
-          "period_type": "ytd_6m"
-        },
-        "net_income": {
-          "value": 118010000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "NetIncomeLoss",
-          "stale": false,
-          "start_date": "2026-01-26",
-          "period_days": 182,
-          "period_type": "ytd_6m"
-        },
-        "cfo": {
-          "value": 74421000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "NetCashProvidedByUsedInOperatingActivities",
-          "stale": false,
-          "start_date": "2026-01-26",
-          "period_days": 182,
-          "period_type": "ytd_6m"
-        },
-        "capex": {
-          "value": 4434000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "PaymentsToAcquireProductiveAssets",
-          "stale": false,
-          "start_date": "2026-01-26",
-          "period_days": 182,
-          "period_type": "ytd_6m"
-        },
-        "cash": {
-          "value": 22443000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "CashAndCashEquivalentsAtCarryingValue",
-          "stale": false
-        },
-        "long_term_debt": {
-          "value": 32366000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "LongTermDebtNoncurrent",
-          "stale": false
-        },
-        "sbc": {
-          "value": 3954000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "ShareBasedCompensation",
-          "stale": false,
-          "start_date": "2026-01-26",
-          "period_days": 182,
-          "period_type": "ytd_6m"
-        },
-        "fcf": {
-          "value": 69987000000,
-          "start_date": "2026-01-26",
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "period_days": 182,
-          "period_type": "ytd_6m",
-          "stale": false
-        },
-        "fcf_after_sbc": {
-          "value": 66033000000,
-          "start_date": "2026-01-26",
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "period_days": 182,
-          "period_type": "ytd_6m",
-          "stale": false
-        },
-        "net_debt": {
-          "value": 9923000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "stale": false
-        }
-      },
-      "sec_missing_fields": [],
-      "quality_assessment": {
-        "traffic_light": "YELLOW",
-        "traffic_light_label_th": "🟡 ต้องเช็กจุดเสี่ยงก่อน",
-        "capital_allocation_regime": "cash_compounder",
-        "capital_allocation_label_th": "🟢 เครื่องจักรผลิตเงินสดยั่งยืน (Cash Compounder)",
-        "quality_score": 84,
-        "priority_rank_score": 90.67,
-        "metrics": {
-          "operating_margin_pct": 65.94,
-          "cfo_margin_pct": 41.85,
-          "cash_conversion_ratio": 0.63,
-          "cfo_to_operating_income": 0.63,
-          "fcf_margin_pct": 39.35,
-          "sbc_pct_of_fcf": 5.65,
-          "sbc_pct_of_cfo": 5.31,
-          "net_debt_usd": 9923000000.0,
-          "net_debt_to_cfo_annualized": 0.07,
-          "capex_pct_of_cfo": 5.96,
-          "data_freshness": "fresh"
-        },
-        "fake_rich_checks": [
-          {
-            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
-            "status": "warn",
-            "detail_th": "CFO/Net Income = 0.63x (ต่ำกว่า 0.80x) เงินสดเข้าช้ากว่ากำไรทางบัญชี ควรเช็กลูกหนี้/สต็อก"
-          },
-          {
-            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
-            "status": "pass",
-            "detail_th": "True FCF เป็นบวกแข็งแรง ($66.03B) และ SBC เพียง 5.7% ของ FCF"
-          },
-          {
-            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
-            "status": "pass",
-            "detail_th": "หนี้สุทธิ $9.92B (0.07x ของ CFO ต่อปี <= 3.0x) อยู่ในระดับคุมได้"
-          },
-          {
-            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
-            "status": "pass",
-            "detail_th": "Operating Margin แข็งแรงที่ 65.9% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
-          },
-          {
-            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
-            "status": "pass",
-            "detail_th": "ข้อมูลงบ SEC ครบถ้วนและสดใหม่ (งวดล่าสุด 2026-07-26)"
-          }
-        ],
-        "strengths_th": [
-          "สร้าง True FCF หลังหัก SBC ได้จริง ($66.03B)",
-          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.07x)",
-          "Operating Margin แข็งแรง (65.9%)"
-        ],
-        "red_flags_th": [
-          "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.63x)"
-        ],
-        "one_line_verdict_th": "มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (กำไรจริงเป็นเงินสดไหม) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า"
-      }
-    },
     {
       "ticker": "VRT",
       "company": "Vertiv Holdings Co",
       "sector": "Industrials",
       "industry": "Electrical Components & Equipment",
       "cik": "0001674101",
-      "status": "C",
-      "price_usd": 191.54,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": -6.81,
-      "five_day_return_pct": 7.18,
-      "twenty_day_return_pct": 8.44,
-      "rel_return_5d_vs_spy_pct": 7.21,
-      "vol_ratio_20d": 0.82,
-      "pct_from_52w_high": -49.04,
+      "status": "B",
+      "price_usd": 174.77,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": -8.76,
+      "five_day_return_pct": -6.91,
+      "twenty_day_return_pct": -4.37,
+      "rel_return_5d_vs_spy_pct": -5.3,
+      "vol_ratio_20d": 1.18,
+      "pct_from_52w_high": -53.5,
       "triggers": [
-        "52W drawdown -49.04% (<= -25%)"
+        "1D drop -8.76% (<= -7%)",
+        "Sector underperformance -6.70% vs Industrials median (-0.21%)",
+        "52W drawdown -53.50% (<= -25%)"
       ],
       "discovery_lanes": [
         "1. Valuation Compression"
@@ -358,7 +153,7 @@
         "capital_allocation_regime": "cash_compounder",
         "capital_allocation_label_th": "🟢 เครื่องจักรผลิตเงินสดยั่งยืน (Cash Compounder)",
         "quality_score": 97,
-        "priority_rank_score": 106.36,
+        "priority_rank_score": 127.47,
         "metrics": {
           "operating_margin_pct": 20.14,
           "cfo_margin_pct": 25.99,
@@ -410,22 +205,226 @@
       }
     },
     {
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation",
+      "sector": "Information Technology",
+      "industry": "Semiconductors",
+      "cik": "0001045810",
+      "status": "B",
+      "price_usd": 130.87,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": -5.72,
+      "five_day_return_pct": -14.07,
+      "twenty_day_return_pct": -29.77,
+      "rel_return_5d_vs_spy_pct": -12.47,
+      "vol_ratio_20d": 0.86,
+      "pct_from_52w_high": -45.21,
+      "triggers": [
+        "5D drop -14.07% (<= -12%)",
+        "Sector underperformance -8.59% vs Information Technology median (-5.48%)",
+        "52W drawdown -45.21% (<= -25%)"
+      ],
+      "discovery_lanes": [
+        "1. Valuation Compression"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.63x)"
+      ],
+      "evidence_urls": [],
+      "sec_fundamentals_snapshot": {
+        "revenue": {
+          "value": 177837000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "Revenues",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 182,
+          "period_type": "ytd_6m"
+        },
+        "operating_income": {
+          "value": 117270000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "OperatingIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 182,
+          "period_type": "ytd_6m"
+        },
+        "net_income": {
+          "value": 118010000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "NetIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 182,
+          "period_type": "ytd_6m"
+        },
+        "cfo": {
+          "value": 74421000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 182,
+          "period_type": "ytd_6m"
+        },
+        "capex": {
+          "value": 4434000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "PaymentsToAcquireProductiveAssets",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 182,
+          "period_type": "ytd_6m"
+        },
+        "cash": {
+          "value": 22443000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "stale": false
+        },
+        "long_term_debt": {
+          "value": 32366000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "LongTermDebtNoncurrent",
+          "stale": false
+        },
+        "sbc": {
+          "value": 3954000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "ShareBasedCompensation",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 182,
+          "period_type": "ytd_6m"
+        },
+        "fcf": {
+          "value": 69987000000,
+          "start_date": "2026-01-26",
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "period_days": 182,
+          "period_type": "ytd_6m",
+          "stale": false
+        },
+        "fcf_after_sbc": {
+          "value": 66033000000,
+          "start_date": "2026-01-26",
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "period_days": 182,
+          "period_type": "ytd_6m",
+          "stale": false
+        },
+        "net_debt": {
+          "value": 9923000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "stale": false
+        }
+      },
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "YELLOW",
+        "traffic_light_label_th": "🟡 ต้องเช็กจุดเสี่ยงก่อน",
+        "capital_allocation_regime": "cash_compounder",
+        "capital_allocation_label_th": "🟢 เครื่องจักรผลิตเงินสดยั่งยืน (Cash Compounder)",
+        "quality_score": 84,
+        "priority_rank_score": 91.5,
+        "metrics": {
+          "operating_margin_pct": 65.94,
+          "cfo_margin_pct": 41.85,
+          "cash_conversion_ratio": 0.63,
+          "cfo_to_operating_income": 0.63,
+          "fcf_margin_pct": 39.35,
+          "sbc_pct_of_fcf": 5.65,
+          "sbc_pct_of_cfo": 5.31,
+          "net_debt_usd": 9923000000.0,
+          "net_debt_to_cfo_annualized": 0.07,
+          "capex_pct_of_cfo": 5.96,
+          "data_freshness": "fresh"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "warn",
+            "detail_th": "CFO/Net Income = 0.63x (ต่ำกว่า 0.80x) เงินสดเข้าช้ากว่ากำไรทางบัญชี ควรเช็กลูกหนี้/สต็อก"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "pass",
+            "detail_th": "True FCF เป็นบวกแข็งแรง ($66.03B) และ SBC เพียง 5.7% ของ FCF"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "pass",
+            "detail_th": "หนี้สุทธิ $9.92B (0.07x ของ CFO ต่อปี <= 3.0x) อยู่ในระดับคุมได้"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "pass",
+            "detail_th": "Operating Margin แข็งแรงที่ 65.9% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "pass",
+            "detail_th": "ข้อมูลงบ SEC ครบถ้วนและสดใหม่ (งวดล่าสุด 2026-07-26)"
+          }
+        ],
+        "strengths_th": [
+          "สร้าง True FCF หลังหัก SBC ได้จริง ($66.03B)",
+          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.07x)",
+          "Operating Margin แข็งแรง (65.9%)"
+        ],
+        "red_flags_th": [
+          "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.63x)"
+        ],
+        "one_line_verdict_th": "มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (กำไรจริงเป็นเงินสดไหม) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า"
+      }
+    },
+    {
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
       "sector": "Communication Services",
       "industry": "Movies & Entertainment",
       "cik": "0001065280",
       "status": "C",
-      "price_usd": 57.98,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": -3.01,
-      "five_day_return_pct": -4.84,
-      "twenty_day_return_pct": -11.56,
-      "rel_return_5d_vs_spy_pct": -4.81,
-      "vol_ratio_20d": 1.06,
-      "pct_from_52w_high": -46.21,
+      "price_usd": 58.98,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": 1.72,
+      "five_day_return_pct": -4.22,
+      "twenty_day_return_pct": -6.99,
+      "rel_return_5d_vs_spy_pct": -2.61,
+      "vol_ratio_20d": 0.95,
+      "pct_from_52w_high": -45.28,
       "triggers": [
-        "52W drawdown -46.21% (<= -25%)"
+        "52W drawdown -45.28% (<= -25%)"
       ],
       "discovery_lanes": [
         "1. Valuation Compression"
@@ -557,7 +556,7 @@
         "capital_allocation_regime": "cash_compounder",
         "capital_allocation_label_th": "🟢 เครื่องจักรผลิตเงินสดยั่งยืน (Cash Compounder)",
         "quality_score": 91,
-        "priority_rank_score": 103.85,
+        "priority_rank_score": 103.62,
         "metrics": {
           "operating_margin_pct": 33.46,
           "cfo_margin_pct": 27.06,
@@ -615,16 +614,16 @@
       "industry": "Application Software",
       "cik": "0000796343",
       "status": "C",
-      "price_usd": 218.6,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": 0.36,
-      "five_day_return_pct": -6.9,
-      "twenty_day_return_pct": -11.3,
-      "rel_return_5d_vs_spy_pct": -6.86,
-      "vol_ratio_20d": 1.18,
-      "pct_from_52w_high": -38.86,
+      "price_usd": 214.91,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": -1.69,
+      "five_day_return_pct": -5.09,
+      "twenty_day_return_pct": -10.19,
+      "rel_return_5d_vs_spy_pct": -3.48,
+      "vol_ratio_20d": 1.14,
+      "pct_from_52w_high": -39.89,
       "triggers": [
-        "52W drawdown -38.86% (<= -25%)"
+        "52W drawdown -39.89% (<= -25%)"
       ],
       "discovery_lanes": [
         "1. Valuation Compression"
@@ -756,7 +755,7 @@
         "capital_allocation_regime": "cash_compounder",
         "capital_allocation_label_th": "🟢 เครื่องจักรผลิตเงินสดยั่งยืน (Cash Compounder)",
         "quality_score": 93,
-        "priority_rank_score": 102.62,
+        "priority_rank_score": 102.87,
         "metrics": {
           "operating_margin_pct": 35.45,
           "cfo_margin_pct": 38.66,
@@ -814,16 +813,16 @@
       "industry": "Health Care Equipment",
       "cik": "0001035267",
       "status": "C",
-      "price_usd": 421.63,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": 0.63,
-      "five_day_return_pct": -1.99,
-      "twenty_day_return_pct": -10.01,
-      "rel_return_5d_vs_spy_pct": -1.95,
-      "vol_ratio_20d": 0.68,
-      "pct_from_52w_high": -28.88,
+      "price_usd": 419.33,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": -0.55,
+      "five_day_return_pct": -2.22,
+      "twenty_day_return_pct": -7.39,
+      "rel_return_5d_vs_spy_pct": -0.61,
+      "vol_ratio_20d": 0.74,
+      "pct_from_52w_high": -29.27,
       "triggers": [
-        "52W drawdown -28.88% (<= -25%)"
+        "52W drawdown -29.27% (<= -25%)"
       ],
       "discovery_lanes": [
         "1. Valuation Compression"
@@ -945,7 +944,7 @@
         "capital_allocation_regime": "insufficient_data",
         "capital_allocation_label_th": "⚪ ข้อมูลงบไม่ครบหรือเก่าเกินเกณฑ์",
         "quality_score": 82,
-        "priority_rank_score": 66.82,
+        "priority_rank_score": 66.92,
         "metrics": {
           "operating_margin_pct": 27.78,
           "cfo_margin_pct": 36.7,
@@ -1002,16 +1001,16 @@
       "industry": "Copper",
       "cik": "0000831259",
       "status": "C",
-      "price_usd": 54.06,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": 0.45,
-      "five_day_return_pct": 6.48,
-      "twenty_day_return_pct": -6.63,
-      "rel_return_5d_vs_spy_pct": 6.51,
-      "vol_ratio_20d": 1.03,
-      "pct_from_52w_high": -32.2,
+      "price_usd": 52.54,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": -2.81,
+      "five_day_return_pct": 3.61,
+      "twenty_day_return_pct": -11.58,
+      "rel_return_5d_vs_spy_pct": 5.22,
+      "vol_ratio_20d": 0.66,
+      "pct_from_52w_high": -34.11,
       "triggers": [
-        "52W drawdown -32.20% (<= -25%)",
+        "52W drawdown -34.11% (<= -25%)",
         "Recent SEC filing (8-K; latest 2026-11-24)"
       ],
       "discovery_lanes": [
@@ -1132,7 +1131,7 @@
         "capital_allocation_regime": "insufficient_data",
         "capital_allocation_label_th": "⚪ ข้อมูลงบไม่ครบหรือเก่าเกินเกณฑ์",
         "quality_score": 79,
-        "priority_rank_score": 61.75,
+        "priority_rank_score": 62.23,
         "metrics": {
           "operating_margin_pct": 31.53,
           "cfo_margin_pct": 26.82,
@@ -1189,16 +1188,16 @@
       "industry": "Interactive Media & Services",
       "cik": "0001652044",
       "status": "C",
-      "price_usd": 285.39,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": -2.17,
-      "five_day_return_pct": 3.79,
-      "twenty_day_return_pct": 1.0,
-      "rel_return_5d_vs_spy_pct": 3.83,
-      "vol_ratio_20d": 0.75,
-      "pct_from_52w_high": -29.03,
+      "price_usd": 287.75,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": 0.83,
+      "five_day_return_pct": -2.51,
+      "twenty_day_return_pct": 1.04,
+      "rel_return_5d_vs_spy_pct": -0.9,
+      "vol_ratio_20d": 0.66,
+      "pct_from_52w_high": -28.44,
       "triggers": [
-        "52W drawdown -29.03% (<= -25%)",
+        "52W drawdown -28.44% (<= -25%)",
         "Recent SEC filing (8-K; latest 2026-11-24)"
       ],
       "discovery_lanes": [
@@ -1334,7 +1333,7 @@
         "capital_allocation_regime": "strategic_reinvestment",
         "capital_allocation_label_th": "🟡 ลงทุนเชิงกลยุทธ์จากงบดุลแกร่ง (Strategic Reinvestment — รอตรวจ ROIIC)",
         "quality_score": 81,
-        "priority_rank_score": 61.56,
+        "priority_rank_score": 61.41,
         "metrics": {
           "operating_margin_pct": 33.88,
           "cfo_margin_pct": 35.59,
@@ -1392,16 +1391,16 @@
       "industry": "Electric Utilities",
       "cik": "0001868275",
       "status": "C",
-      "price_usd": 248.05,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": -5.86,
-      "five_day_return_pct": 4.18,
-      "twenty_day_return_pct": 3.66,
-      "rel_return_5d_vs_spy_pct": 4.21,
-      "vol_ratio_20d": 0.74,
-      "pct_from_52w_high": -34.09,
+      "price_usd": 243.23,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": -1.94,
+      "five_day_return_pct": 1.47,
+      "twenty_day_return_pct": -2.54,
+      "rel_return_5d_vs_spy_pct": 3.08,
+      "vol_ratio_20d": 0.76,
+      "pct_from_52w_high": -35.37,
       "triggers": [
-        "52W drawdown -34.09% (<= -25%)"
+        "52W drawdown -35.37% (<= -25%)"
       ],
       "discovery_lanes": [
         "1. Valuation Compression"
@@ -1589,16 +1588,16 @@
       "industry": "Hotels, Resorts & Cruise Lines",
       "cik": "0001075531",
       "status": "C",
-      "price_usd": 150.5,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": 1.74,
-      "five_day_return_pct": 0.07,
-      "twenty_day_return_pct": -10.8,
-      "rel_return_5d_vs_spy_pct": 0.11,
-      "vol_ratio_20d": 1.02,
-      "pct_from_52w_high": -31.0,
+      "price_usd": 148.69,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": -1.2,
+      "five_day_return_pct": -0.81,
+      "twenty_day_return_pct": -7.46,
+      "rel_return_5d_vs_spy_pct": 0.8,
+      "vol_ratio_20d": 1.14,
+      "pct_from_52w_high": -31.83,
       "triggers": [
-        "52W drawdown -31.00% (<= -25%)"
+        "52W drawdown -31.83% (<= -25%)"
       ],
       "discovery_lanes": [
         "1. Valuation Compression"
@@ -1793,16 +1792,16 @@
       "industry": "Electrical Components & Equipment",
       "cik": "0001551182",
       "status": "C",
-      "price_usd": 342.78,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": -3.72,
-      "five_day_return_pct": 5.17,
-      "twenty_day_return_pct": 5.14,
-      "rel_return_5d_vs_spy_pct": 5.21,
-      "vol_ratio_20d": 0.73,
-      "pct_from_52w_high": -25.25,
+      "price_usd": 328.21,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": -4.25,
+      "five_day_return_pct": -0.68,
+      "twenty_day_return_pct": -3.66,
+      "rel_return_5d_vs_spy_pct": 0.93,
+      "vol_ratio_20d": 1.0,
+      "pct_from_52w_high": -28.42,
       "triggers": [
-        "52W drawdown -25.25% (<= -25%)"
+        "52W drawdown -28.42% (<= -25%)"
       ],
       "discovery_lanes": [
         "1. Valuation Compression"
@@ -1991,14 +1990,14 @@
       "industry": "Consumer Staples Merchandise Retail",
       "cik": "0000104169",
       "status": "C",
-      "price_usd": 126.76,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": 0.57,
-      "five_day_return_pct": -4.78,
-      "twenty_day_return_pct": -0.75,
-      "rel_return_5d_vs_spy_pct": -4.75,
-      "vol_ratio_20d": 0.8,
-      "pct_from_52w_high": -5.32,
+      "price_usd": 125.72,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": -0.82,
+      "five_day_return_pct": -3.31,
+      "twenty_day_return_pct": 0.16,
+      "rel_return_5d_vs_spy_pct": -1.71,
+      "vol_ratio_20d": 0.9,
+      "pct_from_52w_high": -6.09,
       "triggers": [
         "Recent SEC filing (10-Q; latest 2026-11-30)"
       ],
@@ -2073,22 +2072,22 @@
       }
     },
     {
-      "ticker": "KO",
-      "company": "The Coca-Cola Company",
-      "sector": "Consumer Staples",
-      "industry": "Soft Drinks & Non-alcoholic Beverages",
-      "cik": "0000021344",
+      "ticker": "JPM",
+      "company": "JPMorgan Chase & Co.",
+      "sector": "Financials",
+      "industry": "Diversified Banks",
+      "cik": "0000019617",
       "status": "C",
-      "price_usd": 95.72,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": 0.92,
-      "five_day_return_pct": -1.18,
-      "twenty_day_return_pct": 0.54,
-      "rel_return_5d_vs_spy_pct": -1.15,
-      "vol_ratio_20d": 1.03,
-      "pct_from_52w_high": -3.25,
+      "price_usd": 314.78,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": -0.97,
+      "five_day_return_pct": -2.34,
+      "twenty_day_return_pct": -5.89,
+      "rel_return_5d_vs_spy_pct": -0.73,
+      "vol_ratio_20d": 0.76,
+      "pct_from_52w_high": -13.37,
       "triggers": [
-        "Recent SEC filing (8-K; latest 2026-11-23)"
+        "Recent SEC filing (8-K; latest 2026-12-07)"
       ],
       "discovery_lanes": [
         "5. Capital Allocation / Event"
@@ -2104,7 +2103,7 @@
         "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
       ],
       "evidence_urls": [
-        "https://www.sec.gov/Archives/edgar/data/21344/000155278126000567/e26458_ko-8k.htm"
+        "https://www.sec.gov/Archives/edgar/data/19617/000001961726000424/jpm-20261207.htm"
       ],
       "sec_fundamentals_snapshot": null,
       "sec_missing_fields": [],
@@ -2163,22 +2162,22 @@
       }
     },
     {
-      "ticker": "META",
-      "company": "Meta Platforms, Inc.",
-      "sector": "Communication Services",
-      "industry": "Interactive Media & Services",
-      "cik": "0001326801",
+      "ticker": "AMZN",
+      "company": "Amazon.com, Inc.",
+      "sector": "Consumer Discretionary",
+      "industry": "Broadline Retail",
+      "cik": "0001018724",
       "status": "C",
-      "price_usd": 625.7,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": -0.29,
-      "five_day_return_pct": -0.52,
-      "twenty_day_return_pct": 3.41,
-      "rel_return_5d_vs_spy_pct": -0.49,
-      "vol_ratio_20d": 0.87,
-      "pct_from_52w_high": -19.53,
+      "price_usd": 255.26,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": 0.29,
+      "five_day_return_pct": -1.34,
+      "twenty_day_return_pct": -1.56,
+      "rel_return_5d_vs_spy_pct": 0.26,
+      "vol_ratio_20d": 0.64,
+      "pct_from_52w_high": -10.13,
       "triggers": [
-        "Recent SEC filing (8-K; latest 2026-11-23)"
+        "Recent SEC filing (8-K; latest 2026-12-04)"
       ],
       "discovery_lanes": [
         "5. Capital Allocation / Event"
@@ -2194,7 +2193,7 @@
         "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
       ],
       "evidence_urls": [
-        "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm"
+        "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm"
       ],
       "sec_fundamentals_snapshot": null,
       "sec_missing_fields": [],
@@ -2259,14 +2258,14 @@
       "industry": "Industrial Gases",
       "cik": "0001707925",
       "status": "C",
-      "price_usd": 528.92,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": 0.15,
-      "five_day_return_pct": -0.39,
-      "twenty_day_return_pct": 1.79,
-      "rel_return_5d_vs_spy_pct": -0.36,
-      "vol_ratio_20d": 0.84,
-      "pct_from_52w_high": -2.63,
+      "price_usd": 522.16,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": -1.28,
+      "five_day_return_pct": -1.24,
+      "twenty_day_return_pct": 1.65,
+      "rel_return_5d_vs_spy_pct": 0.37,
+      "vol_ratio_20d": 0.79,
+      "pct_from_52w_high": -3.87,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-12-01)"
       ],
@@ -2349,14 +2348,14 @@
       "industry": "Specialty Chemicals",
       "cik": "0000089800",
       "status": "C",
-      "price_usd": 362.5,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": 0.55,
-      "five_day_return_pct": -0.2,
-      "twenty_day_return_pct": 4.1,
-      "rel_return_5d_vs_spy_pct": -0.17,
-      "vol_ratio_20d": 0.66,
-      "pct_from_52w_high": -1.79,
+      "price_usd": 360.26,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": -0.62,
+      "five_day_return_pct": 0.19,
+      "twenty_day_return_pct": 4.94,
+      "rel_return_5d_vs_spy_pct": 1.8,
+      "vol_ratio_20d": 0.57,
+      "pct_from_52w_high": -2.4,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-11-30)"
       ],
@@ -2433,110 +2432,20 @@
       }
     },
     {
-      "ticker": "AMZN",
-      "company": "Amazon.com, Inc.",
-      "sector": "Consumer Discretionary",
-      "industry": "Broadline Retail",
-      "cik": "0001018724",
-      "status": "C",
-      "price_usd": 254.52,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": -1.65,
-      "five_day_return_pct": 0.16,
-      "twenty_day_return_pct": -2.19,
-      "rel_return_5d_vs_spy_pct": 0.19,
-      "vol_ratio_20d": 0.79,
-      "pct_from_52w_high": -10.39,
-      "triggers": [
-        "Recent SEC filing (8-K; latest 2026-12-04)"
-      ],
-      "discovery_lanes": [
-        "5. Capital Allocation / Event"
-      ],
-      "valuation_status": "not_ready",
-      "fair_value_bear": null,
-      "fair_value_base": null,
-      "fair_value_bull": null,
-      "business_thesis": null,
-      "variant_perception": null,
-      "falsifiers": [],
-      "value_trap_flags": [
-        "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
-      ],
-      "evidence_urls": [
-        "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm"
-      ],
-      "sec_fundamentals_snapshot": null,
-      "sec_missing_fields": [],
-      "quality_assessment": {
-        "traffic_light": "RED",
-        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
-        "capital_allocation_regime": "insufficient_data",
-        "capital_allocation_label_th": "⚪ ข้อมูลงบไม่ครบหรือเก่าเกินเกณฑ์",
-        "quality_score": null,
-        "priority_rank_score": -50.0,
-        "metrics": {
-          "operating_margin_pct": null,
-          "cfo_margin_pct": null,
-          "cash_conversion_ratio": null,
-          "cfo_to_operating_income": null,
-          "fcf_margin_pct": null,
-          "sbc_pct_of_fcf": null,
-          "sbc_pct_of_cfo": null,
-          "net_debt_usd": null,
-          "net_debt_to_cfo_annualized": null,
-          "capex_pct_of_cfo": null,
-          "data_freshness": "missing"
-        },
-        "fake_rich_checks": [
-          {
-            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
-            "status": "unknown",
-            "detail_th": "ขาดข้อมูล CFO หรือกำไรสุทธิในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์ จึงยังไม่คำนวณ"
-          },
-          {
-            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
-            "status": "unknown",
-            "detail_th": "ไม่มีข้อมูล FCF งวดล่าสุดใน SEC XBRL (ต้องเปิดงบกระแสเงินสดใน 10-Q เช็กเอง)"
-          },
-          {
-            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
-            "status": "unknown",
-            "detail_th": "ขาดข้อมูลงบดุล (เงินสดหรือหนี้ระยะยาว) งวดล่าสุด/ข้อมูลเก่าเกินเกณฑ์"
-          },
-          {
-            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
-            "status": "unknown",
-            "detail_th": "ขาดข้อมูลรายได้หรือกำไรจากการดำเนินงานในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์"
-          },
-          {
-            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
-            "status": "fail",
-            "detail_th": "ไม่มีข้อมูลงบการเงิน SEC ในรอบสแกนนี้ (ต้องดึงงบ 10-Q/10-K ก่อนวิเคราะห์)"
-          }
-        ],
-        "strengths_th": [],
-        "red_flags_th": [
-          "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
-        ],
-        "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
-      }
-    },
-    {
       "ticker": "DUK",
       "company": "Duke Energy Corporation",
       "sector": "Utilities",
       "industry": "Electric Utilities",
       "cik": "0001326160",
       "status": "C",
-      "price_usd": 132.17,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": 0.62,
-      "five_day_return_pct": 0.2,
-      "twenty_day_return_pct": 2.47,
-      "rel_return_5d_vs_spy_pct": 0.23,
-      "vol_ratio_20d": 0.74,
-      "pct_from_52w_high": 0.0,
+      "price_usd": 132.09,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": -0.06,
+      "five_day_return_pct": 0.92,
+      "twenty_day_return_pct": 4.25,
+      "rel_return_5d_vs_spy_pct": 2.53,
+      "vol_ratio_20d": 0.61,
+      "pct_from_52w_high": -0.06,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-11-30)"
       ],
@@ -2613,110 +2522,20 @@
       }
     },
     {
-      "ticker": "V",
-      "company": "Visa Inc.",
-      "sector": "Financials",
-      "industry": "Transaction & Payment Processing Services",
-      "cik": "0001403161",
-      "status": "C",
-      "price_usd": 430.97,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": 0.15,
-      "five_day_return_pct": 0.33,
-      "twenty_day_return_pct": 2.17,
-      "rel_return_5d_vs_spy_pct": 0.36,
-      "vol_ratio_20d": 0.68,
-      "pct_from_52w_high": -1.1,
-      "triggers": [
-        "Recent SEC filing (8-K; latest 2026-11-23)"
-      ],
-      "discovery_lanes": [
-        "5. Capital Allocation / Event"
-      ],
-      "valuation_status": "not_ready",
-      "fair_value_bear": null,
-      "fair_value_base": null,
-      "fair_value_bull": null,
-      "business_thesis": null,
-      "variant_perception": null,
-      "falsifiers": [],
-      "value_trap_flags": [
-        "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
-      ],
-      "evidence_urls": [
-        "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000143/v-20261118.htm"
-      ],
-      "sec_fundamentals_snapshot": null,
-      "sec_missing_fields": [],
-      "quality_assessment": {
-        "traffic_light": "RED",
-        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
-        "capital_allocation_regime": "insufficient_data",
-        "capital_allocation_label_th": "⚪ ข้อมูลงบไม่ครบหรือเก่าเกินเกณฑ์",
-        "quality_score": null,
-        "priority_rank_score": -50.0,
-        "metrics": {
-          "operating_margin_pct": null,
-          "cfo_margin_pct": null,
-          "cash_conversion_ratio": null,
-          "cfo_to_operating_income": null,
-          "fcf_margin_pct": null,
-          "sbc_pct_of_fcf": null,
-          "sbc_pct_of_cfo": null,
-          "net_debt_usd": null,
-          "net_debt_to_cfo_annualized": null,
-          "capex_pct_of_cfo": null,
-          "data_freshness": "missing"
-        },
-        "fake_rich_checks": [
-          {
-            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
-            "status": "unknown",
-            "detail_th": "ขาดข้อมูล CFO หรือกำไรสุทธิในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์ จึงยังไม่คำนวณ"
-          },
-          {
-            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
-            "status": "unknown",
-            "detail_th": "ไม่มีข้อมูล FCF งวดล่าสุดใน SEC XBRL (ต้องเปิดงบกระแสเงินสดใน 10-Q เช็กเอง)"
-          },
-          {
-            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
-            "status": "unknown",
-            "detail_th": "ขาดข้อมูลงบดุล (เงินสดหรือหนี้ระยะยาว) งวดล่าสุด/ข้อมูลเก่าเกินเกณฑ์"
-          },
-          {
-            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
-            "status": "unknown",
-            "detail_th": "ขาดข้อมูลรายได้หรือกำไรจากการดำเนินงานในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์"
-          },
-          {
-            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
-            "status": "fail",
-            "detail_th": "ไม่มีข้อมูลงบการเงิน SEC ในรอบสแกนนี้ (ต้องดึงงบ 10-Q/10-K ก่อนวิเคราะห์)"
-          }
-        ],
-        "strengths_th": [],
-        "red_flags_th": [
-          "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
-        ],
-        "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
-      }
-    },
-    {
       "ticker": "AMT",
       "company": "American Tower Corporation",
       "sector": "Real Estate",
       "industry": "Telecom Tower REITs",
       "cik": "0001053507",
       "status": "C",
-      "price_usd": 187.78,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": 3.3,
-      "five_day_return_pct": 1.54,
-      "twenty_day_return_pct": -3.2,
-      "rel_return_5d_vs_spy_pct": 1.57,
-      "vol_ratio_20d": 1.0,
-      "pct_from_52w_high": -3.63,
+      "price_usd": 188.84,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": 0.56,
+      "five_day_return_pct": 2.31,
+      "twenty_day_return_pct": 0.03,
+      "rel_return_5d_vs_spy_pct": 3.92,
+      "vol_ratio_20d": 0.88,
+      "pct_from_52w_high": -3.09,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-12-04)"
       ],
@@ -2735,8 +2554,7 @@
       ],
       "evidence_urls": [
         "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000175/amt-20261203.htm",
-        "https://www.sec.gov/Archives/edgar/data/1053507/000119312526478472/d114688d8k.htm",
-        "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000169/amt-20261123.htm"
+        "https://www.sec.gov/Archives/edgar/data/1053507/000119312526478472/d114688d8k.htm"
       ],
       "sec_fundamentals_snapshot": null,
       "sec_missing_fields": [],
@@ -2801,14 +2619,14 @@
       "industry": "Electric Utilities",
       "cik": "0000753308",
       "status": "C",
-      "price_usd": 87.44,
-      "price_asof": "2026-12-04",
-      "one_day_return_pct": 0.0,
-      "five_day_return_pct": 2.93,
-      "twenty_day_return_pct": -0.19,
-      "rel_return_5d_vs_spy_pct": 2.96,
-      "vol_ratio_20d": 0.72,
-      "pct_from_52w_high": -8.67,
+      "price_usd": 87.03,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": -0.47,
+      "five_day_return_pct": 2.39,
+      "twenty_day_return_pct": 0.83,
+      "rel_return_5d_vs_spy_pct": 4.0,
+      "vol_ratio_20d": 0.87,
+      "pct_from_52w_high": -9.1,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-12-04)"
       ],
@@ -2828,6 +2646,96 @@
       "evidence_urls": [
         "https://www.sec.gov/Archives/edgar/data/753308/000075330826000092/nee-20261204.htm",
         "https://www.sec.gov/Archives/edgar/data/753308/000075330826000090/nee-20261202.htm"
+      ],
+      "sec_fundamentals_snapshot": null,
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "RED",
+        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
+        "capital_allocation_regime": "insufficient_data",
+        "capital_allocation_label_th": "⚪ ข้อมูลงบไม่ครบหรือเก่าเกินเกณฑ์",
+        "quality_score": null,
+        "priority_rank_score": -50.0,
+        "metrics": {
+          "operating_margin_pct": null,
+          "cfo_margin_pct": null,
+          "cash_conversion_ratio": null,
+          "cfo_to_operating_income": null,
+          "fcf_margin_pct": null,
+          "sbc_pct_of_fcf": null,
+          "sbc_pct_of_cfo": null,
+          "net_debt_usd": null,
+          "net_debt_to_cfo_annualized": null,
+          "capex_pct_of_cfo": null,
+          "data_freshness": "missing"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูล CFO หรือกำไรสุทธิในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์ จึงยังไม่คำนวณ"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "unknown",
+            "detail_th": "ไม่มีข้อมูล FCF งวดล่าสุดใน SEC XBRL (ต้องเปิดงบกระแสเงินสดใน 10-Q เช็กเอง)"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลงบดุล (เงินสดหรือหนี้ระยะยาว) งวดล่าสุด/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "unknown",
+            "detail_th": "ขาดข้อมูลรายได้หรือกำไรจากการดำเนินงานในงวดเดียวกัน/ข้อมูลเก่าเกินเกณฑ์"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "fail",
+            "detail_th": "ไม่มีข้อมูลงบการเงิน SEC ในรอบสแกนนี้ (ต้องดึงงบ 10-Q/10-K ก่อนวิเคราะห์)"
+          }
+        ],
+        "strengths_th": [],
+        "red_flags_th": [
+          "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+        ],
+        "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
+      }
+    },
+    {
+      "ticker": "LLY",
+      "company": "Eli Lilly and Company",
+      "sector": "Health Care",
+      "industry": "Pharmaceuticals",
+      "cik": "0000059478",
+      "status": "C",
+      "price_usd": 1428.54,
+      "price_asof": "2026-12-07",
+      "one_day_return_pct": 0.31,
+      "five_day_return_pct": 2.45,
+      "twenty_day_return_pct": 5.63,
+      "rel_return_5d_vs_spy_pct": 4.06,
+      "vol_ratio_20d": 0.89,
+      "pct_from_52w_high": -1.04,
+      "triggers": [
+        "Recent SEC filing (8-K; latest 2026-12-07)"
+      ],
+      "discovery_lanes": [
+        "5. Capital Allocation / Event"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
+      ],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm"
       ],
       "sec_fundamentals_snapshot": null,
       "sec_missing_fields": [],
