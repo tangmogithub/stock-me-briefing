@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "run_id": "2026-12-08-001",
+  "run_id": "2026-12-08-002",
   "market_asof_date": "2026-12-08",
   "candidates": [
     {
@@ -117,6 +117,22 @@
           "period_days": 273,
           "period_type": "ytd_9m"
         },
+        "inventory": {
+          "value": 3288400000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
+          "form": "10-Q",
+          "tag": "InventoryNet",
+          "stale": false
+        },
+        "accounts_receivable": {
+          "value": 4379700000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
+          "form": "10-Q",
+          "tag": "AccountsReceivableNetCurrent",
+          "stale": false
+        },
         "fcf": {
           "value": 2235600000,
           "start_date": "2026-01-01",
@@ -201,6 +217,20 @@
         ],
         "red_flags_th": [],
         "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า"
+      },
+      "valuation_anchors": {
+        "market_cap_usd": 68868055040.0,
+        "forward_pe": 18.05,
+        "trailing_pe": 33.43,
+        "forward_eps": 9.91,
+        "trailing_eps": 5.35,
+        "implied_forward_eps_growth_pct": 85.23,
+        "revenue_growth_yoy_pct": 61.2,
+        "earnings_growth_yoy_pct": 91.2,
+        "source": "yfinance_consensus",
+        "true_fcf_yield_pct": 4.24,
+        "inventory_usd": 3288400000,
+        "accounts_receivable_usd": 4379700000
       }
     },
     {
@@ -320,6 +350,22 @@
           "period_days": 182,
           "period_type": "ytd_6m"
         },
+        "inventory": {
+          "value": 31575000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "InventoryNet",
+          "stale": false
+        },
+        "accounts_receivable": {
+          "value": 63059000000,
+          "end_date": "2026-07-26",
+          "filing_date": "2026-08-26",
+          "form": "10-Q",
+          "tag": "AccountsReceivableNetCurrent",
+          "stale": false
+        },
         "fcf": {
           "value": 69987000000,
           "start_date": "2026-01-26",
@@ -405,6 +451,20 @@
           "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.63x)"
         ],
         "one_line_verdict_th": "มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (กำไรจริงเป็นเงินสดไหม) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า"
+      },
+      "valuation_anchors": {
+        "market_cap_usd": 3135729303552.0,
+        "forward_pe": 7.82,
+        "trailing_pe": 13.95,
+        "forward_eps": 16.61,
+        "trailing_eps": 9.31,
+        "implied_forward_eps_growth_pct": 78.41,
+        "revenue_growth_yoy_pct": 103.2,
+        "earnings_growth_yoy_pct": 107.7,
+        "source": "yfinance_consensus",
+        "true_fcf_yield_pct": 4.22,
+        "inventory_usd": 31575000000,
+        "accounts_receivable_usd": 63059000000
       }
     },
     {
@@ -520,6 +580,8 @@
           "period_days": 273,
           "period_type": "ytd_9m"
         },
+        "inventory": null,
+        "accounts_receivable": null,
         "fcf": {
           "value": 9502756000,
           "start_date": "2026-01-01",
@@ -604,6 +666,20 @@
         ],
         "red_flags_th": [],
         "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า"
+      },
+      "valuation_anchors": {
+        "market_cap_usd": 244162134016.0,
+        "forward_pe": 15.79,
+        "trailing_pe": 17.18,
+        "forward_eps": 3.77,
+        "trailing_eps": 3.46,
+        "implied_forward_eps_growth_pct": 8.96,
+        "revenue_growth_yoy_pct": 11.8,
+        "earnings_growth_yoy_pct": 47.5,
+        "source": "yfinance_consensus",
+        "true_fcf_yield_pct": 4.98,
+        "inventory_usd": null,
+        "accounts_receivable_usd": null
       }
     },
     {
@@ -719,6 +795,15 @@
           "period_days": 273,
           "period_type": "ytd_9m"
         },
+        "inventory": null,
+        "accounts_receivable": {
+          "value": 2081000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "AccountsReceivableNetCurrent",
+          "stale": false
+        },
         "fcf": {
           "value": 7466000000,
           "start_date": "2025-11-29",
@@ -803,6 +888,20 @@
         ],
         "red_flags_th": [],
         "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า"
+      },
+      "valuation_anchors": {
+        "market_cap_usd": 85849735168.0,
+        "forward_pe": 7.99,
+        "trailing_pe": 12.32,
+        "forward_eps": 27.6,
+        "trailing_eps": 17.91,
+        "implied_forward_eps_growth_pct": 54.1,
+        "revenue_growth_yoy_pct": 12.9,
+        "earnings_growth_yoy_pct": 10.5,
+        "source": "yfinance_consensus",
+        "true_fcf_yield_pct": 9.16,
+        "inventory_usd": null,
+        "accounts_receivable_usd": 2081000000
       }
     },
     {
@@ -911,6 +1010,22 @@
           "period_days": 273,
           "period_type": "ytd_9m"
         },
+        "inventory": {
+          "value": 2128200000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "tag": "InventoryNet",
+          "stale": false
+        },
+        "accounts_receivable": {
+          "value": 1721300000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-21",
+          "form": "10-Q",
+          "tag": "AccountsReceivableNetCurrent",
+          "stale": false
+        },
         "fcf": {
           "value": 2868000000,
           "start_date": "2026-01-01",
@@ -991,6 +1106,20 @@
         ],
         "red_flags_th": [],
         "one_line_verdict_th": "มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (ฐานะหนี้สินปลอดภัยไหม / ความสดใหม่และความครบถ้วนของงบ SEC) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า"
+      },
+      "valuation_anchors": {
+        "market_cap_usd": 146689228800.0,
+        "forward_pe": 33.94,
+        "trailing_pe": 51.17,
+        "forward_eps": 12.47,
+        "trailing_eps": 8.27,
+        "implied_forward_eps_growth_pct": 50.79,
+        "revenue_growth_yoy_pct": 21.7,
+        "earnings_growth_yoy_pct": -23.6,
+        "source": "yfinance_consensus",
+        "true_fcf_yield_pct": 2.04,
+        "inventory_usd": 2128200000,
+        "accounts_receivable_usd": 1721300000
       }
     },
     {
@@ -1106,6 +1235,22 @@
           "period_days": 273,
           "period_type": "ytd_9m"
         },
+        "inventory": {
+          "value": 5018000000,
+          "end_date": "2013-12-31",
+          "filing_date": "2014-02-27",
+          "form": "10-K",
+          "tag": "InventoryNet",
+          "stale": true
+        },
+        "accounts_receivable": {
+          "value": 880000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-06",
+          "form": "10-Q",
+          "tag": "AccountsReceivableNetCurrent",
+          "stale": false
+        },
         "fcf": null,
         "fcf_after_sbc": null,
         "net_debt": {
@@ -1174,6 +1319,20 @@
         ],
         "red_flags_th": [],
         "one_line_verdict_th": "มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน / ความสดใหม่และความครบถ้วนของงบ SEC) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า"
+      },
+      "valuation_anchors": {
+        "market_cap_usd": 75778973696.0,
+        "forward_pe": 12.61,
+        "trailing_pe": 22.19,
+        "forward_eps": 4.19,
+        "trailing_eps": 2.38,
+        "implied_forward_eps_growth_pct": 76.05,
+        "revenue_growth_yoy_pct": 8.2,
+        "earnings_growth_yoy_pct": 76.1,
+        "source": "yfinance_consensus",
+        "true_fcf_yield_pct": null,
+        "inventory_usd": null,
+        "accounts_receivable_usd": 880000000
       }
     },
     {
@@ -1289,6 +1448,22 @@
           "period_days": 273,
           "period_type": "ytd_9m"
         },
+        "inventory": {
+          "value": 13308000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-29",
+          "form": "10-Q",
+          "tag": "InventoryNet",
+          "stale": false
+        },
+        "accounts_receivable": {
+          "value": 72784000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-29",
+          "form": "10-Q",
+          "tag": "AccountsReceivableNetCurrent",
+          "stale": false
+        },
         "fcf": {
           "value": -4804000000,
           "start_date": "2026-01-01",
@@ -1373,6 +1548,20 @@
         ],
         "red_flags_th": [],
         "one_line_verdict_th": "ธุรกิจหลักสร้างเงินสดแกร่งและงบดุลทนทานเมื่อน้ำลด แต่กำลังทุ่ม CapEx เชิงกลยุทธ์จน FCF ติดลบชั่วคราว — น่าเจาะลึก 10-Q/10-K เพื่อแยก Growth CapEx และตรวจความคุ้มค่า (ROIIC) ก่อนประเมินมูลค่า"
+      },
+      "valuation_anchors": {
+        "market_cap_usd": 3498257416192.0,
+        "forward_pe": 18.47,
+        "trailing_pe": 14.86,
+        "forward_eps": 15.41,
+        "trailing_eps": 19.15,
+        "implied_forward_eps_growth_pct": -19.53,
+        "revenue_growth_yoy_pct": 24.7,
+        "earnings_growth_yoy_pct": -26.2,
+        "source": "yfinance_consensus",
+        "true_fcf_yield_pct": -1.08,
+        "inventory_usd": 13308000000,
+        "accounts_receivable_usd": 72784000000
       }
     },
     {
@@ -1492,6 +1681,22 @@
           "period_days": 365,
           "period_type": "annual"
         },
+        "inventory": {
+          "value": 3368000000,
+          "end_date": "2026-06-30",
+          "filing_date": "2026-08-06",
+          "form": "10-Q",
+          "tag": "InventoryNet",
+          "stale": false
+        },
+        "accounts_receivable": {
+          "value": 4661000000,
+          "end_date": "2026-06-30",
+          "filing_date": "2026-08-06",
+          "form": "10-Q",
+          "tag": "AccountsReceivableNetCurrent",
+          "stale": false
+        },
         "fcf": {
           "value": -968000000,
           "start_date": "2026-01-01",
@@ -1570,6 +1775,20 @@
           "ภาระหนี้สูงมาก (Net Debt/CFO 5.88x)"
         ],
         "one_line_verdict_th": "พบสัญญาณเสี่ยงสำคัญ (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน / ฐานะหนี้สินปลอดภัยไหม) — ระวังกับดักมูลค่า ควรข้ามหรือรอหลักฐานการฟื้นตัวก่อน"
+      },
+      "valuation_anchors": {
+        "market_cap_usd": 84428234752.0,
+        "forward_pe": 17.91,
+        "trailing_pe": 19.3,
+        "forward_eps": 13.41,
+        "trailing_eps": 12.44,
+        "implied_forward_eps_growth_pct": 7.8,
+        "revenue_growth_yoy_pct": 45.4,
+        "earnings_growth_yoy_pct": 74.5,
+        "source": "yfinance_consensus",
+        "true_fcf_yield_pct": null,
+        "inventory_usd": 3368000000,
+        "accounts_receivable_usd": 4661000000
       }
     },
     {
@@ -1687,6 +1906,15 @@
           "period_days": 273,
           "period_type": "ytd_9m"
         },
+        "inventory": null,
+        "accounts_receivable": {
+          "value": 1680000000,
+          "end_date": "2019-12-31",
+          "filing_date": "2020-05-07",
+          "form": "10-Q",
+          "tag": "AccountsReceivableNetCurrent",
+          "stale": true
+        },
         "fcf": {
           "value": 7820000000,
           "start_date": "2026-01-01",
@@ -1774,6 +2002,20 @@
           "ข้อมูลงบ SEC หลักเก่าเกินเกณฑ์ (กำไรสุทธิ)"
         ],
         "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
+      },
+      "valuation_anchors": {
+        "market_cap_usd": 112536879104.0,
+        "forward_pe": 12.35,
+        "trailing_pe": 16.41,
+        "forward_eps": 12.25,
+        "trailing_eps": 9.22,
+        "implied_forward_eps_growth_pct": 32.86,
+        "revenue_growth_yoy_pct": -1.3,
+        "earnings_growth_yoy_pct": 6.8,
+        "source": "yfinance_consensus",
+        "true_fcf_yield_pct": 8.78,
+        "inventory_usd": null,
+        "accounts_receivable_usd": null
       }
     },
     {
@@ -1892,6 +2134,22 @@
           "period_days": 365,
           "period_type": "annual"
         },
+        "inventory": {
+          "value": 5941000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-03",
+          "form": "10-Q",
+          "tag": "InventoryNet",
+          "stale": false
+        },
+        "accounts_receivable": {
+          "value": 7150000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-03",
+          "form": "10-Q",
+          "tag": "ReceivablesNetCurrent",
+          "stale": false
+        },
         "fcf": {
           "value": 2222000000,
           "start_date": "2026-01-01",
@@ -1972,6 +2230,20 @@
           "ข้อมูลงบ SEC หลักเก่าเกินเกณฑ์ (กำไรจากการดำเนินงาน)"
         ],
         "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
+      },
+      "valuation_anchors": {
+        "market_cap_usd": 127824265216.0,
+        "forward_pe": 19.98,
+        "trailing_pe": 32.87,
+        "forward_eps": 16.47,
+        "trailing_eps": 10.01,
+        "implied_forward_eps_growth_pct": 64.54,
+        "revenue_growth_yoy_pct": 28.0,
+        "earnings_growth_yoy_pct": 7.0,
+        "source": "yfinance_consensus",
+        "true_fcf_yield_pct": null,
+        "inventory_usd": 5941000000,
+        "accounts_receivable_usd": 7150000000
       }
     },
     {
@@ -2062,7 +2334,8 @@
           "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
         ],
         "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
-      }
+      },
+      "valuation_anchors": null
     },
     {
       "ticker": "TMUS",
@@ -2153,7 +2426,8 @@
           "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
         ],
         "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
-      }
+      },
+      "valuation_anchors": null
     },
     {
       "ticker": "AMZN",
@@ -2243,7 +2517,8 @@
           "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
         ],
         "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
-      }
+      },
+      "valuation_anchors": null
     },
     {
       "ticker": "LIN",
@@ -2333,7 +2608,8 @@
           "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
         ],
         "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
-      }
+      },
+      "valuation_anchors": null
     },
     {
       "ticker": "WMT",
@@ -2421,7 +2697,8 @@
           "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
         ],
         "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
-      }
+      },
+      "valuation_anchors": null
     },
     {
       "ticker": "NEE",
@@ -2512,7 +2789,8 @@
           "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
         ],
         "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
-      }
+      },
+      "valuation_anchors": null
     },
     {
       "ticker": "SHW",
@@ -2602,7 +2880,8 @@
           "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
         ],
         "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
-      }
+      },
+      "valuation_anchors": null
     },
     {
       "ticker": "DUK",
@@ -2692,7 +2971,8 @@
           "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
         ],
         "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
-      }
+      },
+      "valuation_anchors": null
     },
     {
       "ticker": "META",
@@ -2782,7 +3062,8 @@
           "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
         ],
         "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
-      }
+      },
+      "valuation_anchors": null
     },
     {
       "ticker": "AMT",
@@ -2873,7 +3154,8 @@
           "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
         ],
         "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
-      }
+      },
+      "valuation_anchors": null
     },
     {
       "ticker": "LLY",
@@ -2963,7 +3245,8 @@
           "ยังไม่มีข้อมูลงบ SEC ในรอบสแกนนี้"
         ],
         "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
-      }
+      },
+      "valuation_anchors": null
     }
   ]
 }
