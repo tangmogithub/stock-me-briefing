@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "fetched_at_utc": "2026-12-08T23:24:03Z",
+  "fetched_at_utc": "2026-12-08T23:43:30Z",
   "market_asof_date": "2026-12-08",
   "coverage": {
     "symbols_ok": 13,
@@ -89,16 +89,16 @@
       "name_th": "ธนาคารกลางญี่ปุ่น (BOJ)",
       "proxy_symbol": "USDJPY=X",
       "proxy_label": "อัตราแลกเปลี่ยน USD/JPY (Yen Carry Proxy)",
-      "primary_value": 160.73,
+      "primary_value": 160.75,
       "primary_unit": "JPY",
       "secondary_value": null,
       "secondary_label": null,
-      "chg_5d": 0.7,
-      "chg_20d": 1.74,
+      "chg_5d": 0.72,
+      "chg_20d": 1.75,
       "chg_unit": "pct",
       "watch_signal_th": "จับตา USD/JPY — ตัววัดความเสี่ยง 'Yen Carry Trade' ที่เขย่าตลาดหุ้นโลกได้ในข้ามคืน",
       "how_it_affects_stocks_th": "กองทุนโลกชอบกู้เงินเยนดอกเบี้ยต่ำมาซื้อหุ้นสหรัฐฯ หาก BOJ ส่งสัญญาณขึ้นดอกเบี้ยจนเงินเยนแข็งค่าเร็ว (USD/JPY ร่วงแรง) กองทุนจะถูกบังคับขายหุ้นสหรัฐฯ เพื่อนำเงินไปคืนหนี้เยน",
-      "current_reading_th": "USD/JPY อยู่ที่ 160.73 (5 วัน +0.70%, 20 วัน +1.74%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
+      "current_reading_th": "USD/JPY อยู่ที่ 160.75 (5 วัน +0.72%, 20 วัน +1.75%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
     },
     {
       "code": "PBOC",
