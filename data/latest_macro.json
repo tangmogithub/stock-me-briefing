@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "fetched_at_utc": "2026-12-08T23:43:30Z",
+  "fetched_at_utc": "2026-12-08T23:50:13Z",
   "market_asof_date": "2026-12-08",
   "coverage": {
     "symbols_ok": 13,
@@ -77,28 +77,28 @@
       "primary_unit": "USD",
       "secondary_value": 104.75,
       "secondary_label": "Dollar Index (DXY)",
-      "chg_5d": -0.14,
-      "chg_20d": -3.17,
+      "chg_5d": -0.12,
+      "chg_20d": -3.14,
       "chg_unit": "pct",
       "watch_signal_th": "ดูค่าเงินยูโรเทียบดอลลาร์ (EUR/USD) เพื่อวัดส่วนต่างดอกเบี้ยสหรัฐฯ–ยุโรป",
       "how_it_affects_stocks_th": "บริษัทยักษ์ใหญ่ใน S&P 500 ขายของในยุโรปเยอะ หากยูโรอ่อนหนักเมื่อเทียบกับดอลลาร์ รายได้จากยุโรปเมื่อแปลงกลับเป็นดอลลาร์จะหดตัว (FX Headwind)",
-      "current_reading_th": "EUR/USD เคลื่อนไหวทรงตัวที่ 1.087 (5 วัน -0.14%, 20 วัน -3.17%) ยังไม่เกิดความต่างด้านดอกเบี้ยรุนแรง"
+      "current_reading_th": "EUR/USD เคลื่อนไหวทรงตัวที่ 1.087 (5 วัน -0.12%, 20 วัน -3.14%) ยังไม่เกิดความต่างด้านดอกเบี้ยรุนแรง"
     },
     {
       "code": "BOJ",
       "name_th": "ธนาคารกลางญี่ปุ่น (BOJ)",
       "proxy_symbol": "USDJPY=X",
       "proxy_label": "อัตราแลกเปลี่ยน USD/JPY (Yen Carry Proxy)",
-      "primary_value": 160.75,
+      "primary_value": 160.71,
       "primary_unit": "JPY",
       "secondary_value": null,
       "secondary_label": null,
-      "chg_5d": 0.72,
-      "chg_20d": 1.75,
+      "chg_5d": 0.69,
+      "chg_20d": 1.73,
       "chg_unit": "pct",
       "watch_signal_th": "จับตา USD/JPY — ตัววัดความเสี่ยง 'Yen Carry Trade' ที่เขย่าตลาดหุ้นโลกได้ในข้ามคืน",
       "how_it_affects_stocks_th": "กองทุนโลกชอบกู้เงินเยนดอกเบี้ยต่ำมาซื้อหุ้นสหรัฐฯ หาก BOJ ส่งสัญญาณขึ้นดอกเบี้ยจนเงินเยนแข็งค่าเร็ว (USD/JPY ร่วงแรง) กองทุนจะถูกบังคับขายหุ้นสหรัฐฯ เพื่อนำเงินไปคืนหนี้เยน",
-      "current_reading_th": "USD/JPY อยู่ที่ 160.75 (5 วัน +0.72%, 20 วัน +1.75%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
+      "current_reading_th": "USD/JPY อยู่ที่ 160.71 (5 วัน +0.69%, 20 วัน +1.73%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
     },
     {
       "code": "PBOC",
