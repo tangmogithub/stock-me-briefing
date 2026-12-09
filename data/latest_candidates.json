@@ -1,26 +1,542 @@
 {
   "schema_version": "1.0",
-  "run_id": "2026-12-08-004",
-  "market_asof_date": "2026-12-08",
+  "run_id": "2026-12-09-002",
+  "market_asof_date": "2026-12-09",
   "candidates": [
+    {
+      "ticker": "ADBE",
+      "company": "Adobe Inc.",
+      "sector": "Information Technology",
+      "industry": "Application Software",
+      "cik": "0000796343",
+      "status": "B",
+      "price_usd": 208.1,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": -5.66,
+      "five_day_return_pct": -6.6,
+      "twenty_day_return_pct": -12.08,
+      "rel_return_5d_vs_spy_pct": -4.69,
+      "vol_ratio_20d": 3.13,
+      "pct_from_52w_high": -41.8,
+      "triggers": [
+        "Volume spike 3.13x 20D avg (>= 2.5x)",
+        "52W drawdown -41.80% (<= -25%)",
+        "Recent SEC filing (8-K; latest 2026-12-09)"
+      ],
+      "discovery_lanes": [
+        "1. Valuation Compression",
+        "5. Capital Allocation / Event"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbe-20261209.htm"
+      ],
+      "latest_10q_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm",
+      "latest_10q_form": "10-Q",
+      "latest_10q_date": "2026-09-22",
+      "sec_fundamentals_snapshot": {
+        "revenue": {
+          "value": 19776000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "Revenues",
+          "stale": false,
+          "start_date": "2025-11-29",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "operating_income": {
+          "value": 7010000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "OperatingIncomeLoss",
+          "stale": false,
+          "start_date": "2025-11-29",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "net_income": {
+          "value": 5428000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "NetIncomeLoss",
+          "stale": false,
+          "start_date": "2025-11-29",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cfo": {
+          "value": 7646000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "stale": false,
+          "start_date": "2025-11-29",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "capex": {
+          "value": 180000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "stale": false,
+          "start_date": "2025-11-29",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cash": {
+          "value": 4359000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "stale": false
+        },
+        "long_term_debt": {
+          "value": 4766000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "LongTermDebt",
+          "stale": false
+        },
+        "sbc": {
+          "value": 1582000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "ShareBasedCompensation",
+          "stale": false,
+          "start_date": "2025-11-29",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "inventory": null,
+        "accounts_receivable": {
+          "value": 2081000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "tag": "AccountsReceivableNetCurrent",
+          "stale": false
+        },
+        "fcf": {
+          "value": 7466000000,
+          "start_date": "2025-11-29",
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "fcf_after_sbc": {
+          "value": 5884000000,
+          "start_date": "2025-11-29",
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "net_debt": {
+          "value": 407000000,
+          "end_date": "2026-08-28",
+          "filing_date": "2026-09-22",
+          "form": "10-Q",
+          "stale": false
+        }
+      },
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "GREEN",
+        "traffic_light_label_th": "🟢 น่าเจาะลึก (พื้นฐานแกร่ง)",
+        "capital_allocation_regime": "cash_compounder",
+        "capital_allocation_label_th": "🟢 เครื่องจักรผลิตเงินสดยั่งยืน (Cash Compounder)",
+        "quality_score": 93,
+        "priority_rank_score": 123.35,
+        "metrics": {
+          "operating_margin_pct": 35.45,
+          "cfo_margin_pct": 38.66,
+          "cash_conversion_ratio": 1.41,
+          "cfo_to_operating_income": 1.09,
+          "fcf_margin_pct": 37.75,
+          "sbc_pct_of_fcf": 21.19,
+          "sbc_pct_of_cfo": 20.69,
+          "net_debt_usd": 407000000.0,
+          "net_debt_to_cfo_annualized": 0.04,
+          "capex_pct_of_cfo": 2.35,
+          "data_freshness": "fresh"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "pass",
+            "detail_th": "CFO/Net Income = 1.41x (>= 0.80x) กำไรแปลงเป็นเงินสดได้ดี"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "pass",
+            "detail_th": "True FCF เป็นบวกแข็งแรง ($5.88B) และ SBC เพียง 21.2% ของ FCF"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "pass",
+            "detail_th": "หนี้สุทธิ $407.0M (0.04x ของ CFO ต่อปี <= 3.0x) อยู่ในระดับคุมได้"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "pass",
+            "detail_th": "Operating Margin แข็งแรงที่ 35.5% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "pass",
+            "detail_th": "ข้อมูลงบ SEC ครบถ้วนและสดใหม่ (งวดล่าสุด 2026-08-28)"
+          }
+        ],
+        "strengths_th": [
+          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.41x)",
+          "สร้าง True FCF หลังหัก SBC ได้จริง ($5.88B)",
+          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.04x)",
+          "Operating Margin แข็งแรง (35.5%)"
+        ],
+        "red_flags_th": [],
+        "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า"
+      },
+      "valuation_anchors": {
+        "market_cap_usd": 80992526336.0,
+        "forward_pe": 7.54,
+        "trailing_pe": 11.32,
+        "forward_eps": 27.6,
+        "trailing_eps": 18.38,
+        "implied_forward_eps_growth_pct": 50.16,
+        "revenue_growth_yoy_pct": 12.9,
+        "earnings_growth_yoy_pct": 10.5,
+        "source": "yfinance_consensus",
+        "true_fcf_yield_pct": 9.71,
+        "inventory_usd": null,
+        "accounts_receivable_usd": 2081000000
+      },
+      "morningstar_lens": {
+        "moat_proxy": "Wide",
+        "moat_label_th": "🏰 Wide Moat (คูเมืองกว้าง — Proxy)",
+        "moat_why_th": "Operating Margin สูง (35.5%) + FCF Margin แกร่ง (37.8%) + เงินสดเข้าจริง สะท้อนอำนาจตั้งราคาสูง (ควรยืนยันความได้เปรียบเชิงคุณภาพใน 10-K)",
+        "uncertainty": "High",
+        "uncertainty_label_th": "🟠 สูง (High)",
+        "recommended_mos_pct": "30–40%",
+        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -41.8%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
+        "capital_allocation": "Standard",
+        "capital_allocation_label_th": "👍 Standard (มาตรฐาน — ต้องเช็กความคุ้มค่า)",
+        "capital_allocation_why_th": "งบดุลยังคุมได้ แต่กำลังลงทุนหนักหรือมีประเด็น SBC/ลูกหนี้ที่ต้องติดตามว่าเม็ดเงินที่ลงทุนไปจะสร้างผลตอบแทน (ROIC) คุ้มค่าไหม",
+        "bulls_say_th": [
+          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.41x)",
+          "สร้าง True FCF หลังหัก SBC ได้จริง ($5.88B)",
+          "True FCF Yield สูงถึง 9.71% สูงกว่าดอกเบี้ยพันธบัตรระยะยาว — ราคาเริ่มสะท้อนส่วนลด"
+        ],
+        "bears_say_th": [
+          "ราคาลงลึก -41.8% จาก 52W High อาจสะท้อนความกังวลตลาดเรื่องการเติบโตชะลอหรือคู่แข่งใหม่",
+          "สถานะยังเป็น valuation_status = not_ready — ห้ามสรุปว่าถูกจนกว่าจะทำ Fair Value และเผื่อ Margin of Safety ครบ"
+        ],
+        "methodology_note_th": "กรอบวิเคราะห์แบบ Morningstar 4 เสาหลัก (คำนวณจากงบ SEC + ราคาตลาดจริงเพื่อช่วยศึกษา ไม่ใช่บทวิเคราะห์ลิขสิทธิ์ของ Morningstar)"
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation",
+      "sector": "Information Technology",
+      "industry": "Semiconductors",
+      "cik": "0001045810",
+      "status": "B",
+      "price_usd": 132.82,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": 2.28,
+      "five_day_return_pct": -12.46,
+      "twenty_day_return_pct": -21.23,
+      "rel_return_5d_vs_spy_pct": -10.55,
+      "vol_ratio_20d": 0.69,
+      "pct_from_52w_high": -44.39,
+      "triggers": [
+        "5D drop -12.46% (<= -12%)",
+        "Sector underperformance -7.21% vs Information Technology median (-5.25%)",
+        "52W drawdown -44.39% (<= -25%)",
+        "Recent SEC filing (10-Q, 8-K; latest 2026-12-09)"
+      ],
+      "discovery_lanes": [
+        "1. Valuation Compression",
+        "5. Capital Allocation / Event"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.67x)"
+      ],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+      ],
+      "latest_10q_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "latest_10q_form": "10-Q",
+      "latest_10q_date": "2026-12-09",
+      "sec_fundamentals_snapshot": {
+        "revenue": {
+          "value": 293681000000,
+          "end_date": "2026-10-25",
+          "filing_date": "2026-12-09",
+          "form": "10-Q",
+          "tag": "Revenues",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "operating_income": {
+          "value": 194791000000,
+          "end_date": "2026-10-25",
+          "filing_date": "2026-12-09",
+          "form": "10-Q",
+          "tag": "OperatingIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "net_income": {
+          "value": 183297000000,
+          "end_date": "2026-10-25",
+          "filing_date": "2026-12-09",
+          "form": "10-Q",
+          "tag": "NetIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cfo": {
+          "value": 122675000000,
+          "end_date": "2026-10-25",
+          "filing_date": "2026-12-09",
+          "form": "10-Q",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "capex": {
+          "value": 8856000000,
+          "end_date": "2026-10-25",
+          "filing_date": "2026-12-09",
+          "form": "10-Q",
+          "tag": "PaymentsToAcquireProductiveAssets",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cash": {
+          "value": 29089000000,
+          "end_date": "2026-10-25",
+          "filing_date": "2026-12-09",
+          "form": "10-Q",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "stale": false
+        },
+        "long_term_debt": {
+          "value": 32371000000,
+          "end_date": "2026-10-25",
+          "filing_date": "2026-12-09",
+          "form": "10-Q",
+          "tag": "LongTermDebtNoncurrent",
+          "stale": false
+        },
+        "sbc": {
+          "value": 6042000000,
+          "end_date": "2026-10-25",
+          "filing_date": "2026-12-09",
+          "form": "10-Q",
+          "tag": "ShareBasedCompensation",
+          "stale": false,
+          "start_date": "2026-01-26",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "inventory": {
+          "value": 39724000000,
+          "end_date": "2026-10-25",
+          "filing_date": "2026-12-09",
+          "form": "10-Q",
+          "tag": "InventoryNet",
+          "stale": false
+        },
+        "accounts_receivable": {
+          "value": 81033000000,
+          "end_date": "2026-10-25",
+          "filing_date": "2026-12-09",
+          "form": "10-Q",
+          "tag": "AccountsReceivableNetCurrent",
+          "stale": false
+        },
+        "fcf": {
+          "value": 113819000000,
+          "start_date": "2026-01-26",
+          "end_date": "2026-10-25",
+          "filing_date": "2026-12-09",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "fcf_after_sbc": {
+          "value": 107777000000,
+          "start_date": "2026-01-26",
+          "end_date": "2026-10-25",
+          "filing_date": "2026-12-09",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "net_debt": {
+          "value": 3282000000,
+          "end_date": "2026-10-25",
+          "filing_date": "2026-12-09",
+          "form": "10-Q",
+          "stale": false
+        }
+      },
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "YELLOW",
+        "traffic_light_label_th": "🟡 ต้องเช็กจุดเสี่ยงก่อน",
+        "capital_allocation_regime": "cash_compounder",
+        "capital_allocation_label_th": "🟢 เครื่องจักรผลิตเงินสดยั่งยืน (Cash Compounder)",
+        "quality_score": 84,
+        "priority_rank_score": 91.3,
+        "metrics": {
+          "operating_margin_pct": 66.33,
+          "cfo_margin_pct": 41.77,
+          "cash_conversion_ratio": 0.67,
+          "cfo_to_operating_income": 0.63,
+          "fcf_margin_pct": 38.76,
+          "sbc_pct_of_fcf": 5.31,
+          "sbc_pct_of_cfo": 4.93,
+          "net_debt_usd": 3282000000.0,
+          "net_debt_to_cfo_annualized": 0.02,
+          "capex_pct_of_cfo": 7.22,
+          "data_freshness": "fresh"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "warn",
+            "detail_th": "CFO/Net Income = 0.67x (ต่ำกว่า 0.80x) เงินสดเข้าช้ากว่ากำไรทางบัญชี ควรเช็กลูกหนี้/สต็อก"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "pass",
+            "detail_th": "True FCF เป็นบวกแข็งแรง ($107.78B) และ SBC เพียง 5.3% ของ FCF"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "pass",
+            "detail_th": "หนี้สุทธิ $3.28B (0.02x ของ CFO ต่อปี <= 3.0x) อยู่ในระดับคุมได้"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "pass",
+            "detail_th": "Operating Margin แข็งแรงที่ 66.3% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "pass",
+            "detail_th": "ข้อมูลงบ SEC ครบถ้วนและสดใหม่ (งวดล่าสุด 2026-10-25)"
+          }
+        ],
+        "strengths_th": [
+          "สร้าง True FCF หลังหัก SBC ได้จริง ($107.78B)",
+          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.02x)",
+          "Operating Margin แข็งแรง (66.3%)"
+        ],
+        "red_flags_th": [
+          "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.67x)"
+        ],
+        "one_line_verdict_th": "มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (กำไรจริงเป็นเงินสดไหม) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า"
+      },
+      "valuation_anchors": {
+        "market_cap_usd": 3207204700160.0,
+        "forward_pe": 7.98,
+        "trailing_pe": 14.37,
+        "forward_eps": 16.64,
+        "trailing_eps": 9.24,
+        "implied_forward_eps_growth_pct": 80.09,
+        "revenue_growth_yoy_pct": 103.2,
+        "earnings_growth_yoy_pct": 107.7,
+        "source": "yfinance_consensus",
+        "true_fcf_yield_pct": 4.49,
+        "inventory_usd": 39724000000,
+        "accounts_receivable_usd": 81033000000
+      },
+      "morningstar_lens": {
+        "moat_proxy": "Narrow",
+        "moat_label_th": "🛡️ Narrow Moat (คูเมืองแคบ — Proxy)",
+        "moat_why_th": "Operating Margin ดี (66.3%) แสดงถึงความได้เปรียบเชิงแข่งขันระดับหนึ่ง แต่ยังต้องเช็กว่าคู่แข่งหรือรอบวัฏจักรจะบีบมาร์จิ้นใน 3 ปีหรือไม่",
+        "uncertainty": "High",
+        "uncertainty_label_th": "🟠 สูง (High)",
+        "recommended_mos_pct": "30–40%",
+        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -44.4%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
+        "capital_allocation": "Standard",
+        "capital_allocation_label_th": "👍 Standard (มาตรฐาน — ต้องเช็กความคุ้มค่า)",
+        "capital_allocation_why_th": "งบดุลยังคุมได้ แต่กำลังลงทุนหนักหรือมีประเด็น SBC/ลูกหนี้ที่ต้องติดตามว่าเม็ดเงินที่ลงทุนไปจะสร้างผลตอบแทน (ROIC) คุ้มค่าไหม",
+        "bulls_say_th": [
+          "สร้าง True FCF หลังหัก SBC ได้จริง ($107.78B)",
+          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.02x)",
+          "Forward P/E อยู่ที่ 8.0x พร้อมคาดการณ์กำไรปีหน้าโต +80.1% (Yahoo Consensus)"
+        ],
+        "bears_say_th": [
+          "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.67x)",
+          "มีสต็อกสินค้าคงคลังสูง ($39.72B) — ต้องเช็กใน 10-Q ว่าของขายช้าลงหรือเป็นการตุนรับออเดอร์",
+          "ราคาลงลึก -44.4% จาก 52W High อาจสะท้อนความกังวลตลาดเรื่องการเติบโตชะลอหรือคู่แข่งใหม่"
+        ],
+        "methodology_note_th": "กรอบวิเคราะห์แบบ Morningstar 4 เสาหลัก (คำนวณจากงบ SEC + ราคาตลาดจริงเพื่อช่วยศึกษา ไม่ใช่บทวิเคราะห์ลิขสิทธิ์ของ Morningstar)"
+      }
+    },
     {
       "ticker": "VRT",
       "company": "Vertiv Holdings Co",
       "sector": "Industrials",
       "industry": "Electrical Components & Equipment",
       "cik": "0001674101",
-      "status": "B",
-      "price_usd": 178.85,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": 2.33,
-      "five_day_return_pct": -11.74,
-      "twenty_day_return_pct": -10.74,
-      "rel_return_5d_vs_spy_pct": -9.76,
-      "vol_ratio_20d": 0.76,
-      "pct_from_52w_high": -52.42,
+      "status": "C",
+      "price_usd": 185.03,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": 3.46,
+      "five_day_return_pct": -8.84,
+      "twenty_day_return_pct": -4.68,
+      "rel_return_5d_vs_spy_pct": -6.93,
+      "vol_ratio_20d": 0.63,
+      "pct_from_52w_high": -50.77,
       "triggers": [
-        "Sector underperformance -7.36% vs Industrials median (-4.38%)",
-        "52W drawdown -52.42% (<= -25%)"
+        "52W drawdown -50.77% (<= -25%)"
       ],
       "discovery_lanes": [
         "1. Valuation Compression"
@@ -171,7 +687,7 @@
         "capital_allocation_regime": "cash_compounder",
         "capital_allocation_label_th": "🟢 เครื่องจักรผลิตเงินสดยั่งยืน (Cash Compounder)",
         "quality_score": 97,
-        "priority_rank_score": 127.2,
+        "priority_rank_score": 106.79,
         "metrics": {
           "operating_margin_pct": 20.14,
           "cfo_margin_pct": 25.99,
@@ -222,16 +738,16 @@
         "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า"
       },
       "valuation_anchors": {
-        "market_cap_usd": 68868055040.0,
-        "forward_pe": 18.05,
-        "trailing_pe": 33.43,
+        "market_cap_usd": 71247724544.0,
+        "forward_pe": 18.66,
+        "trailing_pe": 33.83,
         "forward_eps": 9.91,
-        "trailing_eps": 5.35,
-        "implied_forward_eps_growth_pct": 85.23,
+        "trailing_eps": 5.47,
+        "implied_forward_eps_growth_pct": 81.17,
         "revenue_growth_yoy_pct": 61.2,
         "earnings_growth_yoy_pct": 91.2,
         "source": "yfinance_consensus",
-        "true_fcf_yield_pct": 4.24,
+        "true_fcf_yield_pct": 4.1,
         "inventory_usd": 3288400000,
         "accounts_receivable_usd": 4379700000
       },
@@ -242,279 +758,19 @@
         "uncertainty": "Very High",
         "uncertainty_label_th": "🔥 สูงมาก (Very High)",
         "recommended_mos_pct": "40–50%",
-        "uncertainty_why_th": "ราคาแกว่งแรงมาก (จาก 52W High -52.4%) — ตามกรอบ Morningstar ควรเผื่อส่วนลดความปลอดภัย (Margin of Safety) 40–50% จาก Fair Value ส่วนตัว",
+        "uncertainty_why_th": "ราคาแกว่งแรงมาก (จาก 52W High -50.8%) — ตามกรอบ Morningstar ควรเผื่อส่วนลดความปลอดภัย (Margin of Safety) 40–50% จาก Fair Value ส่วนตัว",
         "capital_allocation": "Exemplary",
         "capital_allocation_label_th": "⭐ Exemplary (จัดสรรทุนยอดเยี่ยม)",
         "capital_allocation_why_th": "งบดุลปลอดภัยมาก (หนี้ต่ำ/มีเงินสดสุทธิ) ลงทุนแล้วเหลือเงินสดอิสระสูง และไม่แจกหุ้นพนักงาน (SBC) เบียดบังผู้ถือหุ้น",
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.61x)",
           "สร้าง True FCF หลังหัก SBC ได้จริง ($2.19B)",
-          "Forward P/E อยู่ที่ 18.1x พร้อมคาดการณ์กำไรปีหน้าโต +85.2% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 18.7x พร้อมคาดการณ์กำไรปีหน้าโต +81.2% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "มีสต็อกสินค้าคงคลังสูง ($3.29B) — ต้องเช็กใน 10-Q ว่าของขายช้าลงหรือเป็นการตุนรับออเดอร์",
-          "ราคาลงลึก -52.4% จาก 52W High อาจสะท้อนความกังวลตลาดเรื่องการเติบโตชะลอหรือคู่แข่งใหม่",
+          "ราคาลงลึก -50.8% จาก 52W High อาจสะท้อนความกังวลตลาดเรื่องการเติบโตชะลอหรือคู่แข่งใหม่",
           "สถานะยังเป็น valuation_status = not_ready — ห้ามสรุปว่าถูกจนกว่าจะทำ Fair Value และเผื่อ Margin of Safety ครบ"
-        ],
-        "methodology_note_th": "กรอบวิเคราะห์แบบ Morningstar 4 เสาหลัก (คำนวณจากงบ SEC + ราคาตลาดจริงเพื่อช่วยศึกษา ไม่ใช่บทวิเคราะห์ลิขสิทธิ์ของ Morningstar)"
-      }
-    },
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA Corporation",
-      "sector": "Information Technology",
-      "industry": "Semiconductors",
-      "cik": "0001045810",
-      "status": "B",
-      "price_usd": 129.86,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": -0.77,
-      "five_day_return_pct": -16.98,
-      "twenty_day_return_pct": -27.2,
-      "rel_return_5d_vs_spy_pct": -14.99,
-      "vol_ratio_20d": 0.59,
-      "pct_from_52w_high": -45.63,
-      "triggers": [
-        "5D drop -16.98% (<= -12%)",
-        "Sector underperformance -16.56% vs Information Technology median (-0.42%)",
-        "52W drawdown -45.63% (<= -25%)"
-      ],
-      "discovery_lanes": [
-        "1. Valuation Compression"
-      ],
-      "valuation_status": "not_ready",
-      "fair_value_bear": null,
-      "fair_value_base": null,
-      "fair_value_bull": null,
-      "business_thesis": null,
-      "variant_perception": null,
-      "falsifiers": [],
-      "value_trap_flags": [
-        "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.63x)"
-      ],
-      "evidence_urls": [],
-      "latest_10q_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
-      "latest_10q_form": "10-Q",
-      "latest_10q_date": "2026-08-26",
-      "sec_fundamentals_snapshot": {
-        "revenue": {
-          "value": 177837000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "Revenues",
-          "stale": false,
-          "start_date": "2026-01-26",
-          "period_days": 182,
-          "period_type": "ytd_6m"
-        },
-        "operating_income": {
-          "value": 117270000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "OperatingIncomeLoss",
-          "stale": false,
-          "start_date": "2026-01-26",
-          "period_days": 182,
-          "period_type": "ytd_6m"
-        },
-        "net_income": {
-          "value": 118010000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "NetIncomeLoss",
-          "stale": false,
-          "start_date": "2026-01-26",
-          "period_days": 182,
-          "period_type": "ytd_6m"
-        },
-        "cfo": {
-          "value": 74421000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "NetCashProvidedByUsedInOperatingActivities",
-          "stale": false,
-          "start_date": "2026-01-26",
-          "period_days": 182,
-          "period_type": "ytd_6m"
-        },
-        "capex": {
-          "value": 4434000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "PaymentsToAcquireProductiveAssets",
-          "stale": false,
-          "start_date": "2026-01-26",
-          "period_days": 182,
-          "period_type": "ytd_6m"
-        },
-        "cash": {
-          "value": 22443000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "CashAndCashEquivalentsAtCarryingValue",
-          "stale": false
-        },
-        "long_term_debt": {
-          "value": 32366000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "LongTermDebtNoncurrent",
-          "stale": false
-        },
-        "sbc": {
-          "value": 3954000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "ShareBasedCompensation",
-          "stale": false,
-          "start_date": "2026-01-26",
-          "period_days": 182,
-          "period_type": "ytd_6m"
-        },
-        "inventory": {
-          "value": 31575000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "InventoryNet",
-          "stale": false
-        },
-        "accounts_receivable": {
-          "value": 63059000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "tag": "AccountsReceivableNetCurrent",
-          "stale": false
-        },
-        "fcf": {
-          "value": 69987000000,
-          "start_date": "2026-01-26",
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "period_days": 182,
-          "period_type": "ytd_6m",
-          "stale": false
-        },
-        "fcf_after_sbc": {
-          "value": 66033000000,
-          "start_date": "2026-01-26",
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "period_days": 182,
-          "period_type": "ytd_6m",
-          "stale": false
-        },
-        "net_debt": {
-          "value": 9923000000,
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
-          "form": "10-Q",
-          "stale": false
-        }
-      },
-      "sec_missing_fields": [],
-      "quality_assessment": {
-        "traffic_light": "YELLOW",
-        "traffic_light_label_th": "🟡 ต้องเช็กจุดเสี่ยงก่อน",
-        "capital_allocation_regime": "cash_compounder",
-        "capital_allocation_label_th": "🟢 เครื่องจักรผลิตเงินสดยั่งยืน (Cash Compounder)",
-        "quality_score": 84,
-        "priority_rank_score": 91.61,
-        "metrics": {
-          "operating_margin_pct": 65.94,
-          "cfo_margin_pct": 41.85,
-          "cash_conversion_ratio": 0.63,
-          "cfo_to_operating_income": 0.63,
-          "fcf_margin_pct": 39.35,
-          "sbc_pct_of_fcf": 5.65,
-          "sbc_pct_of_cfo": 5.31,
-          "net_debt_usd": 9923000000.0,
-          "net_debt_to_cfo_annualized": 0.07,
-          "capex_pct_of_cfo": 5.96,
-          "data_freshness": "fresh"
-        },
-        "fake_rich_checks": [
-          {
-            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
-            "status": "warn",
-            "detail_th": "CFO/Net Income = 0.63x (ต่ำกว่า 0.80x) เงินสดเข้าช้ากว่ากำไรทางบัญชี ควรเช็กลูกหนี้/สต็อก"
-          },
-          {
-            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
-            "status": "pass",
-            "detail_th": "True FCF เป็นบวกแข็งแรง ($66.03B) และ SBC เพียง 5.7% ของ FCF"
-          },
-          {
-            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
-            "status": "pass",
-            "detail_th": "หนี้สุทธิ $9.92B (0.07x ของ CFO ต่อปี <= 3.0x) อยู่ในระดับคุมได้"
-          },
-          {
-            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
-            "status": "pass",
-            "detail_th": "Operating Margin แข็งแรงที่ 65.9% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
-          },
-          {
-            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
-            "status": "pass",
-            "detail_th": "ข้อมูลงบ SEC ครบถ้วนและสดใหม่ (งวดล่าสุด 2026-07-26)"
-          }
-        ],
-        "strengths_th": [
-          "สร้าง True FCF หลังหัก SBC ได้จริง ($66.03B)",
-          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.07x)",
-          "Operating Margin แข็งแรง (65.9%)"
-        ],
-        "red_flags_th": [
-          "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.63x)"
-        ],
-        "one_line_verdict_th": "มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (กำไรจริงเป็นเงินสดไหม) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า"
-      },
-      "valuation_anchors": {
-        "market_cap_usd": 3135729303552.0,
-        "forward_pe": 7.82,
-        "trailing_pe": 13.95,
-        "forward_eps": 16.61,
-        "trailing_eps": 9.31,
-        "implied_forward_eps_growth_pct": 78.41,
-        "revenue_growth_yoy_pct": 103.2,
-        "earnings_growth_yoy_pct": 107.7,
-        "source": "yfinance_consensus",
-        "true_fcf_yield_pct": 4.22,
-        "inventory_usd": 31575000000,
-        "accounts_receivable_usd": 63059000000
-      },
-      "morningstar_lens": {
-        "moat_proxy": "Narrow",
-        "moat_label_th": "🛡️ Narrow Moat (คูเมืองแคบ — Proxy)",
-        "moat_why_th": "Operating Margin ดี (65.9%) แสดงถึงความได้เปรียบเชิงแข่งขันระดับหนึ่ง แต่ยังต้องเช็กว่าคู่แข่งหรือรอบวัฏจักรจะบีบมาร์จิ้นใน 3 ปีหรือไม่",
-        "uncertainty": "Very High",
-        "uncertainty_label_th": "🔥 สูงมาก (Very High)",
-        "recommended_mos_pct": "40–50%",
-        "uncertainty_why_th": "ราคาแกว่งแรงมาก (จาก 52W High -45.6%) — ตามกรอบ Morningstar ควรเผื่อส่วนลดความปลอดภัย (Margin of Safety) 40–50% จาก Fair Value ส่วนตัว",
-        "capital_allocation": "Standard",
-        "capital_allocation_label_th": "👍 Standard (มาตรฐาน — ต้องเช็กความคุ้มค่า)",
-        "capital_allocation_why_th": "งบดุลยังคุมได้ แต่กำลังลงทุนหนักหรือมีประเด็น SBC/ลูกหนี้ที่ต้องติดตามว่าเม็ดเงินที่ลงทุนไปจะสร้างผลตอบแทน (ROIC) คุ้มค่าไหม",
-        "bulls_say_th": [
-          "สร้าง True FCF หลังหัก SBC ได้จริง ($66.03B)",
-          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.07x)",
-          "Forward P/E อยู่ที่ 7.8x พร้อมคาดการณ์กำไรปีหน้าโต +78.4% (Yahoo Consensus)"
-        ],
-        "bears_say_th": [
-          "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.63x)",
-          "มีสต็อกสินค้าคงคลังสูง ($31.57B) — ต้องเช็กใน 10-Q ว่าของขายช้าลงหรือเป็นการตุนรับออเดอร์",
-          "ราคาลงลึก -45.6% จาก 52W High อาจสะท้อนความกังวลตลาดเรื่องการเติบโตชะลอหรือคู่แข่งใหม่"
         ],
         "methodology_note_th": "กรอบวิเคราะห์แบบ Morningstar 4 เสาหลัก (คำนวณจากงบ SEC + ราคาตลาดจริงเพื่อช่วยศึกษา ไม่ใช่บทวิเคราะห์ลิขสิทธิ์ของ Morningstar)"
       }
@@ -526,16 +782,16 @@
       "industry": "Movies & Entertainment",
       "cik": "0001065280",
       "status": "C",
-      "price_usd": 59.46,
-      "price_asof": "2026-12-08",
+      "price_usd": 59.94,
+      "price_asof": "2026-12-09",
       "one_day_return_pct": 0.81,
-      "five_day_return_pct": -2.56,
-      "twenty_day_return_pct": -7.02,
-      "rel_return_5d_vs_spy_pct": -0.57,
-      "vol_ratio_20d": 0.79,
-      "pct_from_52w_high": -44.84,
+      "five_day_return_pct": -0.43,
+      "twenty_day_return_pct": -5.25,
+      "rel_return_5d_vs_spy_pct": 1.48,
+      "vol_ratio_20d": 0.74,
+      "pct_from_52w_high": -44.39,
       "triggers": [
-        "52W drawdown -44.84% (<= -25%)"
+        "52W drawdown -44.39% (<= -25%)"
       ],
       "discovery_lanes": [
         "1. Valuation Compression"
@@ -672,7 +928,7 @@
         "capital_allocation_regime": "cash_compounder",
         "capital_allocation_label_th": "🟢 เครื่องจักรผลิตเงินสดยั่งยืน (Cash Compounder)",
         "quality_score": 91,
-        "priority_rank_score": 103.51,
+        "priority_rank_score": 103.4,
         "metrics": {
           "operating_margin_pct": 33.46,
           "cfo_margin_pct": 27.06,
@@ -723,16 +979,16 @@
         "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า"
       },
       "valuation_anchors": {
-        "market_cap_usd": 244162134016.0,
-        "forward_pe": 15.79,
-        "trailing_pe": 17.18,
+        "market_cap_usd": 246133178368.0,
+        "forward_pe": 15.92,
+        "trailing_pe": 17.17,
         "forward_eps": 3.77,
-        "trailing_eps": 3.46,
-        "implied_forward_eps_growth_pct": 8.96,
+        "trailing_eps": 3.49,
+        "implied_forward_eps_growth_pct": 8.02,
         "revenue_growth_yoy_pct": 11.8,
         "earnings_growth_yoy_pct": 47.5,
         "source": "yfinance_consensus",
-        "true_fcf_yield_pct": 4.98,
+        "true_fcf_yield_pct": 4.94,
         "inventory_usd": null,
         "accounts_receivable_usd": null
       },
@@ -743,42 +999,42 @@
         "uncertainty": "High",
         "uncertainty_label_th": "🟠 สูง (High)",
         "recommended_mos_pct": "30–40%",
-        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -44.8%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
+        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -44.4%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
         "capital_allocation": "Exemplary",
         "capital_allocation_label_th": "⭐ Exemplary (จัดสรรทุนยอดเยี่ยม)",
         "capital_allocation_why_th": "งบดุลปลอดภัยมาก (หนี้ต่ำ/มีเงินสดสุทธิ) ลงทุนแล้วเหลือเงินสดอิสระสูง และไม่แจกหุ้นพนักงาน (SBC) เบียดบังผู้ถือหุ้น",
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 0.83x)",
           "สร้าง True FCF หลังหัก SBC ได้จริง ($9.10B)",
-          "ราคาปรับฐานลงมาจากจุดสูงสุด 52 สัปดาห์แล้ว -44.8% เปิดโอกาสศึกษาหากพื้นฐานระยะยาวไม่เปลี่ยน"
+          "ราคาปรับฐานลงมาจากจุดสูงสุด 52 สัปดาห์แล้ว -44.4% เปิดโอกาสศึกษาหากพื้นฐานระยะยาวไม่เปลี่ยน"
         ],
         "bears_say_th": [
-          "ราคาลงลึก -44.8% จาก 52W High อาจสะท้อนความกังวลตลาดเรื่องการเติบโตชะลอหรือคู่แข่งใหม่",
+          "ราคาลงลึก -44.4% จาก 52W High อาจสะท้อนความกังวลตลาดเรื่องการเติบโตชะลอหรือคู่แข่งใหม่",
           "สถานะยังเป็น valuation_status = not_ready — ห้ามสรุปว่าถูกจนกว่าจะทำ Fair Value และเผื่อ Margin of Safety ครบ"
         ],
         "methodology_note_th": "กรอบวิเคราะห์แบบ Morningstar 4 เสาหลัก (คำนวณจากงบ SEC + ราคาตลาดจริงเพื่อช่วยศึกษา ไม่ใช่บทวิเคราะห์ลิขสิทธิ์ของ Morningstar)"
       }
     },
     {
-      "ticker": "ADBE",
-      "company": "Adobe Inc.",
+      "ticker": "MSFT",
+      "company": "Microsoft Corporation",
       "sector": "Information Technology",
-      "industry": "Application Software",
-      "cik": "0000796343",
+      "industry": "Systems Software",
+      "cik": "0000789019",
       "status": "C",
-      "price_usd": 220.58,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": 2.64,
-      "five_day_return_pct": -1.15,
-      "twenty_day_return_pct": -7.05,
-      "rel_return_5d_vs_spy_pct": 0.84,
-      "vol_ratio_20d": 0.99,
-      "pct_from_52w_high": -38.3,
+      "price_usd": 457.89,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": -3.98,
+      "five_day_return_pct": -3.91,
+      "twenty_day_return_pct": -13.95,
+      "rel_return_5d_vs_spy_pct": -2.0,
+      "vol_ratio_20d": 0.95,
+      "pct_from_52w_high": -17.46,
       "triggers": [
-        "52W drawdown -38.30% (<= -25%)"
+        "Recent SEC filing (8-K; latest 2026-12-09)"
       ],
       "discovery_lanes": [
-        "1. Valuation Compression"
+        "5. Capital Allocation / Event"
       ],
       "valuation_status": "not_ready",
       "fair_value_bear": null,
@@ -788,126 +1044,135 @@
       "variant_perception": null,
       "falsifiers": [],
       "value_trap_flags": [],
-      "evidence_urls": [],
-      "latest_10q_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm",
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm"
+      ],
+      "latest_10q_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
       "latest_10q_form": "10-Q",
-      "latest_10q_date": "2026-09-22",
+      "latest_10q_date": "2026-10-28",
       "sec_fundamentals_snapshot": {
         "revenue": {
-          "value": 19776000000,
-          "end_date": "2026-08-28",
-          "filing_date": "2026-09-22",
+          "value": 92279000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
           "form": "10-Q",
-          "tag": "Revenues",
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "stale": false,
-          "start_date": "2025-11-29",
-          "period_days": 273,
-          "period_type": "ytd_9m"
+          "start_date": "2026-07-01",
+          "period_days": 92,
+          "period_type": "quarter"
         },
         "operating_income": {
-          "value": 7010000000,
-          "end_date": "2026-08-28",
-          "filing_date": "2026-09-22",
+          "value": 45915000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
           "form": "10-Q",
           "tag": "OperatingIncomeLoss",
           "stale": false,
-          "start_date": "2025-11-29",
-          "period_days": 273,
-          "period_type": "ytd_9m"
+          "start_date": "2026-07-01",
+          "period_days": 92,
+          "period_type": "quarter"
         },
         "net_income": {
-          "value": 5428000000,
-          "end_date": "2026-08-28",
-          "filing_date": "2026-09-22",
+          "value": 36629000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
           "form": "10-Q",
           "tag": "NetIncomeLoss",
           "stale": false,
-          "start_date": "2025-11-29",
-          "period_days": 273,
-          "period_type": "ytd_9m"
+          "start_date": "2026-07-01",
+          "period_days": 92,
+          "period_type": "quarter"
         },
         "cfo": {
-          "value": 7646000000,
-          "end_date": "2026-08-28",
-          "filing_date": "2026-09-22",
+          "value": 58000000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
           "form": "10-Q",
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "stale": false,
-          "start_date": "2025-11-29",
-          "period_days": 273,
-          "period_type": "ytd_9m"
+          "start_date": "2026-07-01",
+          "period_days": 92,
+          "period_type": "quarter"
         },
         "capex": {
-          "value": 180000000,
-          "end_date": "2026-08-28",
-          "filing_date": "2026-09-22",
+          "value": 39367000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
           "form": "10-Q",
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "stale": false,
-          "start_date": "2025-11-29",
-          "period_days": 273,
-          "period_type": "ytd_9m"
+          "start_date": "2026-07-01",
+          "period_days": 92,
+          "period_type": "quarter"
         },
         "cash": {
-          "value": 4359000000,
-          "end_date": "2026-08-28",
-          "filing_date": "2026-09-22",
+          "value": 20281000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
           "form": "10-Q",
           "tag": "CashAndCashEquivalentsAtCarryingValue",
           "stale": false
         },
         "long_term_debt": {
-          "value": 4766000000,
-          "end_date": "2026-08-28",
-          "filing_date": "2026-09-22",
+          "value": 31090000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
           "form": "10-Q",
-          "tag": "LongTermDebt",
+          "tag": "LongTermDebtNoncurrent",
           "stale": false
         },
         "sbc": {
-          "value": 1582000000,
-          "end_date": "2026-08-28",
-          "filing_date": "2026-09-22",
+          "value": 3134000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
           "form": "10-Q",
           "tag": "ShareBasedCompensation",
           "stale": false,
-          "start_date": "2025-11-29",
-          "period_days": 273,
-          "period_type": "ytd_9m"
+          "start_date": "2026-07-01",
+          "period_days": 92,
+          "period_type": "quarter"
         },
-        "inventory": null,
+        "inventory": {
+          "value": 1835000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
+          "form": "10-Q",
+          "tag": "InventoryNet",
+          "stale": false
+        },
         "accounts_receivable": {
-          "value": 2081000000,
-          "end_date": "2026-08-28",
-          "filing_date": "2026-09-22",
+          "value": 62084000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
           "form": "10-Q",
           "tag": "AccountsReceivableNetCurrent",
           "stale": false
         },
         "fcf": {
-          "value": 7466000000,
-          "start_date": "2025-11-29",
-          "end_date": "2026-08-28",
-          "filing_date": "2026-09-22",
+          "value": 18633000000,
+          "start_date": "2026-07-01",
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
           "form": "10-Q",
-          "period_days": 273,
-          "period_type": "ytd_9m",
+          "period_days": 92,
+          "period_type": "quarter",
           "stale": false
         },
         "fcf_after_sbc": {
-          "value": 5884000000,
-          "start_date": "2025-11-29",
-          "end_date": "2026-08-28",
-          "filing_date": "2026-09-22",
+          "value": 15499000000,
+          "start_date": "2026-07-01",
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
           "form": "10-Q",
-          "period_days": 273,
-          "period_type": "ytd_9m",
+          "period_days": 92,
+          "period_type": "quarter",
           "stale": false
         },
         "net_debt": {
-          "value": 407000000,
-          "end_date": "2026-08-28",
-          "filing_date": "2026-09-22",
+          "value": 10809000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-28",
           "form": "10-Q",
           "stale": false
         }
@@ -918,89 +1183,89 @@
         "traffic_light_label_th": "🟢 น่าเจาะลึก (พื้นฐานแกร่ง)",
         "capital_allocation_regime": "cash_compounder",
         "capital_allocation_label_th": "🟢 เครื่องจักรผลิตเงินสดยั่งยืน (Cash Compounder)",
-        "quality_score": 93,
-        "priority_rank_score": 102.48,
+        "quality_score": 89,
+        "priority_rank_score": 96.06,
         "metrics": {
-          "operating_margin_pct": 35.45,
-          "cfo_margin_pct": 38.66,
-          "cash_conversion_ratio": 1.41,
-          "cfo_to_operating_income": 1.09,
-          "fcf_margin_pct": 37.75,
-          "sbc_pct_of_fcf": 21.19,
-          "sbc_pct_of_cfo": 20.69,
-          "net_debt_usd": 407000000.0,
-          "net_debt_to_cfo_annualized": 0.04,
-          "capex_pct_of_cfo": 2.35,
+          "operating_margin_pct": 49.76,
+          "cfo_margin_pct": 62.85,
+          "cash_conversion_ratio": 1.58,
+          "cfo_to_operating_income": 1.26,
+          "fcf_margin_pct": 20.19,
+          "sbc_pct_of_fcf": 16.82,
+          "sbc_pct_of_cfo": 5.4,
+          "net_debt_usd": 10809000000.0,
+          "net_debt_to_cfo_annualized": 0.05,
+          "capex_pct_of_cfo": 67.87,
           "data_freshness": "fresh"
         },
         "fake_rich_checks": [
           {
             "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
             "status": "pass",
-            "detail_th": "CFO/Net Income = 1.41x (>= 0.80x) กำไรแปลงเป็นเงินสดได้ดี"
+            "detail_th": "CFO/Net Income = 1.58x (>= 0.80x) กำไรแปลงเป็นเงินสดได้ดี"
           },
           {
             "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
             "status": "pass",
-            "detail_th": "True FCF เป็นบวกแข็งแรง ($5.88B) และ SBC เพียง 21.2% ของ FCF"
+            "detail_th": "True FCF เป็นบวกแข็งแรง ($15.50B) และ SBC เพียง 16.8% ของ FCF"
           },
           {
             "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
             "status": "pass",
-            "detail_th": "หนี้สุทธิ $407.0M (0.04x ของ CFO ต่อปี <= 3.0x) อยู่ในระดับคุมได้"
+            "detail_th": "หนี้สุทธิ $10.81B (0.05x ของ CFO ต่อปี <= 3.0x) อยู่ในระดับคุมได้"
           },
           {
             "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
             "status": "pass",
-            "detail_th": "Operating Margin แข็งแรงที่ 35.5% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
+            "detail_th": "Operating Margin แข็งแรงที่ 49.8% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
           },
           {
             "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
             "status": "pass",
-            "detail_th": "ข้อมูลงบ SEC ครบถ้วนและสดใหม่ (งวดล่าสุด 2026-08-28)"
+            "detail_th": "ข้อมูลงบ SEC ครบถ้วนและสดใหม่ (งวดล่าสุด 2026-09-30)"
           }
         ],
         "strengths_th": [
-          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.41x)",
-          "สร้าง True FCF หลังหัก SBC ได้จริง ($5.88B)",
-          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.04x)",
-          "Operating Margin แข็งแรง (35.5%)"
+          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.58x)",
+          "สร้าง True FCF หลังหัก SBC ได้จริง ($15.50B)",
+          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.05x)",
+          "Operating Margin แข็งแรง (49.8%)"
         ],
         "red_flags_th": [],
         "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า"
       },
       "valuation_anchors": {
-        "market_cap_usd": 85849735168.0,
-        "forward_pe": 7.99,
-        "trailing_pe": 12.32,
-        "forward_eps": 27.6,
-        "trailing_eps": 17.91,
-        "implied_forward_eps_growth_pct": 54.1,
-        "revenue_growth_yoy_pct": 12.9,
-        "earnings_growth_yoy_pct": 10.5,
+        "market_cap_usd": 3400380186624.0,
+        "forward_pe": 18.87,
+        "trailing_pe": 22.97,
+        "forward_eps": 24.26,
+        "trailing_eps": 19.93,
+        "implied_forward_eps_growth_pct": 21.73,
+        "revenue_growth_yoy_pct": 18.8,
+        "earnings_growth_yoy_pct": 32.3,
         "source": "yfinance_consensus",
-        "true_fcf_yield_pct": 9.16,
-        "inventory_usd": null,
-        "accounts_receivable_usd": 2081000000
+        "true_fcf_yield_pct": 1.81,
+        "inventory_usd": 1835000000,
+        "accounts_receivable_usd": 62084000000
       },
       "morningstar_lens": {
         "moat_proxy": "Wide",
         "moat_label_th": "🏰 Wide Moat (คูเมืองกว้าง — Proxy)",
-        "moat_why_th": "Operating Margin สูง (35.5%) + FCF Margin แกร่ง (37.8%) + เงินสดเข้าจริง สะท้อนอำนาจตั้งราคาสูง (ควรยืนยันความได้เปรียบเชิงคุณภาพใน 10-K)",
-        "uncertainty": "High",
-        "uncertainty_label_th": "🟠 สูง (High)",
-        "recommended_mos_pct": "30–40%",
-        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -38.3%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
+        "moat_why_th": "Operating Margin สูง (49.8%) + FCF Margin แกร่ง (20.2%) + เงินสดเข้าจริง สะท้อนอำนาจตั้งราคาสูง (ควรยืนยันความได้เปรียบเชิงคุณภาพใน 10-K)",
+        "uncertainty": "Medium",
+        "uncertainty_label_th": "🟡 ปานกลาง (Medium)",
+        "recommended_mos_pct": "20–30%",
+        "uncertainty_why_th": "ความผันผวนระดับปานกลาง — ควรเผื่อส่วนลดความปลอดภัย 20–30% ก่อนตัดสินใจซื้อ",
         "capital_allocation": "Standard",
         "capital_allocation_label_th": "👍 Standard (มาตรฐาน — ต้องเช็กความคุ้มค่า)",
         "capital_allocation_why_th": "งบดุลยังคุมได้ แต่กำลังลงทุนหนักหรือมีประเด็น SBC/ลูกหนี้ที่ต้องติดตามว่าเม็ดเงินที่ลงทุนไปจะสร้างผลตอบแทน (ROIC) คุ้มค่าไหม",
         "bulls_say_th": [
-          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.41x)",
-          "สร้าง True FCF หลังหัก SBC ได้จริง ($5.88B)",
-          "True FCF Yield สูงถึง 9.16% สูงกว่าดอกเบี้ยพันธบัตรระยะยาว — ราคาเริ่มสะท้อนส่วนลด"
+          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.58x)",
+          "สร้าง True FCF หลังหัก SBC ได้จริง ($15.50B)",
+          "Forward P/E อยู่ที่ 18.9x พร้อมคาดการณ์กำไรปีหน้าโต +21.7% (Yahoo Consensus)"
         ],
         "bears_say_th": [
-          "ราคาลงลึก -38.3% จาก 52W High อาจสะท้อนความกังวลตลาดเรื่องการเติบโตชะลอหรือคู่แข่งใหม่",
+          "มีสต็อกสินค้าคงคลังสูง ($1.83B) — ต้องเช็กใน 10-Q ว่าของขายช้าลงหรือเป็นการตุนรับออเดอร์",
           "สถานะยังเป็น valuation_status = not_ready — ห้ามสรุปว่าถูกจนกว่าจะทำ Fair Value และเผื่อ Margin of Safety ครบ"
         ],
         "methodology_note_th": "กรอบวิเคราะห์แบบ Morningstar 4 เสาหลัก (คำนวณจากงบ SEC + ราคาตลาดจริงเพื่อช่วยศึกษา ไม่ใช่บทวิเคราะห์ลิขสิทธิ์ของ Morningstar)"
@@ -1013,14 +1278,14 @@
       "industry": "Industrial Gases",
       "cik": "0001707925",
       "status": "C",
-      "price_usd": 517.4,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": -0.91,
-      "five_day_return_pct": -0.91,
-      "twenty_day_return_pct": -0.26,
-      "rel_return_5d_vs_spy_pct": 1.08,
-      "vol_ratio_20d": 0.65,
-      "pct_from_52w_high": -4.75,
+      "price_usd": 519.96,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": 0.49,
+      "five_day_return_pct": -0.31,
+      "twenty_day_return_pct": -0.04,
+      "rel_return_5d_vs_spy_pct": 1.6,
+      "vol_ratio_20d": 0.68,
+      "pct_from_52w_high": -4.27,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-12-01)"
       ],
@@ -1175,7 +1440,7 @@
         "capital_allocation_regime": "cash_compounder",
         "capital_allocation_label_th": "🟢 เครื่องจักรผลิตเงินสดยั่งยืน (Cash Compounder)",
         "quality_score": 90,
-        "priority_rank_score": 93.19,
+        "priority_rank_score": 93.07,
         "metrics": {
           "operating_margin_pct": 26.0,
           "cfo_margin_pct": 27.95,
@@ -1226,16 +1491,16 @@
         "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า"
       },
       "valuation_anchors": {
-        "market_cap_usd": 237529956352.0,
-        "forward_pe": 26.44,
-        "trailing_pe": 34.36,
+        "market_cap_usd": 238705213440.0,
+        "forward_pe": 26.57,
+        "trailing_pe": 34.85,
         "forward_eps": 19.57,
-        "trailing_eps": 15.06,
-        "implied_forward_eps_growth_pct": 29.95,
+        "trailing_eps": 14.92,
+        "implied_forward_eps_growth_pct": 31.17,
         "revenue_growth_yoy_pct": 9.2,
         "earnings_growth_yoy_pct": -10.5,
         "source": "yfinance_consensus",
-        "true_fcf_yield_pct": 1.92,
+        "true_fcf_yield_pct": 1.91,
         "inventory_usd": 2129000000,
         "accounts_receivable_usd": 5595000000
       },
@@ -1253,7 +1518,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.40x)",
           "สร้าง True FCF หลังหัก SBC ได้จริง ($3.40B)",
-          "Forward P/E อยู่ที่ 26.4x พร้อมคาดการณ์กำไรปีหน้าโต +29.9% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 26.6x พร้อมคาดการณ์กำไรปีหน้าโต +31.2% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "มีสต็อกสินค้าคงคลังสูง ($2.13B) — ต้องเช็กใน 10-Q ว่าของขายช้าลงหรือเป็นการตุนรับออเดอร์",
@@ -1269,18 +1534,20 @@
       "industry": "Wireless Telecommunication Services",
       "cik": "0001283699",
       "status": "C",
-      "price_usd": 165.34,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": -2.09,
-      "five_day_return_pct": -2.92,
-      "twenty_day_return_pct": -1.31,
-      "rel_return_5d_vs_spy_pct": -0.93,
-      "vol_ratio_20d": 1.03,
-      "pct_from_52w_high": -24.01,
+      "price_usd": 163.15,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": -1.32,
+      "five_day_return_pct": -6.03,
+      "twenty_day_return_pct": -2.83,
+      "rel_return_5d_vs_spy_pct": -4.12,
+      "vol_ratio_20d": 1.29,
+      "pct_from_52w_high": -25.02,
       "triggers": [
+        "52W drawdown -25.02% (<= -25%)",
         "Recent SEC filing (8-K; latest 2026-12-08)"
       ],
       "discovery_lanes": [
+        "1. Valuation Compression",
         "5. Capital Allocation / Event"
       ],
       "valuation_status": "not_ready",
@@ -1428,7 +1695,7 @@
         "capital_allocation_regime": "insufficient_data",
         "capital_allocation_label_th": "⚪ ข้อมูลงบไม่ครบหรือเก่าเกินเกณฑ์",
         "quality_score": 89,
-        "priority_rank_score": 67.7,
+        "priority_rank_score": 67.96,
         "metrics": {
           "operating_margin_pct": 22.52,
           "cfo_margin_pct": 31.75,
@@ -1478,16 +1745,16 @@
         "one_line_verdict_th": "มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (ฐานะหนี้สินปลอดภัยไหม) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า"
       },
       "valuation_anchors": {
-        "market_cap_usd": 175140126720.0,
-        "forward_pe": 11.5,
-        "trailing_pe": 15.94,
-        "forward_eps": 14.37,
-        "trailing_eps": 10.37,
-        "implied_forward_eps_growth_pct": 38.57,
+        "market_cap_usd": 172820316160.0,
+        "forward_pe": 11.39,
+        "trailing_pe": 16.07,
+        "forward_eps": 14.32,
+        "trailing_eps": 10.15,
+        "implied_forward_eps_growth_pct": 41.08,
         "revenue_growth_yoy_pct": 7.4,
         "earnings_growth_yoy_pct": 33.6,
         "source": "yfinance_consensus",
-        "true_fcf_yield_pct": 10.57,
+        "true_fcf_yield_pct": 10.71,
         "inventory_usd": 3085000000,
         "accounts_receivable_usd": 5012000000
       },
@@ -1505,7 +1772,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 2.40x)",
           "สร้าง True FCF หลังหัก SBC ได้จริง ($13.85B)",
-          "True FCF Yield สูงถึง 10.57% สูงกว่าดอกเบี้ยพันธบัตรระยะยาว — ราคาเริ่มสะท้อนส่วนลด"
+          "True FCF Yield สูงถึง 10.71% สูงกว่าดอกเบี้ยพันธบัตรระยะยาว — ราคาเริ่มสะท้อนส่วนลด"
         ],
         "bears_say_th": [
           "มีสต็อกสินค้าคงคลังสูง ($3.08B) — ต้องเช็กใน 10-Q ว่าของขายช้าลงหรือเป็นการตุนรับออเดอร์",
@@ -1521,16 +1788,16 @@
       "industry": "Health Care Equipment",
       "cik": "0001035267",
       "status": "C",
-      "price_usd": 423.17,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": 0.92,
-      "five_day_return_pct": 1.6,
-      "twenty_day_return_pct": -8.12,
-      "rel_return_5d_vs_spy_pct": 3.59,
-      "vol_ratio_20d": 0.62,
-      "pct_from_52w_high": -28.62,
+      "price_usd": 412.63,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": -2.49,
+      "five_day_return_pct": -1.87,
+      "twenty_day_return_pct": -8.31,
+      "rel_return_5d_vs_spy_pct": 0.04,
+      "vol_ratio_20d": 1.15,
+      "pct_from_52w_high": -30.4,
       "triggers": [
-        "52W drawdown -28.62% (<= -25%)"
+        "52W drawdown -30.40% (<= -25%)"
       ],
       "discovery_lanes": [
         "1. Valuation Compression"
@@ -1671,7 +1938,7 @@
         "capital_allocation_regime": "insufficient_data",
         "capital_allocation_label_th": "⚪ ข้อมูลงบไม่ครบหรือเก่าเกินเกณฑ์",
         "quality_score": 82,
-        "priority_rank_score": 66.75,
+        "priority_rank_score": 67.2,
         "metrics": {
           "operating_margin_pct": 27.78,
           "cfo_margin_pct": 36.7,
@@ -1721,16 +1988,16 @@
         "one_line_verdict_th": "มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (ฐานะหนี้สินปลอดภัยไหม / ความสดใหม่และความครบถ้วนของงบ SEC) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า"
       },
       "valuation_anchors": {
-        "market_cap_usd": 146689228800.0,
-        "forward_pe": 33.94,
-        "trailing_pe": 51.17,
+        "market_cap_usd": 143035596800.0,
+        "forward_pe": 33.09,
+        "trailing_pe": 49.42,
         "forward_eps": 12.47,
-        "trailing_eps": 8.27,
-        "implied_forward_eps_growth_pct": 50.79,
+        "trailing_eps": 8.35,
+        "implied_forward_eps_growth_pct": 49.34,
         "revenue_growth_yoy_pct": 21.7,
         "earnings_growth_yoy_pct": -23.6,
         "source": "yfinance_consensus",
-        "true_fcf_yield_pct": 2.04,
+        "true_fcf_yield_pct": 2.09,
         "inventory_usd": 2128200000,
         "accounts_receivable_usd": 1721300000
       },
@@ -1741,14 +2008,14 @@
         "uncertainty": "High",
         "uncertainty_label_th": "🟠 สูง (High)",
         "recommended_mos_pct": "30–40%",
-        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -28.6%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
+        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -30.4%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
         "capital_allocation": "Standard",
         "capital_allocation_label_th": "👍 Standard (มาตรฐาน — ต้องเช็กความคุ้มค่า)",
         "capital_allocation_why_th": "งบดุลยังคุมได้ แต่กำลังลงทุนหนักหรือมีประเด็น SBC/ลูกหนี้ที่ต้องติดตามว่าเม็ดเงินที่ลงทุนไปจะสร้างผลตอบแทน (ROIC) คุ้มค่าไหม",
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.48x)",
           "สร้าง True FCF หลังหัก SBC ได้จริง ($2.24B)",
-          "Forward P/E อยู่ที่ 33.9x พร้อมคาดการณ์กำไรปีหน้าโต +50.8% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 33.1x พร้อมคาดการณ์กำไรปีหน้าโต +49.3% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "มีสต็อกสินค้าคงคลังสูง ($2.13B) — ต้องเช็กใน 10-Q ว่าของขายช้าลงหรือเป็นการตุนรับออเดอร์",
@@ -1764,16 +2031,16 @@
       "industry": "Copper",
       "cik": "0000831259",
       "status": "C",
-      "price_usd": 52.81,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": 0.51,
-      "five_day_return_pct": 0.74,
-      "twenty_day_return_pct": -15.27,
-      "rel_return_5d_vs_spy_pct": 2.73,
-      "vol_ratio_20d": 0.56,
-      "pct_from_52w_high": -33.77,
+      "price_usd": 53.89,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": 2.05,
+      "five_day_return_pct": 1.51,
+      "twenty_day_return_pct": -10.65,
+      "rel_return_5d_vs_spy_pct": 3.42,
+      "vol_ratio_20d": 0.75,
+      "pct_from_52w_high": -32.42,
       "triggers": [
-        "52W drawdown -33.77% (<= -25%)"
+        "52W drawdown -32.42% (<= -25%)"
       ],
       "discovery_lanes": [
         "1. Valuation Compression"
@@ -1909,7 +2176,7 @@
         "capital_allocation_regime": "insufficient_data",
         "capital_allocation_label_th": "⚪ ข้อมูลงบไม่ครบหรือเก่าเกินเกณฑ์",
         "quality_score": 79,
-        "priority_rank_score": 62.14,
+        "priority_rank_score": 61.81,
         "metrics": {
           "operating_margin_pct": 31.53,
           "cfo_margin_pct": 26.82,
@@ -1959,12 +2226,12 @@
         "one_line_verdict_th": "มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน / ความสดใหม่และความครบถ้วนของงบ SEC) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า"
       },
       "valuation_anchors": {
-        "market_cap_usd": 75778973696.0,
-        "forward_pe": 12.61,
-        "trailing_pe": 22.19,
+        "market_cap_usd": 77328703488.0,
+        "forward_pe": 12.86,
+        "trailing_pe": 22.55,
         "forward_eps": 4.19,
-        "trailing_eps": 2.38,
-        "implied_forward_eps_growth_pct": 76.05,
+        "trailing_eps": 2.39,
+        "implied_forward_eps_growth_pct": 75.31,
         "revenue_growth_yoy_pct": 8.2,
         "earnings_growth_yoy_pct": 76.1,
         "source": "yfinance_consensus",
@@ -1979,14 +2246,14 @@
         "uncertainty": "High",
         "uncertainty_label_th": "🟠 สูง (High)",
         "recommended_mos_pct": "30–40%",
-        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -33.8%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
+        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -32.4%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
         "capital_allocation": "Standard",
         "capital_allocation_label_th": "👍 Standard (มาตรฐาน — ต้องเช็กความคุ้มค่า)",
         "capital_allocation_why_th": "งบดุลยังคุมได้ แต่กำลังลงทุนหนักหรือมีประเด็น SBC/ลูกหนี้ที่ต้องติดตามว่าเม็ดเงินที่ลงทุนไปจะสร้างผลตอบแทน (ROIC) คุ้มค่าไหม",
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.82x)",
           "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.46x)",
-          "Forward P/E อยู่ที่ 12.6x พร้อมคาดการณ์กำไรปีหน้าโต +76.0% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 12.9x พร้อมคาดการณ์กำไรปีหน้าโต +75.3% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "สถานะยังเป็น valuation_status = not_ready — ห้ามสรุปว่าถูกจนกว่าจะทำ Fair Value และเผื่อ Margin of Safety ครบ"
@@ -2001,16 +2268,16 @@
       "industry": "Interactive Media & Services",
       "cik": "0001652044",
       "status": "C",
-      "price_usd": 284.55,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": -1.11,
-      "five_day_return_pct": -5.07,
-      "twenty_day_return_pct": -1.17,
-      "rel_return_5d_vs_spy_pct": -3.08,
+      "price_usd": 282.54,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": -0.71,
+      "five_day_return_pct": -3.04,
+      "twenty_day_return_pct": -1.61,
+      "rel_return_5d_vs_spy_pct": -1.13,
       "vol_ratio_20d": 0.82,
-      "pct_from_52w_high": -29.18,
+      "pct_from_52w_high": -29.68,
       "triggers": [
-        "52W drawdown -29.18% (<= -25%)"
+        "52W drawdown -29.68% (<= -25%)"
       ],
       "discovery_lanes": [
         "1. Valuation Compression"
@@ -2161,7 +2428,7 @@
         "capital_allocation_regime": "strategic_reinvestment",
         "capital_allocation_label_th": "🟡 ลงทุนเชิงกลยุทธ์จากงบดุลแกร่ง (Strategic Reinvestment — รอตรวจ ROIIC)",
         "quality_score": 81,
-        "priority_rank_score": 61.59,
+        "priority_rank_score": 61.72,
         "metrics": {
           "operating_margin_pct": 33.88,
           "cfo_margin_pct": 35.59,
@@ -2212,12 +2479,12 @@
         "one_line_verdict_th": "ธุรกิจหลักสร้างเงินสดแกร่งและงบดุลทนทานเมื่อน้ำลด แต่กำลังทุ่ม CapEx เชิงกลยุทธ์จน FCF ติดลบชั่วคราว — น่าเจาะลึก 10-Q/10-K เพื่อแยก Growth CapEx และตรวจความคุ้มค่า (ROIIC) ก่อนประเมินมูลค่า"
       },
       "valuation_anchors": {
-        "market_cap_usd": 3498257416192.0,
-        "forward_pe": 18.47,
-        "trailing_pe": 14.86,
+        "market_cap_usd": 3473546674176.0,
+        "forward_pe": 18.34,
+        "trailing_pe": 14.92,
         "forward_eps": 15.41,
-        "trailing_eps": 19.15,
-        "implied_forward_eps_growth_pct": -19.53,
+        "trailing_eps": 18.94,
+        "implied_forward_eps_growth_pct": -18.64,
         "revenue_growth_yoy_pct": 24.7,
         "earnings_growth_yoy_pct": -26.2,
         "source": "yfinance_consensus",
@@ -2232,14 +2499,14 @@
         "uncertainty": "High",
         "uncertainty_label_th": "🟠 สูง (High)",
         "recommended_mos_pct": "30–40%",
-        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -29.2%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
+        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -29.7%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
         "capital_allocation": "Standard",
         "capital_allocation_label_th": "👍 Standard (มาตรฐาน — ต้องเช็กความคุ้มค่า)",
         "capital_allocation_why_th": "งบดุลยังคุมได้ แต่กำลังลงทุนหนักหรือมีประเด็น SBC/ลูกหนี้ที่ต้องติดตามว่าเม็ดเงินที่ลงทุนไปจะสร้างผลตอบแทน (ROIC) คุ้มค่าไหม",
         "bulls_say_th": [
           "ธุรกิจหลักแปลงกำไรเป็นเงินสดจริงดี (CFO/OpInc 1.05x)",
           "ธุรกิจหลักสร้าง CFO แกร่ง ($127.15B) รองรับ CapEx เชิงกลยุทธ์ได้โดยไม่พึ่งหนี้หนัก",
-          "ราคาปรับฐานลงมาจากจุดสูงสุด 52 สัปดาห์แล้ว -29.2% เปิดโอกาสศึกษาหากพื้นฐานระยะยาวไม่เปลี่ยน"
+          "ราคาปรับฐานลงมาจากจุดสูงสุด 52 สัปดาห์แล้ว -29.7% เปิดโอกาสศึกษาหากพื้นฐานระยะยาวไม่เปลี่ยน"
         ],
         "bears_say_th": [
           "มีสต็อกสินค้าคงคลังสูง ($13.31B) — ต้องเช็กใน 10-Q ว่าของขายช้าลงหรือเป็นการตุนรับออเดอร์",
@@ -2255,14 +2522,14 @@
       "industry": "Consumer Staples Merchandise Retail",
       "cik": "0000104169",
       "status": "C",
-      "price_usd": 126.31,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": 0.47,
-      "five_day_return_pct": -0.82,
-      "twenty_day_return_pct": 0.52,
-      "rel_return_5d_vs_spy_pct": 1.17,
-      "vol_ratio_20d": 0.73,
-      "pct_from_52w_high": -5.65,
+      "price_usd": 126.22,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": -0.07,
+      "five_day_return_pct": -0.33,
+      "twenty_day_return_pct": 0.53,
+      "rel_return_5d_vs_spy_pct": 1.58,
+      "vol_ratio_20d": 0.63,
+      "pct_from_52w_high": -5.72,
       "triggers": [
         "Recent SEC filing (10-Q; latest 2026-11-30)"
       ],
@@ -2410,7 +2677,7 @@
         "capital_allocation_regime": "cash_compounder",
         "capital_allocation_label_th": "🟢 เครื่องจักรผลิตเงินสดยั่งยืน (Cash Compounder)",
         "quality_score": 67,
-        "priority_rank_score": 51.51,
+        "priority_rank_score": 51.53,
         "metrics": {
           "operating_margin_pct": 4.49,
           "cfo_margin_pct": 5.37,
@@ -2462,12 +2729,12 @@
         "one_line_verdict_th": "มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน / อัตรากำไรจากการดำเนินงานแข็งแรงไหม) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า"
       },
       "valuation_anchors": {
-        "market_cap_usd": 1000181923840.0,
-        "forward_pe": 39.15,
-        "trailing_pe": 48.21,
+        "market_cap_usd": 999469285376.0,
+        "forward_pe": 39.12,
+        "trailing_pe": 47.99,
         "forward_eps": 3.23,
-        "trailing_eps": 2.62,
-        "implied_forward_eps_growth_pct": 23.28,
+        "trailing_eps": 2.63,
+        "implied_forward_eps_growth_pct": 22.81,
         "revenue_growth_yoy_pct": 5.2,
         "earnings_growth_yoy_pct": -19.5,
         "source": "yfinance_consensus",
@@ -2489,7 +2756,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.77x)",
           "กระแสเงินสดอิสระ (FCF) เป็นบวก ($6.82B)",
-          "Forward P/E อยู่ที่ 39.1x พร้อมคาดการณ์กำไรปีหน้าโต +23.3% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 39.1x พร้อมคาดการณ์กำไรปีหน้าโต +22.8% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "Operating Margin ค่อนข้างบาง (4.5% < 12%)",
@@ -2506,14 +2773,14 @@
       "industry": "Pharmaceuticals",
       "cik": "0000059478",
       "status": "C",
-      "price_usd": 1424.1,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": -0.31,
-      "five_day_return_pct": 3.42,
-      "twenty_day_return_pct": 0.98,
-      "rel_return_5d_vs_spy_pct": 5.41,
-      "vol_ratio_20d": 0.79,
-      "pct_from_52w_high": -1.34,
+      "price_usd": 1407.69,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": -1.15,
+      "five_day_return_pct": -0.2,
+      "twenty_day_return_pct": -1.6,
+      "rel_return_5d_vs_spy_pct": 1.71,
+      "vol_ratio_20d": 0.74,
+      "pct_from_52w_high": -2.48,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-12-07)"
       ],
@@ -2645,7 +2912,7 @@
         "capital_allocation_regime": "insufficient_data",
         "capital_allocation_label_th": "⚪ ข้อมูลงบไม่ครบหรือเก่าเกินเกณฑ์",
         "quality_score": null,
-        "priority_rank_score": 30.34,
+        "priority_rank_score": 30.62,
         "metrics": {
           "operating_margin_pct": null,
           "cfo_margin_pct": 40.82,
@@ -2694,12 +2961,12 @@
         "one_line_verdict_th": "มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน / อัตรากำไรจากการดำเนินงานแข็งแรงไหม) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า"
       },
       "valuation_anchors": {
-        "market_cap_usd": 1268509966336.0,
-        "forward_pe": 27.95,
-        "trailing_pe": 46.22,
+        "market_cap_usd": 1253892816896.0,
+        "forward_pe": 27.63,
+        "trailing_pe": 45.84,
         "forward_eps": 50.95,
-        "trailing_eps": 30.81,
-        "implied_forward_eps_growth_pct": 65.37,
+        "trailing_eps": 30.71,
+        "implied_forward_eps_growth_pct": 65.91,
         "revenue_growth_yoy_pct": 38.6,
         "earnings_growth_yoy_pct": 16.3,
         "source": "yfinance_consensus",
@@ -2721,7 +2988,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.31x)",
           "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 1.15x)",
-          "Forward P/E อยู่ที่ 27.9x พร้อมคาดการณ์กำไรปีหน้าโต +65.4% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 27.6x พร้อมคาดการณ์กำไรปีหน้าโต +65.9% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "มีสต็อกสินค้าคงคลังสูง ($18.19B) — ต้องเช็กใน 10-Q ว่าของขายช้าลงหรือเป็นการตุนรับออเดอร์",
@@ -2737,14 +3004,14 @@
       "industry": "Telecom Tower REITs",
       "cik": "0001053507",
       "status": "C",
-      "price_usd": 186.76,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": -1.1,
-      "five_day_return_pct": 2.52,
-      "twenty_day_return_pct": -1.19,
-      "rel_return_5d_vs_spy_pct": 4.51,
-      "vol_ratio_20d": 0.72,
-      "pct_from_52w_high": -4.16,
+      "price_usd": 190.65,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": 2.08,
+      "five_day_return_pct": 4.24,
+      "twenty_day_return_pct": 0.15,
+      "rel_return_5d_vs_spy_pct": 6.15,
+      "vol_ratio_20d": 1.17,
+      "pct_from_52w_high": -2.16,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-12-04)"
       ],
@@ -2762,8 +3029,7 @@
         "ภาระหนี้สูงมาก (Net Debt/CFO 5.30x)"
       ],
       "evidence_urls": [
-        "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000175/amt-20261203.htm",
-        "https://www.sec.gov/Archives/edgar/data/1053507/000119312526478472/d114688d8k.htm"
+        "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000175/amt-20261203.htm"
       ],
       "latest_10q_url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000157/amt-20260930.htm",
       "latest_10q_form": "10-Q",
@@ -2947,16 +3213,16 @@
         "one_line_verdict_th": "พบสัญญาณเสี่ยงสำคัญ (ฐานะหนี้สินปลอดภัยไหม) — ระวังกับดักมูลค่า ควรข้ามหรือรอหลักฐานการฟื้นตัวก่อน"
       },
       "valuation_anchors": {
-        "market_cap_usd": 86612475904.0,
-        "forward_pe": 26.76,
-        "trailing_pe": 26.3,
-        "forward_eps": 6.98,
-        "trailing_eps": 7.1,
-        "implied_forward_eps_growth_pct": -1.69,
+        "market_cap_usd": 88416518144.0,
+        "forward_pe": 27.26,
+        "trailing_pe": 27.16,
+        "forward_eps": 6.99,
+        "trailing_eps": 7.02,
+        "implied_forward_eps_growth_pct": -0.43,
         "revenue_growth_yoy_pct": 2.5,
         "earnings_growth_yoy_pct": -9.9,
         "source": "yfinance_consensus",
-        "true_fcf_yield_pct": 4.61,
+        "true_fcf_yield_pct": 4.52,
         "inventory_usd": null,
         "accounts_receivable_usd": 622200000
       },
@@ -2967,7 +3233,7 @@
         "uncertainty": "High",
         "uncertainty_label_th": "🟠 สูง (High)",
         "recommended_mos_pct": "30–40%",
-        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -4.2%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
+        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -2.2%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
         "capital_allocation": "Poor",
         "capital_allocation_label_th": "🚩 Poor / Caution (ต้องระวังการจัดสรรทุน)",
         "capital_allocation_why_th": "หนี้สินสูงเทียบกระแสเงินสด, FCF ติดลบ หรือ SBC กินเงินสดหนัก — ควรระวังความเสี่ยงด้านงบดุลและการเจือจางผู้ถือหุ้น",
@@ -2989,14 +3255,14 @@
       "industry": "Interactive Media & Services",
       "cik": "0001326801",
       "status": "C",
-      "price_usd": 660.62,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": 1.54,
-      "five_day_return_pct": 1.95,
-      "twenty_day_return_pct": 3.0,
-      "rel_return_5d_vs_spy_pct": 3.94,
-      "vol_ratio_20d": 1.13,
-      "pct_from_52w_high": -15.04,
+      "price_usd": 651.17,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": -1.43,
+      "five_day_return_pct": 0.75,
+      "twenty_day_return_pct": 1.52,
+      "rel_return_5d_vs_spy_pct": 2.66,
+      "vol_ratio_20d": 0.83,
+      "pct_from_52w_high": -16.26,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-12-08)"
       ],
@@ -3198,16 +3464,16 @@
         "one_line_verdict_th": "พบสัญญาณเสี่ยงสำคัญ (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน) — ระวังกับดักมูลค่า ควรข้ามหรือรอหลักฐานการฟื้นตัวก่อน"
       },
       "valuation_anchors": {
-        "market_cap_usd": 1688703991808.0,
-        "forward_pe": 18.58,
-        "trailing_pe": 22.54,
+        "market_cap_usd": 1664547553280.0,
+        "forward_pe": 18.31,
+        "trailing_pe": 21.88,
         "forward_eps": 35.56,
-        "trailing_eps": 29.31,
-        "implied_forward_eps_growth_pct": 21.32,
+        "trailing_eps": 29.76,
+        "implied_forward_eps_growth_pct": 19.49,
         "revenue_growth_yoy_pct": 26.1,
         "earnings_growth_yoy_pct": 264.8,
         "source": "yfinance_consensus",
-        "true_fcf_yield_pct": -0.57,
+        "true_fcf_yield_pct": -0.58,
         "inventory_usd": null,
         "accounts_receivable_usd": 22716000000
       },
@@ -3225,7 +3491,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.85x)",
           "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.54x)",
-          "Forward P/E อยู่ที่ 18.6x พร้อมคาดการณ์กำไรปีหน้าโต +21.3% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 18.3x พร้อมคาดการณ์กำไรปีหน้าโต +19.5% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "SBC กินกระแสเงินสดอิสระหนัก (152.4% ของ FCF; True FCF -$7.24B)",
@@ -3241,14 +3507,14 @@
       "industry": "Broadline Retail",
       "cik": "0001018724",
       "status": "C",
-      "price_usd": 259.43,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": 1.63,
-      "five_day_return_pct": -1.16,
-      "twenty_day_return_pct": -2.81,
-      "rel_return_5d_vs_spy_pct": 0.83,
-      "vol_ratio_20d": 0.69,
-      "pct_from_52w_high": -8.66,
+      "price_usd": 257.55,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": -0.72,
+      "five_day_return_pct": -1.87,
+      "twenty_day_return_pct": -4.92,
+      "rel_return_5d_vs_spy_pct": 0.04,
+      "vol_ratio_20d": 0.64,
+      "pct_from_52w_high": -9.32,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-12-04)"
       ],
@@ -3457,16 +3723,16 @@
         "one_line_verdict_th": "พบสัญญาณเสี่ยงสำคัญ (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน) — ระวังกับดักมูลค่า ควรข้ามหรือรอหลักฐานการฟื้นตัวก่อน"
       },
       "valuation_anchors": {
-        "market_cap_usd": 2805252227072.0,
-        "forward_pe": 23.73,
-        "trailing_pe": 20.97,
+        "market_cap_usd": 2784923484160.0,
+        "forward_pe": 23.56,
+        "trailing_pe": 20.49,
         "forward_eps": 10.93,
-        "trailing_eps": 12.37,
-        "implied_forward_eps_growth_pct": -11.64,
+        "trailing_eps": 12.57,
+        "implied_forward_eps_growth_pct": -13.05,
         "revenue_growth_yoy_pct": 12.1,
         "earnings_growth_yoy_pct": -3.1,
         "source": "yfinance_consensus",
-        "true_fcf_yield_pct": -3.68,
+        "true_fcf_yield_pct": -3.71,
         "inventory_usd": 42632000000,
         "accounts_receivable_usd": 98242000000
       },
@@ -3500,14 +3766,14 @@
       "industry": "Electric Utilities",
       "cik": "0000753308",
       "status": "C",
-      "price_usd": 85.39,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": -1.88,
-      "five_day_return_pct": -0.4,
-      "twenty_day_return_pct": -0.97,
-      "rel_return_5d_vs_spy_pct": 1.59,
-      "vol_ratio_20d": 0.89,
-      "pct_from_52w_high": -10.81,
+      "price_usd": 84.91,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": -0.56,
+      "five_day_return_pct": -2.93,
+      "twenty_day_return_pct": -0.85,
+      "rel_return_5d_vs_spy_pct": -1.02,
+      "vol_ratio_20d": 0.99,
+      "pct_from_52w_high": -11.31,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-12-04)"
       ],
@@ -3711,12 +3977,12 @@
         "one_line_verdict_th": "พบสัญญาณเสี่ยงสำคัญ (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน / ฐานะหนี้สินปลอดภัยไหม) — ระวังกับดักมูลค่า ควรข้ามหรือรอหลักฐานการฟื้นตัวก่อน"
       },
       "valuation_anchors": {
-        "market_cap_usd": 179088965632.0,
-        "forward_pe": 19.54,
-        "trailing_pe": 15.39,
+        "market_cap_usd": 178082267136.0,
+        "forward_pe": 19.43,
+        "trailing_pe": 15.58,
         "forward_eps": 4.37,
-        "trailing_eps": 5.55,
-        "implied_forward_eps_growth_pct": -21.26,
+        "trailing_eps": 5.45,
+        "implied_forward_eps_growth_pct": -19.82,
         "revenue_growth_yoy_pct": 1.6,
         "earnings_growth_yoy_pct": 93.2,
         "source": "yfinance_consensus",
@@ -3731,7 +3997,7 @@
         "uncertainty": "High",
         "uncertainty_label_th": "🟠 สูง (High)",
         "recommended_mos_pct": "30–40%",
-        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -10.8%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
+        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -11.3%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
         "capital_allocation": "Poor",
         "capital_allocation_label_th": "🚩 Poor / Caution (ต้องระวังการจัดสรรทุน)",
         "capital_allocation_why_th": "หนี้สินสูงเทียบกระแสเงินสด, FCF ติดลบ หรือ SBC กินเงินสดหนัก — ควรระวังความเสี่ยงด้านงบดุลและการเจือจางผู้ถือหุ้น",
@@ -3754,14 +4020,14 @@
       "industry": "Electric Utilities",
       "cik": "0001326160",
       "status": "C",
-      "price_usd": 130.67,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": -1.08,
-      "five_day_return_pct": 0.18,
-      "twenty_day_return_pct": 2.87,
-      "rel_return_5d_vs_spy_pct": 2.16,
-      "vol_ratio_20d": 0.65,
-      "pct_from_52w_high": -1.13,
+      "price_usd": 129.78,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": -0.68,
+      "five_day_return_pct": -1.17,
+      "twenty_day_return_pct": 1.51,
+      "rel_return_5d_vs_spy_pct": 0.74,
+      "vol_ratio_20d": 0.84,
+      "pct_from_52w_high": -1.81,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-11-30)"
       ],
@@ -3964,12 +4230,12 @@
         "one_line_verdict_th": "พบสัญญาณเสี่ยงสำคัญ (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน / ฐานะหนี้สินปลอดภัยไหม) — ระวังกับดักมูลค่า ควรข้ามหรือรอหลักฐานการฟื้นตัวก่อน"
       },
       "valuation_anchors": {
-        "market_cap_usd": 101884477440.0,
-        "forward_pe": 18.21,
-        "trailing_pe": 19.16,
+        "market_cap_usd": 101190541312.0,
+        "forward_pe": 18.08,
+        "trailing_pe": 19.23,
         "forward_eps": 7.18,
-        "trailing_eps": 6.82,
-        "implied_forward_eps_growth_pct": 5.28,
+        "trailing_eps": 6.75,
+        "implied_forward_eps_growth_pct": 6.37,
         "revenue_growth_yoy_pct": 6.6,
         "earnings_growth_yoy_pct": 10.0,
         "source": "yfinance_consensus",
@@ -3984,7 +4250,7 @@
         "uncertainty": "High",
         "uncertainty_label_th": "🟠 สูง (High)",
         "recommended_mos_pct": "30–40%",
-        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -1.1%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
+        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -1.8%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
         "capital_allocation": "Poor",
         "capital_allocation_label_th": "🚩 Poor / Caution (ต้องระวังการจัดสรรทุน)",
         "capital_allocation_why_th": "หนี้สินสูงเทียบกระแสเงินสด, FCF ติดลบ หรือ SBC กินเงินสดหนัก — ควรระวังความเสี่ยงด้านงบดุลและการเจือจางผู้ถือหุ้น",
@@ -4007,19 +4273,21 @@
       "industry": "Electric Utilities",
       "cik": "0001868275",
       "status": "C",
-      "price_usd": 240.12,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": -1.28,
-      "five_day_return_pct": -5.25,
-      "twenty_day_return_pct": -12.9,
-      "rel_return_5d_vs_spy_pct": -3.26,
+      "price_usd": 242.32,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": 0.92,
+      "five_day_return_pct": -7.21,
+      "twenty_day_return_pct": -9.36,
+      "rel_return_5d_vs_spy_pct": -5.3,
       "vol_ratio_20d": 0.77,
-      "pct_from_52w_high": -36.2,
+      "pct_from_52w_high": -35.61,
       "triggers": [
-        "52W drawdown -36.20% (<= -25%)"
+        "52W drawdown -35.61% (<= -25%)",
+        "Recent SEC filing (8-K; latest 2026-12-09)"
       ],
       "discovery_lanes": [
-        "1. Valuation Compression"
+        "1. Valuation Compression",
+        "5. Capital Allocation / Event"
       ],
       "valuation_status": "not_ready",
       "fair_value_bear": null,
@@ -4033,7 +4301,9 @@
         "กระแสเงินสดอิสระ (FCF) ติดลบ (-$968.0M)",
         "ภาระหนี้สูงมาก (Net Debt/CFO 5.88x)"
       ],
-      "evidence_urls": [],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm"
+      ],
       "latest_10q_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm",
       "latest_10q_form": "10-Q",
       "latest_10q_date": "2026-11-09",
@@ -4216,12 +4486,12 @@
         "one_line_verdict_th": "พบสัญญาณเสี่ยงสำคัญ (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน / ฐานะหนี้สินปลอดภัยไหม) — ระวังกับดักมูลค่า ควรข้ามหรือรอหลักฐานการฟื้นตัวก่อน"
       },
       "valuation_anchors": {
-        "market_cap_usd": 84428234752.0,
-        "forward_pe": 17.91,
-        "trailing_pe": 19.3,
-        "forward_eps": 13.41,
-        "trailing_eps": 12.44,
-        "implied_forward_eps_growth_pct": 7.8,
+        "market_cap_usd": 85201780736.0,
+        "forward_pe": 18.06,
+        "trailing_pe": 19.73,
+        "forward_eps": 13.42,
+        "trailing_eps": 12.28,
+        "implied_forward_eps_growth_pct": 9.28,
         "revenue_growth_yoy_pct": 45.4,
         "earnings_growth_yoy_pct": 74.5,
         "source": "yfinance_consensus",
@@ -4236,13 +4506,13 @@
         "uncertainty": "Very High",
         "uncertainty_label_th": "🔥 สูงมาก (Very High)",
         "recommended_mos_pct": "40–50%",
-        "uncertainty_why_th": "ราคาแกว่งแรงมาก (จาก 52W High -36.2%) — ตามกรอบ Morningstar ควรเผื่อส่วนลดความปลอดภัย (Margin of Safety) 40–50% จาก Fair Value ส่วนตัว",
+        "uncertainty_why_th": "ราคาแกว่งแรงมาก (จาก 52W High -35.6%) — ตามกรอบ Morningstar ควรเผื่อส่วนลดความปลอดภัย (Margin of Safety) 40–50% จาก Fair Value ส่วนตัว",
         "capital_allocation": "Poor",
         "capital_allocation_label_th": "🚩 Poor / Caution (ต้องระวังการจัดสรรทุน)",
         "capital_allocation_why_th": "หนี้สินสูงเทียบกระแสเงินสด, FCF ติดลบ หรือ SBC กินเงินสดหนัก — ควรระวังความเสี่ยงด้านงบดุลและการเจือจางผู้ถือหุ้น",
         "bulls_say_th": [
           "Operating Margin แข็งแรง (21.8%)",
-          "ราคาปรับฐานลงมาจากจุดสูงสุด 52 สัปดาห์แล้ว -36.2% เปิดโอกาสศึกษาหากพื้นฐานระยะยาวไม่เปลี่ยน"
+          "ราคาปรับฐานลงมาจากจุดสูงสุด 52 สัปดาห์แล้ว -35.6% เปิดโอกาสศึกษาหากพื้นฐานระยะยาวไม่เปลี่ยน"
         ],
         "bears_say_th": [
           "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.74x)",
@@ -4259,14 +4529,14 @@
       "industry": "Specialty Chemicals",
       "cik": "0000089800",
       "status": "C",
-      "price_usd": 354.73,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": -1.54,
-      "five_day_return_pct": -0.31,
-      "twenty_day_return_pct": -0.67,
-      "rel_return_5d_vs_spy_pct": 1.68,
-      "vol_ratio_20d": 0.71,
-      "pct_from_52w_high": -3.9,
+      "price_usd": 359.14,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": 1.24,
+      "five_day_return_pct": 0.2,
+      "twenty_day_return_pct": 1.3,
+      "rel_return_5d_vs_spy_pct": 2.11,
+      "vol_ratio_20d": 0.63,
+      "pct_from_52w_high": -2.7,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-11-30)"
       ],
@@ -4477,16 +4747,16 @@
         "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
       },
       "valuation_anchors": {
-        "market_cap_usd": 85698535424.0,
-        "forward_pe": 26.93,
-        "trailing_pe": 32.63,
+        "market_cap_usd": 86763937792.0,
+        "forward_pe": 27.27,
+        "trailing_pe": 33.56,
         "forward_eps": 13.17,
-        "trailing_eps": 10.87,
-        "implied_forward_eps_growth_pct": 21.16,
+        "trailing_eps": 10.7,
+        "implied_forward_eps_growth_pct": 23.08,
         "revenue_growth_yoy_pct": 7.9,
         "earnings_growth_yoy_pct": 0.9,
         "source": "yfinance_consensus",
-        "true_fcf_yield_pct": 3.32,
+        "true_fcf_yield_pct": 3.28,
         "inventory_usd": 2547000000,
         "accounts_receivable_usd": 3598100000
       },
@@ -4504,7 +4774,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.18x)",
           "สร้าง True FCF หลังหัก SBC ได้จริง ($2.13B)",
-          "Forward P/E อยู่ที่ 26.9x พร้อมคาดการณ์กำไรปีหน้าโต +21.2% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 27.3x พร้อมคาดการณ์กำไรปีหน้าโต +23.1% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "ข้อมูลงบ SEC หลักเก่าเกินเกณฑ์ (กำไรจากการดำเนินงาน)",
@@ -4521,16 +4791,16 @@
       "industry": "Hotels, Resorts & Cruise Lines",
       "cik": "0001075531",
       "status": "C",
-      "price_usd": 151.32,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": 1.77,
-      "five_day_return_pct": 0.36,
-      "twenty_day_return_pct": -7.44,
-      "rel_return_5d_vs_spy_pct": 2.35,
-      "vol_ratio_20d": 0.71,
-      "pct_from_52w_high": -30.62,
+      "price_usd": 155.42,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": 2.71,
+      "five_day_return_pct": 2.66,
+      "twenty_day_return_pct": -2.41,
+      "rel_return_5d_vs_spy_pct": 4.56,
+      "vol_ratio_20d": 0.83,
+      "pct_from_52w_high": -28.74,
       "triggers": [
-        "52W drawdown -30.62% (<= -25%)"
+        "52W drawdown -28.74% (<= -25%)"
       ],
       "discovery_lanes": [
         "1. Valuation Compression"
@@ -4730,16 +5000,16 @@
         "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
       },
       "valuation_anchors": {
-        "market_cap_usd": 112536879104.0,
-        "forward_pe": 12.35,
-        "trailing_pe": 16.41,
+        "market_cap_usd": 115586048000.0,
+        "forward_pe": 12.69,
+        "trailing_pe": 16.57,
         "forward_eps": 12.25,
-        "trailing_eps": 9.22,
-        "implied_forward_eps_growth_pct": 32.86,
+        "trailing_eps": 9.38,
+        "implied_forward_eps_growth_pct": 30.6,
         "revenue_growth_yoy_pct": -1.3,
         "earnings_growth_yoy_pct": 6.8,
         "source": "yfinance_consensus",
-        "true_fcf_yield_pct": 8.78,
+        "true_fcf_yield_pct": 8.55,
         "inventory_usd": null,
         "accounts_receivable_usd": null
       },
@@ -4750,14 +5020,14 @@
         "uncertainty": "High",
         "uncertainty_label_th": "🟠 สูง (High)",
         "recommended_mos_pct": "30–40%",
-        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -30.6%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
+        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -28.7%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
         "capital_allocation": "Incomplete",
         "capital_allocation_label_th": "⚪ รอข้อมูลงบครบ",
         "capital_allocation_why_th": "ยังไม่มีงบ SEC ครบถ้วน จึงยังไม่ให้เกรดการจัดสรรเงินทุนของผู้บริหาร",
         "bulls_say_th": [
           "สร้าง True FCF หลังหัก SBC ได้จริง ($7.39B)",
           "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.21x)",
-          "True FCF Yield สูงถึง 8.78% สูงกว่าดอกเบี้ยพันธบัตรระยะยาว — ราคาเริ่มสะท้อนส่วนลด"
+          "True FCF Yield สูงถึง 8.55% สูงกว่าดอกเบี้ยพันธบัตรระยะยาว — ราคาเริ่มสะท้อนส่วนลด"
         ],
         "bears_say_th": [
           "ข้อมูลงบ SEC หลักเก่าเกินเกณฑ์ (กำไรสุทธิ)",
@@ -4773,16 +5043,16 @@
       "industry": "Electrical Components & Equipment",
       "cik": "0001551182",
       "status": "C",
-      "price_usd": 329.02,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": 0.25,
-      "five_day_return_pct": -6.36,
-      "twenty_day_return_pct": -8.15,
-      "rel_return_5d_vs_spy_pct": -4.37,
-      "vol_ratio_20d": 1.02,
-      "pct_from_52w_high": -28.25,
+      "price_usd": 336.56,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": 2.29,
+      "five_day_return_pct": -4.42,
+      "twenty_day_return_pct": -4.99,
+      "rel_return_5d_vs_spy_pct": -2.51,
+      "vol_ratio_20d": 0.85,
+      "pct_from_52w_high": -26.6,
       "triggers": [
-        "52W drawdown -28.25% (<= -25%)"
+        "52W drawdown -26.60% (<= -25%)"
       ],
       "discovery_lanes": [
         "1. Valuation Compression"
@@ -4983,12 +5253,12 @@
         "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
       },
       "valuation_anchors": {
-        "market_cap_usd": 127824265216.0,
-        "forward_pe": 19.98,
-        "trailing_pe": 32.87,
+        "market_cap_usd": 130753560576.0,
+        "forward_pe": 20.44,
+        "trailing_pe": 33.56,
         "forward_eps": 16.47,
-        "trailing_eps": 10.01,
-        "implied_forward_eps_growth_pct": 64.54,
+        "trailing_eps": 10.03,
+        "implied_forward_eps_growth_pct": 64.21,
         "revenue_growth_yoy_pct": 28.0,
         "earnings_growth_yoy_pct": 7.0,
         "source": "yfinance_consensus",
@@ -5003,14 +5273,14 @@
         "uncertainty": "High",
         "uncertainty_label_th": "🟠 สูง (High)",
         "recommended_mos_pct": "30–40%",
-        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -28.2%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
+        "uncertainty_why_th": "ความผันผวนค่อนข้างสูง (จาก 52W High -26.6%) — ควรเผื่อส่วนลดความปลอดภัย 30–40% เพื่อรับความเสี่ยงกำไรแกว่ง",
         "capital_allocation": "Incomplete",
         "capital_allocation_label_th": "⚪ รอข้อมูลงบครบ",
         "capital_allocation_why_th": "ยังไม่มีงบ SEC ครบถ้วน จึงยังไม่ให้เกรดการจัดสรรเงินทุนของผู้บริหาร",
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.06x)",
           "กระแสเงินสดอิสระ (FCF) เป็นบวก ($2.22B)",
-          "Forward P/E อยู่ที่ 20.0x พร้อมคาดการณ์กำไรปีหน้าโต +64.5% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 20.4x พร้อมคาดการณ์กำไรปีหน้าโต +64.2% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "หนี้สินค่อนข้างสูง (Net Debt/CFO 4.39x)",
@@ -5027,14 +5297,14 @@
       "industry": "Diversified Banks",
       "cik": "0000019617",
       "status": "C",
-      "price_usd": 311.53,
-      "price_asof": "2026-12-08",
-      "one_day_return_pct": -1.03,
-      "five_day_return_pct": -3.88,
-      "twenty_day_return_pct": -8.93,
-      "rel_return_5d_vs_spy_pct": -1.89,
-      "vol_ratio_20d": 1.51,
-      "pct_from_52w_high": -14.27,
+      "price_usd": 312.69,
+      "price_asof": "2026-12-09",
+      "one_day_return_pct": 0.37,
+      "five_day_return_pct": -3.82,
+      "twenty_day_return_pct": -8.59,
+      "rel_return_5d_vs_spy_pct": -1.91,
+      "vol_ratio_20d": 1.2,
+      "pct_from_52w_high": -13.95,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-12-07)"
       ],
@@ -5190,12 +5460,12 @@
         "one_line_verdict_th": "ข้อมูลงบ SEC ยังไม่พร้อมหรือเก่าเกินเกณฑ์ — พักไว้ก่อนจนกว่าจะอัปเดตงบล่าสุด"
       },
       "valuation_anchors": {
-        "market_cap_usd": 827302084608.0,
-        "forward_pe": 12.14,
-        "trailing_pe": 13.07,
+        "market_cap_usd": 830382604288.0,
+        "forward_pe": 12.18,
+        "trailing_pe": 13.26,
         "forward_eps": 25.67,
-        "trailing_eps": 23.84,
-        "implied_forward_eps_growth_pct": 7.68,
+        "trailing_eps": 23.59,
+        "implied_forward_eps_growth_pct": 8.82,
         "revenue_growth_yoy_pct": 10.2,
         "earnings_growth_yoy_pct": 9.9,
         "source": "yfinance_consensus",
