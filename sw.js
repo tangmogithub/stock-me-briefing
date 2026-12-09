@@ -1,4 +1,4 @@
-const CACHE_NAME = "stock-me-pwa-v2";
+const CACHE_NAME = "stock-me-pwa-v3";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
@@ -24,11 +24,17 @@ self.addEventListener("activate", (event) => {
   self.clients.claim();
 });
 
-// Network-first so the morning 06:00 AM data JSON and app shell are always fresh; fallback to cache offline.
+// Network-first with no-store so OPPO Find N6 PWA & morning 06:00 AM data are never stuck on stale cache.
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
+  const reqUrl = new URL(event.request.url);
+  const isSameOrigin = reqUrl.origin === self.location.origin;
+  const fetchReq = isSameOrigin
+    ? new Request(event.request, { cache: "no-store" })
+    : event.request;
+
   event.respondWith(
-    fetch(event.request)
+    fetch(fetchReq)
       .then((resp) => {
         if (resp && resp.status === 200) {
           const clone = resp.clone();
