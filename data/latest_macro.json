@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "fetched_at_utc": "2026-12-11T00:24:32Z",
+  "fetched_at_utc": "2026-12-11T10:09:52Z",
   "market_asof_date": "2026-12-11",
   "coverage": {
     "symbols_ok": 13,
@@ -8,11 +8,11 @@
   },
   "key_gauges": {
     "vix": {
-      "value": 26.23,
-      "asof_date": "2026-12-10",
-      "chg_1d": 26.53,
-      "chg_5d": 42.09,
-      "chg_20d": 40.27,
+      "value": 26.77,
+      "asof_date": "2026-12-11",
+      "chg_1d": 2.06,
+      "chg_5d": 23.53,
+      "chg_20d": 38.7,
       "unit": "pct",
       "status": "ok"
     },
@@ -36,11 +36,11 @@
     },
     "yield_curve_10y_3m_pct": 0.69,
     "dxy": {
-      "value": 105.7,
-      "asof_date": "2026-12-10",
-      "chg_1d": 1.0,
-      "chg_5d": 0.63,
-      "chg_20d": 2.71,
+      "value": 105.06,
+      "asof_date": "2026-12-11",
+      "chg_1d": -0.58,
+      "chg_5d": 0.15,
+      "chg_20d": 1.83,
       "unit": "pct",
       "status": "ok"
     }
@@ -73,48 +73,48 @@
       "name_th": "ธนาคารกลางยุโรป (ECB)",
       "proxy_symbol": "EURUSD=X",
       "proxy_label": "อัตราแลกเปลี่ยน EUR/USD (Market-Implied)",
-      "primary_value": 1.077,
+      "primary_value": 1.085,
       "primary_unit": "USD",
-      "secondary_value": 105.7,
+      "secondary_value": 105.06,
       "secondary_label": "Dollar Index (DXY)",
-      "chg_5d": -0.4,
-      "chg_20d": -2.54,
+      "chg_5d": 0.34,
+      "chg_20d": -1.82,
       "chg_unit": "pct",
       "watch_signal_th": "ดูค่าเงินยูโรเทียบดอลลาร์ (EUR/USD) เพื่อวัดส่วนต่างดอกเบี้ยสหรัฐฯ–ยุโรป",
       "how_it_affects_stocks_th": "บริษัทยักษ์ใหญ่ใน S&P 500 ขายของในยุโรปเยอะ หากยูโรอ่อนหนักเมื่อเทียบกับดอลลาร์ รายได้จากยุโรปเมื่อแปลงกลับเป็นดอลลาร์จะหดตัว (FX Headwind)",
-      "current_reading_th": "EUR/USD เคลื่อนไหวทรงตัวที่ 1.077 (5 วัน -0.40%, 20 วัน -2.54%) ยังไม่เกิดความต่างด้านดอกเบี้ยรุนแรง"
+      "current_reading_th": "EUR/USD เคลื่อนไหวทรงตัวที่ 1.085 (5 วัน +0.34%, 20 วัน -1.82%) ยังไม่เกิดความต่างด้านดอกเบี้ยรุนแรง"
     },
     {
       "code": "BOJ",
       "name_th": "ธนาคารกลางญี่ปุ่น (BOJ)",
       "proxy_symbol": "USDJPY=X",
       "proxy_label": "อัตราแลกเปลี่ยน USD/JPY (Yen Carry Proxy)",
-      "primary_value": 161.45,
+      "primary_value": 161.08,
       "primary_unit": "JPY",
       "secondary_value": null,
       "secondary_label": null,
-      "chg_5d": 0.32,
-      "chg_20d": 0.98,
+      "chg_5d": 0.09,
+      "chg_20d": 0.75,
       "chg_unit": "pct",
       "watch_signal_th": "จับตา USD/JPY — ตัววัดความเสี่ยง 'Yen Carry Trade' ที่เขย่าตลาดหุ้นโลกได้ในข้ามคืน",
       "how_it_affects_stocks_th": "กองทุนโลกชอบกู้เงินเยนดอกเบี้ยต่ำมาซื้อหุ้นสหรัฐฯ หาก BOJ ส่งสัญญาณขึ้นดอกเบี้ยจนเงินเยนแข็งค่าเร็ว (USD/JPY ร่วงแรง) กองทุนจะถูกบังคับขายหุ้นสหรัฐฯ เพื่อนำเงินไปคืนหนี้เยน",
-      "current_reading_th": "USD/JPY อยู่ที่ 161.45 (5 วัน +0.32%, 20 วัน +0.98%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
+      "current_reading_th": "USD/JPY อยู่ที่ 161.08 (5 วัน +0.09%, 20 วัน +0.75%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
     },
     {
       "code": "PBOC",
       "name_th": "ธนาคารกลางจีน (PBOC)",
       "proxy_symbol": "USDCNY=X",
       "proxy_label": "อัตราแลกเปลี่ยน USD/CNY (China Liquidity Proxy)",
-      "primary_value": 6.674,
+      "primary_value": 6.675,
       "primary_unit": "CNY",
       "secondary_value": null,
       "secondary_label": null,
-      "chg_5d": 0.2,
-      "chg_20d": 0.05,
+      "chg_5d": 0.23,
+      "chg_20d": 0.07,
       "chg_unit": "pct",
       "watch_signal_th": "ดูทิศทางเงินหยวน (USD/CNY) เพื่อประเมินแรงกระตุ้นเศรษฐกิจและกำลังซื้อของจีน",
       "how_it_affects_stocks_th": "นโยบายอัดฉีดสภาพคล่องของจีนส่งผลตรงต่อหุ้นสินค้าโภคภัณฑ์ (เช่น ทองแดง FCX), ชิป/ฮาร์ดแวร์ และแบรนด์สินค้าฟุ่มเฟือยสหรัฐฯ ที่มีฐานลูกค้าในเอเชีย",
-      "current_reading_th": "USD/CNY นิ่งอยู่ที่ 6.674 (5 วัน +0.20%, 20 วัน +0.05%) — PBOC คุมเสถียรภาพค่าเงินต่อเนื่อง"
+      "current_reading_th": "USD/CNY นิ่งอยู่ที่ 6.675 (5 วัน +0.23%, 20 วัน +0.07%) — PBOC คุมเสถียรภาพค่าเงินต่อเนื่อง"
     }
   ],
   "investor_trends": [
