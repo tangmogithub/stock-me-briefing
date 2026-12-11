@@ -47,7 +47,7 @@
       "tam_2035_label": "Gartner: เฉพาะอเมริกาเพิ่มรายได้ชิปอีก +$820B ถึงปี 2030",
       "long_term_label": "โครงสร้าง 3D/GAA และ HBM ทำให้จำนวนขั้นตอนแกะสลักต่อแผ่นเวเฟอร์เพิ่มแบบทวีคูณ",
       "sources": ["Yole Group", "Gartner"],
-      "tickers": ["LRCX", "AMAT", "KLAC", "NVDA", "AMD", "AVGO", "MU", "MCHP", "ON", "NXPI"],
+      "tickers": ["LRCX", "AMAT", "KLAC", "NVDA", "AMD", "AVGO", "ARM", "ASML", "TSM", "MU", "MCHP", "ON", "NXPI"],
       "why_exponential_th": "ชิป AI และหน่วยความจำ HBM ซับซ้อนขึ้นเป็นโครงสร้าง 3 มิติ ต้องใช้เครื่องจักร Etch/Deposition มากขั้นตอนขึ้นต่อแผ่นเวเฟอร์",
       "milestones_th": [
         "สัดส่วนรายได้จาก Memory (HBM) และ Leading-Edge Foundry ในงบ 10-Q",
@@ -64,7 +64,7 @@
       "tam_2035_label": "Agentic AI Platforms โต 74.6% CAGR (IDC) · กินงบ SaaS เดิม $234B",
       "long_term_label": "เปลี่ยนจากขาย Seat ซอฟต์แวร์ เป็นขายแรงงานดิจิทัลที่ทำงานแทนคนได้จริง",
       "sources": ["Gartner", "Goldman Sachs", "IDC", "McKinsey"],
-      "tickers": ["MSFT", "ADBE", "NOW", "CRM", "PLTR", "META", "GOOGL", "INTU", "ORCL", "NFLX"],
+      "tickers": ["MSFT", "ADBE", "NOW", "CRM", "PLTR", "NET", "META", "GOOGL", "INTU", "ORCL", "NFLX"],
       "why_exponential_th": "40% ขององค์กรรายได้เกิน $1B เริ่มขยายการใช้ AI Agents แล้ว (McKinsey) — ตลาดเปลี่ยนจากขายเครื่องมือให้คนกด เป็นขายผลลัพธ์อัตโนมัติ",
       "milestones_th": [
         "RPO / ARR โตเกิน +10% YoY และรายได้ AI เติบโตเร็วกว่าต้นทุน AI Inferencing",

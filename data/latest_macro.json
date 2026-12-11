@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "fetched_at_utc": "2026-12-11T23:02:23Z",
+  "fetched_at_utc": "2026-12-11T23:57:16Z",
   "market_asof_date": "2026-12-11",
   "coverage": {
     "symbols_ok": 13,
@@ -190,14 +190,14 @@
       {
         "sector": "Communication Services",
         "sector_th": "การสื่อสารและสื่อ",
-        "median_5d_pct": 1.75,
-        "triggered": 9
+        "median_5d_pct": 0.91,
+        "triggered": 11
       },
       {
         "sector": "Consumer Discretionary",
         "sector_th": "สินค้าฟุ่มเฟือย",
-        "median_5d_pct": -2.27,
-        "triggered": 19
+        "median_5d_pct": -1.94,
+        "triggered": 23
       },
       {
         "sector": "Real Estate",
