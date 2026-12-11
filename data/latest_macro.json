@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "fetched_at_utc": "2026-12-11T23:01:29Z",
+  "fetched_at_utc": "2026-12-11T23:02:23Z",
   "market_asof_date": "2026-12-11",
   "coverage": {
     "symbols_ok": 13,
@@ -190,19 +190,19 @@
       {
         "sector": "Communication Services",
         "sector_th": "การสื่อสารและสื่อ",
-        "median_5d_pct": 0.51,
-        "triggered": 4
+        "median_5d_pct": 1.75,
+        "triggered": 9
       },
       {
         "sector": "Consumer Discretionary",
         "sector_th": "สินค้าฟุ่มเฟือย",
-        "median_5d_pct": -0.57,
-        "triggered": 2
+        "median_5d_pct": -2.27,
+        "triggered": 19
       },
       {
-        "sector": "Consumer Staples",
-        "sector_th": "สินค้าอุปโภคบริโภคจำเป็น",
-        "median_5d_pct": -1.83,
+        "sector": "Real Estate",
+        "sector_th": "อสังหาริมทรัพย์",
+        "median_5d_pct": -2.42,
         "triggered": 2
       }
     ],
@@ -210,20 +210,20 @@
       {
         "sector": "Energy",
         "sector_th": "พลังงาน",
-        "median_5d_pct": -6.52,
-        "triggered": 4
+        "median_5d_pct": -6.61,
+        "triggered": 16
       },
       {
         "sector": "Utilities",
         "sector_th": "สาธารณูปโภค",
-        "median_5d_pct": -6.25,
-        "triggered": 3
+        "median_5d_pct": -5.57,
+        "triggered": 16
       },
       {
-        "sector": "Industrials",
-        "sector_th": "อุตสาหกรรม",
-        "median_5d_pct": -5.86,
-        "triggered": 2
+        "sector": "Materials",
+        "sector_th": "วัตถุดิบและเคมีภัณฑ์",
+        "median_5d_pct": -5.54,
+        "triggered": 9
       }
     ]
   },
