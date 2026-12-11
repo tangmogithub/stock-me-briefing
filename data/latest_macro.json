@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "fetched_at_utc": "2026-12-10T23:01:14Z",
-  "market_asof_date": "2026-12-10",
+  "fetched_at_utc": "2026-12-11T00:05:25Z",
+  "market_asof_date": "2026-12-11",
   "coverage": {
     "symbols_ok": 13,
     "symbols_total": 13
@@ -36,11 +36,11 @@
     },
     "yield_curve_10y_3m_pct": 0.69,
     "dxy": {
-      "value": 105.67,
+      "value": 105.7,
       "asof_date": "2026-12-10",
-      "chg_1d": 0.97,
-      "chg_5d": 0.6,
-      "chg_20d": 2.68,
+      "chg_1d": 1.0,
+      "chg_5d": 0.63,
+      "chg_20d": 2.71,
       "unit": "pct",
       "status": "ok"
     }
@@ -73,48 +73,48 @@
       "name_th": "ธนาคารกลางยุโรป (ECB)",
       "proxy_symbol": "EURUSD=X",
       "proxy_label": "อัตราแลกเปลี่ยน EUR/USD (Market-Implied)",
-      "primary_value": 1.076,
+      "primary_value": 1.077,
       "primary_unit": "USD",
-      "secondary_value": 105.67,
+      "secondary_value": 105.7,
       "secondary_label": "Dollar Index (DXY)",
-      "chg_5d": -0.74,
-      "chg_20d": -2.98,
+      "chg_5d": -0.39,
+      "chg_20d": -2.52,
       "chg_unit": "pct",
       "watch_signal_th": "ดูค่าเงินยูโรเทียบดอลลาร์ (EUR/USD) เพื่อวัดส่วนต่างดอกเบี้ยสหรัฐฯ–ยุโรป",
       "how_it_affects_stocks_th": "บริษัทยักษ์ใหญ่ใน S&P 500 ขายของในยุโรปเยอะ หากยูโรอ่อนหนักเมื่อเทียบกับดอลลาร์ รายได้จากยุโรปเมื่อแปลงกลับเป็นดอลลาร์จะหดตัว (FX Headwind)",
-      "current_reading_th": "EUR/USD เคลื่อนไหวทรงตัวที่ 1.076 (5 วัน -0.74%, 20 วัน -2.98%) ยังไม่เกิดความต่างด้านดอกเบี้ยรุนแรง"
+      "current_reading_th": "EUR/USD เคลื่อนไหวทรงตัวที่ 1.077 (5 วัน -0.39%, 20 วัน -2.52%) ยังไม่เกิดความต่างด้านดอกเบี้ยรุนแรง"
     },
     {
       "code": "BOJ",
       "name_th": "ธนาคารกลางญี่ปุ่น (BOJ)",
       "proxy_symbol": "USDJPY=X",
       "proxy_label": "อัตราแลกเปลี่ยน USD/JPY (Yen Carry Proxy)",
-      "primary_value": 161.54,
+      "primary_value": 161.44,
       "primary_unit": "JPY",
       "secondary_value": null,
       "secondary_label": null,
-      "chg_5d": 0.6,
-      "chg_20d": 1.13,
+      "chg_5d": 0.31,
+      "chg_20d": 0.98,
       "chg_unit": "pct",
       "watch_signal_th": "จับตา USD/JPY — ตัววัดความเสี่ยง 'Yen Carry Trade' ที่เขย่าตลาดหุ้นโลกได้ในข้ามคืน",
       "how_it_affects_stocks_th": "กองทุนโลกชอบกู้เงินเยนดอกเบี้ยต่ำมาซื้อหุ้นสหรัฐฯ หาก BOJ ส่งสัญญาณขึ้นดอกเบี้ยจนเงินเยนแข็งค่าเร็ว (USD/JPY ร่วงแรง) กองทุนจะถูกบังคับขายหุ้นสหรัฐฯ เพื่อนำเงินไปคืนหนี้เยน",
-      "current_reading_th": "USD/JPY อยู่ที่ 161.54 (5 วัน +0.60%, 20 วัน +1.13%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
+      "current_reading_th": "USD/JPY อยู่ที่ 161.44 (5 วัน +0.31%, 20 วัน +0.98%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
     },
     {
       "code": "PBOC",
       "name_th": "ธนาคารกลางจีน (PBOC)",
       "proxy_symbol": "USDCNY=X",
       "proxy_label": "อัตราแลกเปลี่ยน USD/CNY (China Liquidity Proxy)",
-      "primary_value": 6.678,
+      "primary_value": 6.674,
       "primary_unit": "CNY",
       "secondary_value": null,
       "secondary_label": null,
-      "chg_5d": 0.26,
-      "chg_20d": 0.11,
+      "chg_5d": 0.2,
+      "chg_20d": 0.05,
       "chg_unit": "pct",
       "watch_signal_th": "ดูทิศทางเงินหยวน (USD/CNY) เพื่อประเมินแรงกระตุ้นเศรษฐกิจและกำลังซื้อของจีน",
       "how_it_affects_stocks_th": "นโยบายอัดฉีดสภาพคล่องของจีนส่งผลตรงต่อหุ้นสินค้าโภคภัณฑ์ (เช่น ทองแดง FCX), ชิป/ฮาร์ดแวร์ และแบรนด์สินค้าฟุ่มเฟือยสหรัฐฯ ที่มีฐานลูกค้าในเอเชีย",
-      "current_reading_th": "USD/CNY นิ่งอยู่ที่ 6.678 (5 วัน +0.26%, 20 วัน +0.11%) — PBOC คุมเสถียรภาพค่าเงินต่อเนื่อง"
+      "current_reading_th": "USD/CNY นิ่งอยู่ที่ 6.674 (5 วัน +0.20%, 20 วัน +0.05%) — PBOC คุมเสถียรภาพค่าเงินต่อเนื่อง"
     }
   ],
   "investor_trends": [
@@ -188,42 +188,42 @@
   "sector_rotation": {
     "strongest": [
       {
-        "sector": "Consumer Discretionary",
-        "sector_th": "สินค้าฟุ่มเฟือย",
-        "median_5d_pct": -0.96,
-        "triggered": 2
+        "sector": "Communication Services",
+        "sector_th": "การสื่อสารและสื่อ",
+        "median_5d_pct": 1.97,
+        "triggered": 9
+      },
+      {
+        "sector": "Health Care",
+        "sector_th": "การแพทย์และสุขภาพ",
+        "median_5d_pct": -1.54,
+        "triggered": 9
       },
       {
         "sector": "Consumer Staples",
         "sector_th": "สินค้าอุปโภคบริโภคจำเป็น",
-        "median_5d_pct": -0.97,
-        "triggered": 2
-      },
-      {
-        "sector": "Energy",
-        "sector_th": "พลังงาน",
-        "median_5d_pct": -1.37,
-        "triggered": 0
+        "median_5d_pct": -1.6,
+        "triggered": 6
       }
     ],
     "weakest": [
       {
-        "sector": "Industrials",
-        "sector_th": "อุตสาหกรรม",
-        "median_5d_pct": -7.72,
-        "triggered": 2
-      },
-      {
         "sector": "Information Technology",
         "sector_th": "เทคโนโลยีสารสนเทศ",
-        "median_5d_pct": -5.89,
-        "triggered": 4
+        "median_5d_pct": -8.02,
+        "triggered": 49
       },
       {
-        "sector": "Materials",
-        "sector_th": "วัตถุดิบและเคมีภัณฑ์",
-        "median_5d_pct": -4.17,
-        "triggered": 3
+        "sector": "Industrials",
+        "sector_th": "อุตสาหกรรม",
+        "median_5d_pct": -5.07,
+        "triggered": 34
+      },
+      {
+        "sector": "Financials",
+        "sector_th": "การเงินและธนาคาร",
+        "median_5d_pct": -4.85,
+        "triggered": 23
       }
     ]
   },
