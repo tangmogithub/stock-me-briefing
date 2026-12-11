@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "asof_date": "2026-12-12",
+  "title_th": "ขนาดตลาดอนาคตแบบ Exponential (2030–2035 TAM จากนักวิเคราะห์สถาบัน)",
+  "subtitle_th": "รวบรวมคาดการณ์ขนาดตลาดระยะยาวจาก Goldman Sachs, Morgan Stanley, McKinsey, Gartner, IDC, Dell'Oro และ Yole Group เพื่อแยกหุ้น S-Curve ออกจากหุ้นโตเชิงเส้น",
+  "markets": [
+    {
+      "id": "robotaxi_av",
+      "name_th": "Robotaxi / Cybercab & ขนส่งไร้คนขับ",
+      "tam_2030_usd_b": 19,
+      "tam_2030_label": "$19B (US Robotaxi · ~35K คัน)",
+      "tam_2035_usd_b": 415,
+      "tam_2035_label": "$415B โลก (~6M คัน) · AV Ecosystem สูงสุด $2T",
+      "long_term_label": "Morgan Stanley: $1T (ปี 2040) · AV Trucking $560B (2035)",
+      "sources": ["Goldman Sachs", "Morgan Stanley"],
+      "tickers": ["TSLA", "UBER", "GOOGL", "GOOG", "NXPI", "ON"],
+      "why_exponential_th": "เมื่อต้นทุนต่อไมล์ของรถไร้คนขับต่ำกว่ารถคนขับจริง + ปัญหาขาดแคลนคนขับ การใช้งานจะเปลี่ยนเป็น S-Curve แบบพลิกอุตสาหกรรมขนส่ง",
+      "milestones_th": [
+        "จำนวนไมล์วิ่งไร้คนขับจริง (Unsupervised FSD/AV miles) และอัตราอุบัติเหตุเทียบมนุษย์",
+        "จำนวนเมืองที่ได้รับใบอนุญาตเปิดรับผู้โดยสารเชิงพาณิชย์จริง + กำไรขั้นต้นต่อเที่ยว"
+      ],
+      "risk_th": "ความล่าช้าด้านกฎหมายความปลอดภัยและการแข่งขันตัดราคาค่าโดยสาร"
+    },
+    {
+      "id": "ai_dc_cooling",
+      "name_th": "โครงสร้างพื้นฐาน AI Data Center & Liquid Cooling",
+      "tam_2030_usd_b": 45,
+      "tam_2030_label": "Cooling $40–45B (Liquid $20–30B) · สะสม DC CapEx $6.7T",
+      "tam_2035_usd_b": 90,
+      "tam_2035_label": "กำลังไฟ DC โตจาก ~85 GW → 220 GW (ปี 2030) และขยายต่อ",
+      "long_term_label": "McKinsey: $4.2T ลงในอุปกรณ์ Tech/Power/Cooling ถึงปี 2030",
+      "sources": ["McKinsey", "Dell'Oro Group"],
+      "tickers": ["VRT", "FIX", "ETN", "CEG", "EQIX", "STX", "NVDA", "GNRC", "PWR"],
+      "why_exponential_th": "ชิป AI รุ่นใหม่กินไฟเกิน 120kW+/แร็ค จนระบบแอร์ลมแบบเดิมเอาไม่อยู่ บังคับให้ทุก Data Center ต้องเปลี่ยนเป็น Liquid Cooling และระบบไฟใหม่",
+      "milestones_th": [
+        "ยอดเงินรับล่วงหน้าจากลูกค้า (Deferred Revenue) และ Backlog งานสร้างในงบ 10-Q",
+        "อัตราการเติบโตของงบ CapEx จาก Hyperscalers 5 รายใหญ่ไม่หักหัวลงแรง"
+      ],
+      "risk_th": "7 ธนาคารเตือนปี 2027 อัตราเร่ง CapEx อาจชะลอชั่วคราวทำให้หุ้นกลุ่ม Build-out ผันผวนหนัก"
+    },
+    {
+      "id": "wfe_ai_silicon",
+      "name_th": "เครื่องจักรผลิตชิป (Wafer Fab) & ชิป AI/HBM",
+      "tam_2030_usd_b": 184,
+      "tam_2030_label": "$184B (อุปกรณ์ $151B + บริการ $33B)",
+      "tam_2035_usd_b": 250,
+      "tam_2035_label": "Gartner: เฉพาะอเมริกาเพิ่มรายได้ชิปอีก +$820B ถึงปี 2030",
+      "long_term_label": "โครงสร้าง 3D/GAA และ HBM ทำให้จำนวนขั้นตอนแกะสลักต่อแผ่นเวเฟอร์เพิ่มแบบทวีคูณ",
+      "sources": ["Yole Group", "Gartner"],
+      "tickers": ["LRCX", "AMAT", "KLAC", "NVDA", "AMD", "AVGO", "MU", "MCHP", "ON", "NXPI"],
+      "why_exponential_th": "ชิป AI และหน่วยความจำ HBM ซับซ้อนขึ้นเป็นโครงสร้าง 3 มิติ ต้องใช้เครื่องจักร Etch/Deposition มากขั้นตอนขึ้นต่อแผ่นเวเฟอร์",
+      "milestones_th": [
+        "สัดส่วนรายได้จาก Memory (HBM) และ Leading-Edge Foundry ในงบ 10-Q",
+        "ผลกระทบจากมาตรการคุมส่งออกจีน (Export Controls) ไม่ทำให้ Gross Margin หลุด 50%"
+      ],
+      "risk_th": "พึ่งพาตลาดจีนสูง (เช่น LRCX 35%) และธรรมชาติวัฏจักรเซมิคอนดักเตอร์"
+    },
+    {
+      "id": "enterprise_ai_agents",
+      "name_th": "AI Agents & ซอฟต์แวร์องค์กรยุคใหม่",
+      "tam_2030_usd_b": 780,
+      "tam_2030_label": "App Software $780B (GS) · Agentic Spend $985B (Gartner)",
+      "tam_2035_usd_b": 1200,
+      "tam_2035_label": "Agentic AI Platforms โต 74.6% CAGR (IDC) · กินงบ SaaS เดิม $234B",
+      "long_term_label": "เปลี่ยนจากขาย Seat ซอฟต์แวร์ เป็นขายแรงงานดิจิทัลที่ทำงานแทนคนได้จริง",
+      "sources": ["Gartner", "Goldman Sachs", "IDC", "McKinsey"],
+      "tickers": ["MSFT", "ADBE", "NOW", "CRM", "PLTR", "META", "GOOGL", "INTU", "ORCL", "NFLX"],
+      "why_exponential_th": "40% ขององค์กรรายได้เกิน $1B เริ่มขยายการใช้ AI Agents แล้ว (McKinsey) — ตลาดเปลี่ยนจากขายเครื่องมือให้คนกด เป็นขายผลลัพธ์อัตโนมัติ",
+      "milestones_th": [
+        "RPO / ARR โตเกิน +10% YoY และรายได้ AI เติบโตเร็วกว่าต้นทุน AI Inferencing",
+        "ลูกค้าองค์กรต่ออายุและขยายการใช้งาน (Net Dollar Retention > 105%)"
+      ],
+      "risk_th": "Gartner เตือน AI Agents จะดิสรัปต์โมเดล SaaS เดิมถึง $234B — ต้องแยกผู้ชนะออกจากผู้โดนแย่ง Seat"
+    },
+    {
+      "id": "humanoid_surgical_robotics",
+      "name_th": "หุ่นยนต์ฮิวแมนนอยด์ & หุ่นยนต์ผ่าตัด (Physical AI)",
+      "tam_2030_usd_b": 25,
+      "tam_2030_label": "Surgical $15–20B+ · Humanoid ~890K ตัว (GS)",
+      "tam_2035_usd_b": 200,
+      "tam_2035_label": "Humanoid $138B (~6.5M ตัว, GS) + Surgical $56–63B",
+      "long_term_label": "Morgan Stanley: Humanoid Ecosystem สูงสุด $5T ภายในปี 2050",
+      "sources": ["Goldman Sachs", "Morgan Stanley"],
+      "tickers": ["ISRG", "TSLA", "NVDA", "ON", "TER"],
+      "why_exponential_th": "สังคมสูงวัยและปัญหาขาดแคลนแรงงานโรงงาน/คลังสินค้า + การแพทย์แม่นยำ ทำให้หุ่นยนต์กลายเป็นโครงสร้างพื้นฐานแรงงานยุคใหม่",
+      "milestones_th": [
+        "จำนวนเครื่องที่ติดตั้งจริง + รายได้ประจำจากอะไหล่/อุปกรณ์ใช้แล้วทิ้ง (Recurring Revenue)",
+        "ต้นทุนผลิตต่อตัวของหุ่นยนต์ลดต่ำกว่าค่าแรงมนุษย์ 1–2 ปี"
+      ],
+      "risk_th": "ระยะเวลาคืนทุนยาว (2030–2035+) ราคาหุ้นอาจรับรู้ความคาดหวังล่วงหน้ามากเกินไป"
+    },
+    {
+      "id": "glp1_metabolic",
+      "name_th": "ยา GLP-1 ลดน้ำหนัก-เบาหวาน & ชีวการแพทย์แม่นยำ",
+      "tam_2030_usd_b": 100,
+      "tam_2030_label": "$100B (Goldman Sachs · เฉพาะสหรัฐฯ $70B)",
+      "tam_2035_usd_b": 190,
+      "tam_2035_label": "$190B (Morgan Stanley · กรณี Bull สูงสุด $240B)",
+      "long_term_label": "ขยายจากยาฉีดสู่ยากิน (Oral) + ข้อบ่งชี้โรคหัวใจ/ตับ/หยุดหายใจขณะหลับ",
+      "sources": ["Goldman Sachs", "Morgan Stanley"],
+      "tickers": ["LLY", "TMO"],
+      "why_exponential_th": "ขยายตลาดจากผู้ป่วยเบาหวานสู่ประชากรโรคอ้วนและป้องกันโรคหัวใจทั่วโลก พร้อมแรงหนุนจากสิทธิ์ประกันสุขภาพ/Medicare",
+      "milestones_th": [
+        "กำลังการผลิตจริงและยอดสั่งจ่ายยาใหม่ + ความคืบหน้ายากิน (Oral GLP-1)",
+        "แรงกดดันด้านราคายาไม่กระทบอัตรากำไรขั้นต้นรุนแรง"
+      ],
+      "risk_th": "การแข่งขันจากยาคู่แข่งรายใหม่และการต่อรองราคายาของภาครัฐ"
+    }
+  ]
+}
