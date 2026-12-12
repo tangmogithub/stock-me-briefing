@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "fetched_at_utc": "2026-12-12T00:23:30Z",
+  "fetched_at_utc": "2026-12-12T23:02:20Z",
   "market_asof_date": "2026-12-11",
   "coverage": {
-    "symbols_ok": 13,
+    "symbols_ok": 12,
     "symbols_total": 13
   },
   "key_gauges": {
@@ -36,11 +36,11 @@
     },
     "yield_curve_10y_3m_pct": 0.64,
     "dxy": {
-      "value": 105.49,
+      "value": 105.51,
       "asof_date": "2026-12-11",
-      "chg_1d": -0.17,
-      "chg_5d": 0.57,
-      "chg_20d": 2.25,
+      "chg_1d": -0.15,
+      "chg_5d": 0.58,
+      "chg_20d": 2.27,
       "unit": "pct",
       "status": "ok"
     }
@@ -75,7 +75,7 @@
       "proxy_label": "อัตราแลกเปลี่ยน EUR/USD (Market-Implied)",
       "primary_value": 1.076,
       "primary_unit": "USD",
-      "secondary_value": 105.49,
+      "secondary_value": 105.51,
       "secondary_label": "Dollar Index (DXY)",
       "chg_5d": -0.47,
       "chg_20d": -2.61,
@@ -105,16 +105,16 @@
       "name_th": "ธนาคารกลางจีน (PBOC)",
       "proxy_symbol": "USDCNY=X",
       "proxy_label": "อัตราแลกเปลี่ยน USD/CNY (China Liquidity Proxy)",
-      "primary_value": 6.678,
+      "primary_value": null,
       "primary_unit": "CNY",
       "secondary_value": null,
       "secondary_label": null,
-      "chg_5d": 0.27,
-      "chg_20d": 0.12,
+      "chg_5d": null,
+      "chg_20d": null,
       "chg_unit": "pct",
       "watch_signal_th": "ดูทิศทางเงินหยวน (USD/CNY) เพื่อประเมินแรงกระตุ้นเศรษฐกิจและกำลังซื้อของจีน",
       "how_it_affects_stocks_th": "นโยบายอัดฉีดสภาพคล่องของจีนส่งผลตรงต่อหุ้นสินค้าโภคภัณฑ์ (เช่น ทองแดง FCX), ชิป/ฮาร์ดแวร์ และแบรนด์สินค้าฟุ่มเฟือยสหรัฐฯ ที่มีฐานลูกค้าในเอเชีย",
-      "current_reading_th": "USD/CNY นิ่งอยู่ที่ 6.678 (5 วัน +0.27%, 20 วัน +0.12%) — PBOC คุมเสถียรภาพค่าเงินต่อเนื่อง"
+      "current_reading_th": "USD/CNY นิ่งอยู่ที่ N/A (5 วัน N/A, 20 วัน N/A) — PBOC คุมเสถียรภาพค่าเงินต่อเนื่อง"
     }
   ],
   "investor_trends": [

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "run_id": "2026-12-12-003",
+  "run_id": "2026-12-12-004",
   "market_asof_date": "2026-12-11",
   "candidates": [
     {
@@ -836,14 +836,14 @@
         "ta_signal_key": "wait_ma20_break",
         "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
         "rsi_14": 48.7,
-        "atr_14": 13.42,
-        "atr_pct": 5.33,
+        "atr_14": 13.46,
+        "atr_pct": 5.34,
         "support_20d": 226.19,
         "resistance_20d": 286.0,
         "macd_hist": -1.15,
         "macd_turning_up": false,
-        "stop_price": 206.06,
-        "stop_pct_from_price": -18.2,
+        "stop_price": 206.0,
+        "stop_pct_from_price": -18.3,
         "mm_tranches": [
           {
             "tranche": 1,
@@ -883,7 +883,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $206.06 (-18.2%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $206.00 (-18.3%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -1453,7 +1453,7 @@
       "five_day_return_pct": -11.75,
       "twenty_day_return_pct": -12.49,
       "rel_return_5d_vs_spy_pct": -8.62,
-      "vol_ratio_20d": 2.16,
+      "vol_ratio_20d": 2.17,
       "pct_from_52w_high": -19.08,
       "triggers": [
         "Sector underperformance -6.82% vs Financials median (-4.93%)"
@@ -2428,10 +2428,10 @@
       "five_day_return_pct": 0.62,
       "twenty_day_return_pct": -2.66,
       "rel_return_5d_vs_spy_pct": 3.75,
-      "vol_ratio_20d": 2.59,
+      "vol_ratio_20d": 2.64,
       "pct_from_52w_high": -18.46,
       "triggers": [
-        "Volume spike 2.59x 20D avg (>= 2.5x)",
+        "Volume spike 2.64x 20D avg (>= 2.5x)",
         "Recent SEC filing (8-K; latest 2026-12-08)"
       ],
       "discovery_lanes": [
@@ -2692,9 +2692,9 @@
         "founder_led": false,
         "roe_pct": null,
         "roa_pct": 11.3,
-        "say_do_beats_4q": 4,
-        "say_do_total_4q": 4,
-        "say_do_avg_surprise_pct": 4.3,
+        "say_do_beats_4q": 3,
+        "say_do_total_4q": 3,
+        "say_do_avg_surprise_pct": 4.0,
         "form4_buys_6m": 0,
         "form4_sells_6m": 1,
         "form4_buy_value_usd": 0.0,
@@ -2832,7 +2832,7 @@
               "key": "say_do",
               "label_th": "Say-Do Ratio (4 ไตรมาสล่าสุด)",
               "status": "pass",
-              "answer_th": "ทำได้ตาม/เกินเป้า 4/4 ไตรมาสล่าสุด (เฉลี่ย +4.3%) — ผู้บริหารส่งมอบผลงานตรงตามที่สัญญา"
+              "answer_th": "ทำได้ตาม/เกินเป้า 3/3 ไตรมาสล่าสุด (เฉลี่ย +4.0%) — ผู้บริหารส่งมอบผลงานตรงตามที่สัญญา"
             },
             {
               "key": "form4",
@@ -3213,13 +3213,13 @@
         "ta_signal_key": "tranche_1_2_ready",
         "ta_signal_label_th": "รถเริ่มออก (โซนไม้ 1–2)",
         "rsi_14": 56.6,
-        "atr_14": 11.58,
+        "atr_14": 11.59,
         "atr_pct": 3.5,
         "support_20d": 295.22,
-        "resistance_20d": 345.64,
+        "resistance_20d": 345.81,
         "macd_hist": -0.124,
         "macd_turning_up": false,
-        "stop_price": 277.85,
+        "stop_price": 277.84,
         "stop_pct_from_price": -16.0,
         "mm_tranches": [
           {
@@ -3260,7 +3260,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $277.85 (-16.0%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $277.84 (-16.0%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -3869,7 +3869,7 @@
       "five_day_return_pct": -5.72,
       "twenty_day_return_pct": -9.92,
       "rel_return_5d_vs_spy_pct": -2.59,
-      "vol_ratio_20d": 1.15,
+      "vol_ratio_20d": 1.21,
       "pct_from_52w_high": -33.09,
       "triggers": [
         "Sector underperformance -6.63% vs Communication Services median (0.91%)",
@@ -4355,11 +4355,11 @@
       "five_day_return_pct": -12.59,
       "twenty_day_return_pct": -17.34,
       "rel_return_5d_vs_spy_pct": -9.46,
-      "vol_ratio_20d": 3.33,
+      "vol_ratio_20d": 3.34,
       "pct_from_52w_high": -61.24,
       "triggers": [
         "5D drop -12.59% (<= -12%)",
-        "Volume spike 3.33x 20D avg (>= 2.5x)",
+        "Volume spike 3.34x 20D avg (>= 2.5x)",
         "Sector underperformance -8.42% vs Information Technology median (-4.17%)",
         "52W drawdown -61.24% (<= -25%)",
         "Recent SEC filing (10-K, 8-K; latest 2026-12-11)"
@@ -4628,25 +4628,25 @@
         "one_line_verdict_th": "มีจุดเด่นแต่ยังมีประเด็นต้องเช็กก่อน (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน) — ควรเปิด 10-Q/10-K ยืนยันก่อนประเมินมูลค่า"
       },
       "valuation_anchors": {
-        "market_cap_usd": 34460889088.0,
+        "market_cap_usd": 34446938112.0,
         "forward_pe": 13.22,
         "trailing_pe": 41.83,
         "forward_eps": 18.38,
         "trailing_eps": 5.81,
         "implied_forward_eps_growth_pct": 216.35,
-        "revenue_growth_yoy_pct": 37.0,
-        "earnings_growth_yoy_pct": 422.9,
-        "gross_margin_pct": 44.1,
+        "revenue_growth_yoy_pct": 33.0,
+        "earnings_growth_yoy_pct": 1028.6,
+        "gross_margin_pct": 43.4,
         "insider_ownership_pct": 0.57,
         "institutional_ownership_pct": 95.5,
         "ceo_name": "Mr. Gary B. Smith",
         "ceo_title": "CEO, President & Director",
         "founder_led": false,
-        "roe_pct": 22.4,
-        "roa_pct": 7.7,
-        "say_do_beats_4q": 3,
-        "say_do_total_4q": 4,
-        "say_do_avg_surprise_pct": 10.3,
+        "roe_pct": 28.9,
+        "roa_pct": 8.7,
+        "say_do_beats_4q": 2,
+        "say_do_total_4q": 3,
+        "say_do_avg_surprise_pct": 7.2,
         "form4_buys_6m": 0,
         "form4_sells_6m": 35,
         "form4_buy_value_usd": 0.0,
@@ -4785,8 +4785,8 @@
             {
               "key": "say_do",
               "label_th": "Say-Do Ratio (4 ไตรมาสล่าสุด)",
-              "status": "pass",
-              "answer_th": "ทำได้ตาม/เกินเป้า 3/4 ไตรมาสล่าสุด (เฉลี่ย +10.3%) — ผู้บริหารส่งมอบผลงานตรงตามที่สัญญา"
+              "status": "warn",
+              "answer_th": "ทำได้เกินเป้า 2/3 ไตรมาสล่าสุด (เฉลี่ย +7.2%) — มีบางไตรมาสพลาดเป้า ต้องติดตามใกล้ชิด"
             },
             {
               "key": "form4",
@@ -4798,7 +4798,7 @@
               "key": "capital_efficiency",
               "label_th": "ประสิทธิภาพเงินทุน (ROE / ROA)",
               "status": "pass",
-              "answer_th": "ROE 22.4% · ROA 7.7% — ใช้เงินทุนได้คุ้มค่ามากระดับบริษัทคุณภาพสูง"
+              "answer_th": "ROE 28.9% · ROA 8.7% — ใช้เงินทุนได้คุ้มค่ามากระดับบริษัทคุณภาพสูง"
             },
             {
               "key": "crisis_test",
@@ -4862,7 +4862,7 @@
       "five_day_return_pct": -5.94,
       "twenty_day_return_pct": -10.27,
       "rel_return_5d_vs_spy_pct": -2.81,
-      "vol_ratio_20d": 1.21,
+      "vol_ratio_20d": 1.23,
       "pct_from_52w_high": -33.51,
       "triggers": [
         "Sector underperformance -6.85% vs Communication Services median (0.91%)",
@@ -5639,9 +5639,9 @@
         "say_do_total_4q": 4,
         "say_do_avg_surprise_pct": 40.3,
         "form4_buys_6m": 0,
-        "form4_sells_6m": 79,
+        "form4_sells_6m": 76,
         "form4_buy_value_usd": 0.0,
-        "form4_sell_value_usd": 1070187725.0,
+        "form4_sell_value_usd": 1024872576.0,
         "next_earnings_date": "2027-02-25",
         "days_to_earnings": 75,
         "source": "yfinance_consensus",
@@ -5783,7 +5783,7 @@
               "key": "form4",
               "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
               "status": "warn",
-              "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 79 ครั้ง ($1.07B) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
+              "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 76 ครั้ง ($1.02B) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
             },
             {
               "key": "capital_efficiency",
@@ -5853,10 +5853,10 @@
       "five_day_return_pct": 13.84,
       "twenty_day_return_pct": 9.88,
       "rel_return_5d_vs_spy_pct": 16.97,
-      "vol_ratio_20d": 11.39,
+      "vol_ratio_20d": 11.44,
       "pct_from_52w_high": -10.01,
       "triggers": [
-        "Volume spike 11.39x 20D avg (>= 2.5x)",
+        "Volume spike 11.44x 20D avg (>= 2.5x)",
         "Exponential pullback -10.01% from 52W high (-10% to -25%)",
         "Recent SEC filing (8-K; latest 2026-12-01)"
       ],
@@ -6128,9 +6128,9 @@
         "say_do_beats_4q": 3,
         "say_do_total_4q": 4,
         "say_do_avg_surprise_pct": 3.6,
-        "form4_buys_6m": 71,
+        "form4_buys_6m": 73,
         "form4_sells_6m": 0,
-        "form4_buy_value_usd": 149973010.0,
+        "form4_buy_value_usd": 161006578.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-10",
         "days_to_earnings": 60,
@@ -6174,14 +6174,14 @@
         "ta_signal_key": "tranche_1_2_ready",
         "ta_signal_label_th": "รถเริ่มออก (โซนไม้ 1–2)",
         "rsi_14": 61.0,
-        "atr_14": 8.93,
-        "atr_pct": 5.54,
+        "atr_14": 8.97,
+        "atr_pct": 5.56,
         "support_20d": 122.83,
-        "resistance_20d": 162.47,
+        "resistance_20d": 163.0,
         "macd_hist": 2.828,
         "macd_turning_up": true,
-        "stop_price": 109.44,
-        "stop_pct_from_price": -32.1,
+        "stop_price": 109.38,
+        "stop_pct_from_price": -32.2,
         "mm_tranches": [
           {
             "tranche": 1,
@@ -6221,7 +6221,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $109.44 (-32.1%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $109.38 (-32.2%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -6271,7 +6271,7 @@
               "key": "form4",
               "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
               "status": "pass",
-              "answer_th": "คนในซื้อจริง 71 ครั้ง ($150M) vs ขาย 0 ครั้ง ($0) ใน 6 เดือน — สัญญาณความมั่นใจบวก"
+              "answer_th": "คนในซื้อจริง 73 ครั้ง ($161M) vs ขาย 0 ครั้ง ($0) ใน 6 เดือน — สัญญาณความมั่นใจบวก"
             },
             {
               "key": "capital_efficiency",
@@ -6676,13 +6676,13 @@
         "ta_signal_key": "oversold_falling",
         "ta_signal_label_th": "Oversold แต่ยังไหล (รอแท่งกลับตัวค่อยเข้าไม้ 1)",
         "rsi_14": 22.4,
-        "atr_14": 2.07,
+        "atr_14": 2.06,
         "atr_pct": 4.36,
         "support_20d": 47.33,
         "resistance_20d": 63.7,
         "macd_hist": -0.674,
         "macd_turning_up": false,
-        "stop_price": 44.23,
+        "stop_price": 44.24,
         "stop_pct_from_price": -6.7,
         "mm_tranches": [
           {
@@ -6723,7 +6723,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $44.23 (-6.7%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $44.24 (-6.7%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -7288,7 +7288,7 @@
       "five_day_return_pct": -5.89,
       "twenty_day_return_pct": -6.81,
       "rel_return_5d_vs_spy_pct": -2.76,
-      "vol_ratio_20d": 1.92,
+      "vol_ratio_20d": 1.97,
       "pct_from_52w_high": -27.26,
       "triggers": [
         "Sector underperformance -6.80% vs Communication Services median (0.91%)",
@@ -8038,9 +8038,9 @@
         "say_do_total_4q": 4,
         "say_do_avg_surprise_pct": 106.0,
         "form4_buys_6m": 0,
-        "form4_sells_6m": 16,
+        "form4_sells_6m": 12,
         "form4_buy_value_usd": 0.0,
-        "form4_sell_value_usd": 26300678.0,
+        "form4_sell_value_usd": 22979434.0,
         "next_earnings_date": "2027-02-04",
         "days_to_earnings": 54,
         "source": "yfinance_consensus",
@@ -8182,7 +8182,7 @@
               "key": "form4",
               "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
               "status": "warn",
-              "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 16 ครั้ง ($26M) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
+              "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 12 ครั้ง ($23M) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
             },
             {
               "key": "capital_efficiency",
@@ -8252,7 +8252,7 @@
       "five_day_return_pct": -12.31,
       "twenty_day_return_pct": -22.02,
       "rel_return_5d_vs_spy_pct": -9.18,
-      "vol_ratio_20d": 1.64,
+      "vol_ratio_20d": 1.66,
       "pct_from_52w_high": -45.07,
       "triggers": [
         "5D drop -12.31% (<= -12%)",
@@ -8507,7 +8507,7 @@
         "earnings_growth_yoy_pct": 334.8,
         "gross_margin_pct": 48.6,
         "insider_ownership_pct": 0.15,
-        "institutional_ownership_pct": 96.7,
+        "institutional_ownership_pct": 96.6,
         "ceo_name": "Mr. Khozema Zoher Shipchandler",
         "ceo_title": "CEO & Director",
         "founder_led": false,
@@ -8645,7 +8645,7 @@
           "founder_led": false,
           "archetype_th": "Steward / Professional CEO",
           "insider_ownership_pct": 0.15,
-          "institutional_ownership_pct": 96.7,
+          "institutional_ownership_pct": 96.6,
           "leadership_verdict_th": "บริหารโดยผู้บริหารมืออาชีพ (Professional CEO) — เน้นตรวจวินัยจัดสรรเงินทุน (ROIC/Buyback) ในงบ 10-Q",
           "skin_in_game_th": "คนในถือหุ้น 0.1% (มาตรฐานบริษัทใหญ่) — ต้องดูวินัยการซื้อหุ้นคืนและปันผลประกอบ",
           "capital_allocation_th": "โหมดลงทุนเชิงรุก (Builder): ทุ่ม R&D 18.3% เพื่อยึดตลาด S-Curve — ต้องตรวจว่ารายได้โตคุ้มเงินวิจัย",
@@ -9003,7 +9003,7 @@
         "roa_pct": 2.1,
         "say_do_beats_4q": 4,
         "say_do_total_4q": 4,
-        "say_do_avg_surprise_pct": 18.4,
+        "say_do_avg_surprise_pct": 8.3,
         "form4_buys_6m": 0,
         "form4_sells_6m": 7,
         "form4_buy_value_usd": 0.0,
@@ -9142,7 +9142,7 @@
               "key": "say_do",
               "label_th": "Say-Do Ratio (4 ไตรมาสล่าสุด)",
               "status": "pass",
-              "answer_th": "ทำได้ตาม/เกินเป้า 4/4 ไตรมาสล่าสุด (เฉลี่ย +18.4%) — ผู้บริหารส่งมอบผลงานตรงตามที่สัญญา"
+              "answer_th": "ทำได้ตาม/เกินเป้า 4/4 ไตรมาสล่าสุด (เฉลี่ย +8.3%) — ผู้บริหารส่งมอบผลงานตรงตามที่สัญญา"
             },
             {
               "key": "form4",
@@ -9438,11 +9438,11 @@
       },
       "valuation_anchors": {
         "market_cap_usd": 47469699072.0,
-        "forward_pe": 8.1,
-        "trailing_pe": 22.73,
-        "forward_eps": 20.99,
-        "trailing_eps": 7.48,
-        "implied_forward_eps_growth_pct": 180.61,
+        "forward_pe": 8.14,
+        "trailing_pe": 22.89,
+        "forward_eps": 20.89,
+        "trailing_eps": 7.43,
+        "implied_forward_eps_growth_pct": 181.16,
         "revenue_growth_yoy_pct": 32.0,
         "earnings_growth_yoy_pct": 62.1,
         "gross_margin_pct": 73.6,
@@ -9457,9 +9457,9 @@
         "say_do_total_4q": 4,
         "say_do_avg_surprise_pct": 3.1,
         "form4_buys_6m": 0,
-        "form4_sells_6m": 14,
+        "form4_sells_6m": 13,
         "form4_buy_value_usd": 0.0,
-        "form4_sell_value_usd": 1915149497.0,
+        "form4_sell_value_usd": 1899556165.0,
         "next_earnings_date": "2027-02-22",
         "days_to_earnings": 72,
         "source": "yfinance_consensus",
@@ -9481,7 +9481,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 2.28x)",
           "กระแสเงินสดอิสระ (FCF) เป็นบวก ($6.90B)",
-          "Forward P/E อยู่ที่ 8.1x พร้อมคาดการณ์กำไรปีหน้าโต +180.6% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 8.1x พร้อมคาดการณ์กำไรปีหน้าโต +181.2% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "สถานะยังเป็น valuation_status = not_ready — ห้ามสรุปว่าถูกจนกว่าจะทำ Fair Value และเผื่อ Margin of Safety ครบ"
@@ -9599,7 +9599,7 @@
               "key": "form4",
               "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
               "status": "warn",
-              "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 14 ครั้ง ($1.92B) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
+              "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 13 ครั้ง ($1.90B) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
             },
             {
               "key": "capital_efficiency",
@@ -10156,10 +10156,10 @@
       "five_day_return_pct": -7.58,
       "twenty_day_return_pct": -15.54,
       "rel_return_5d_vs_spy_pct": -4.45,
-      "vol_ratio_20d": 4.93,
+      "vol_ratio_20d": 4.97,
       "pct_from_52w_high": -28.1,
       "triggers": [
-        "Volume spike 4.93x 20D avg (>= 2.5x)",
+        "Volume spike 4.97x 20D avg (>= 2.5x)",
         "52W drawdown -28.10% (<= -25%)"
       ],
       "discovery_lanes": [
@@ -11914,19 +11914,19 @@
         "rsi_14": 27.2,
         "atr_14": 1.09,
         "atr_pct": 3.9,
-        "support_20d": 27.82,
+        "support_20d": 27.81,
         "resistance_20d": 33.62,
         "macd_hist": -0.243,
         "macd_turning_up": false,
-        "stop_price": 26.18,
+        "stop_price": 26.17,
         "stop_pct_from_price": -5.9,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 27.82,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $27.82"
+            "trigger_price": 27.81,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $27.81"
           },
           {
             "tranche": 2,
@@ -11959,7 +11959,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $26.18 (-5.9%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $26.17 (-5.9%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -12265,11 +12265,11 @@
       },
       "valuation_anchors": {
         "market_cap_usd": 622244593664.0,
-        "forward_pe": 12.32,
+        "forward_pe": 12.4,
         "trailing_pe": 15.69,
-        "forward_eps": 12.38,
+        "forward_eps": 12.3,
         "trailing_eps": 9.72,
-        "implied_forward_eps_growth_pct": 27.37,
+        "implied_forward_eps_growth_pct": 26.54,
         "revenue_growth_yoy_pct": 32.6,
         "earnings_growth_yoy_pct": 111.4,
         "gross_margin_pct": 29.8,
@@ -12308,7 +12308,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.70x)",
           "กระแสเงินสดอิสระ (FCF) เป็นบวก ($37.73B)",
-          "Forward P/E อยู่ที่ 12.3x พร้อมคาดการณ์กำไรปีหน้าโต +27.4% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 12.4x พร้อมคาดการณ์กำไรปีหน้าโต +26.5% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "สถานะยังเป็น valuation_status = not_ready — ห้ามสรุปว่าถูกจนกว่าจะทำ Fair Value และเผื่อ Margin of Safety ครบ"
@@ -12763,19 +12763,19 @@
         "rsi_14": 37.8,
         "atr_14": 6.65,
         "atr_pct": 2.65,
-        "support_20d": 250.86,
+        "support_20d": 250.85,
         "resistance_20d": 276.9,
         "macd_hist": -2.013,
         "macd_turning_up": false,
-        "stop_price": 240.89,
+        "stop_price": 240.88,
         "stop_pct_from_price": -4.0,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 250.86,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $250.86"
+            "trigger_price": 250.85,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $250.85"
           },
           {
             "tranche": 2,
@@ -12808,7 +12808,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $240.89 (-4.0%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $240.88 (-4.0%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -12928,12 +12928,12 @@
       "five_day_return_pct": -18.31,
       "twenty_day_return_pct": -20.03,
       "rel_return_5d_vs_spy_pct": -15.18,
-      "vol_ratio_20d": 4.69,
+      "vol_ratio_20d": 4.72,
       "pct_from_52w_high": -23.77,
       "triggers": [
         "1D drop -8.63% (<= -7%)",
         "5D drop -18.31% (<= -12%)",
-        "Volume spike 4.69x 20D avg (>= 2.5x)",
+        "Volume spike 4.72x 20D avg (>= 2.5x)",
         "Sector underperformance -13.38% vs Financials median (-4.93%)",
         "Recent SEC filing (8-K; latest 2026-12-11)"
       ],
@@ -13350,7 +13350,7 @@
       "five_day_return_pct": -6.52,
       "twenty_day_return_pct": -7.5,
       "rel_return_5d_vs_spy_pct": -3.39,
-      "vol_ratio_20d": 1.37,
+      "vol_ratio_20d": 1.4,
       "pct_from_52w_high": -15.03,
       "triggers": [
         "1D vol-adjusted drop -5.53% (z=-3.16 <= -2.5)"
@@ -13631,19 +13631,19 @@
         "rsi_14": 30.3,
         "atr_14": 4.68,
         "atr_pct": 2.36,
-        "support_20d": 198.1,
+        "support_20d": 198.08,
         "resistance_20d": 218.22,
         "macd_hist": -0.687,
         "macd_turning_up": false,
-        "stop_price": 191.08,
+        "stop_price": 191.06,
         "stop_pct_from_price": -3.7,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 198.1,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $198.10"
+            "trigger_price": 198.08,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $198.08"
           },
           {
             "tranche": 2,
@@ -13676,7 +13676,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $191.08 (-3.7%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $191.06 (-3.7%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -14966,19 +14966,19 @@
         "rsi_14": 22.8,
         "atr_14": 4.87,
         "atr_pct": 2.55,
-        "support_20d": 190.71,
+        "support_20d": 190.68,
         "resistance_20d": 219.8,
         "macd_hist": -1.798,
         "macd_turning_up": false,
-        "stop_price": 183.41,
+        "stop_price": 183.38,
         "stop_pct_from_price": -3.9,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 190.71,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $190.71"
+            "trigger_price": 190.68,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $190.68"
           },
           {
             "tranche": 2,
@@ -15011,7 +15011,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $183.41 (-3.9%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $183.38 (-3.9%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -15792,20 +15792,20 @@
         "ta_signal_label_th": "Oversold แต่ยังไหล (รอแท่งกลับตัวค่อยเข้าไม้ 1)",
         "rsi_14": 24.8,
         "atr_14": 1.22,
-        "atr_pct": 2.89,
-        "support_20d": 42.1,
+        "atr_pct": 2.88,
+        "support_20d": 42.11,
         "resistance_20d": 50.18,
         "macd_hist": -0.553,
         "macd_turning_up": false,
-        "stop_price": 40.27,
-        "stop_pct_from_price": -4.5,
+        "stop_price": 40.28,
+        "stop_pct_from_price": -4.4,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 42.1,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $42.10"
+            "trigger_price": 42.11,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $42.11"
           },
           {
             "tranche": 2,
@@ -15838,7 +15838,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $40.27 (-4.5%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $40.28 (-4.4%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -16174,19 +16174,19 @@
         "rsi_14": 31.6,
         "atr_14": 9.4,
         "atr_pct": 2.42,
-        "support_20d": 387.59,
+        "support_20d": 387.54,
         "resistance_20d": 435.67,
         "macd_hist": -4.723,
         "macd_turning_up": false,
-        "stop_price": 373.49,
+        "stop_price": 373.44,
         "stop_pct_from_price": -3.8,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 387.59,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $387.59"
+            "trigger_price": 387.54,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $387.54"
           },
           {
             "tranche": 2,
@@ -16219,7 +16219,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $373.49 (-3.8%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $373.44 (-3.8%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -17528,9 +17528,9 @@
         "say_do_total_4q": 4,
         "say_do_avg_surprise_pct": 5.0,
         "form4_buys_6m": 0,
-        "form4_sells_6m": 91,
+        "form4_sells_6m": 89,
         "form4_buy_value_usd": 0.0,
-        "form4_sell_value_usd": 436860333.0,
+        "form4_sell_value_usd": 433432477.0,
         "next_earnings_date": "2027-03-02",
         "days_to_earnings": 80,
         "source": "yfinance_consensus",
@@ -17672,7 +17672,7 @@
               "key": "form4",
               "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
               "status": "warn",
-              "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 91 ครั้ง ($437M) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
+              "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 89 ครั้ง ($433M) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
             },
             {
               "key": "capital_efficiency",
@@ -18236,10 +18236,10 @@
       "five_day_return_pct": -11.36,
       "twenty_day_return_pct": -10.36,
       "rel_return_5d_vs_spy_pct": -8.23,
-      "vol_ratio_20d": 3.67,
+      "vol_ratio_20d": 3.74,
       "pct_from_52w_high": -43.62,
       "triggers": [
-        "Volume spike 3.67x 20D avg (>= 2.5x)",
+        "Volume spike 3.74x 20D avg (>= 2.5x)",
         "Sector underperformance -7.19% vs Information Technology median (-4.17%)",
         "52W drawdown -43.62% (<= -25%)"
       ],
@@ -18506,9 +18506,9 @@
         "say_do_total_4q": 4,
         "say_do_avg_surprise_pct": 15.6,
         "form4_buys_6m": 0,
-        "form4_sells_6m": 45,
+        "form4_sells_6m": 44,
         "form4_buy_value_usd": 0.0,
-        "form4_sell_value_usd": 341776878.0,
+        "form4_sell_value_usd": 322101378.0,
         "next_earnings_date": "2027-02-11",
         "days_to_earnings": 61,
         "source": "yfinance_consensus",
@@ -18649,7 +18649,7 @@
               "key": "form4",
               "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
               "status": "warn",
-              "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 45 ครั้ง ($342M) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
+              "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 44 ครั้ง ($322M) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
             },
             {
               "key": "capital_efficiency",
@@ -19226,7 +19226,7 @@
       "five_day_return_pct": -5.34,
       "twenty_day_return_pct": -4.64,
       "rel_return_5d_vs_spy_pct": -2.21,
-      "vol_ratio_20d": 1.27,
+      "vol_ratio_20d": 1.28,
       "pct_from_52w_high": -9.36,
       "triggers": [
         "1D vol-adjusted drop -2.79% (z=-2.63 <= -2.5)"
@@ -20008,14 +20008,14 @@
         "ta_signal_key": "wait_stop_falling",
         "ta_signal_label_th": "กำลังทิ้งตัว (รอหยุดไหลก่อนเปิดไม้ 1)",
         "rsi_14": 46.6,
-        "atr_14": 25.62,
-        "atr_pct": 8.28,
+        "atr_14": 26.04,
+        "atr_pct": 8.42,
         "support_20d": 265.74,
         "resistance_20d": 389.0,
         "macd_hist": 0.665,
         "macd_turning_up": false,
-        "stop_price": 227.31,
-        "stop_pct_from_price": -26.5,
+        "stop_price": 226.68,
+        "stop_pct_from_price": -26.7,
         "mm_tranches": [
           {
             "tranche": 1,
@@ -20055,7 +20055,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $227.31 (-26.5%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $226.68 (-26.7%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -20450,7 +20450,7 @@
         "revenue_growth_yoy_pct": 21.2,
         "earnings_growth_yoy_pct": 79.7,
         "gross_margin_pct": 50.6,
-        "insider_ownership_pct": 38.73,
+        "insider_ownership_pct": 38.2,
         "institutional_ownership_pct": 69.5,
         "ceo_name": "Mr. Mark Adam  Barrocas",
         "ceo_title": "President, CEO & Director",
@@ -20588,10 +20588,10 @@
           "ceo_title": "President, CEO & Director",
           "founder_led": true,
           "archetype_th": "Founder-Led Visionary",
-          "insider_ownership_pct": 38.73,
+          "insider_ownership_pct": 38.2,
           "institutional_ownership_pct": 69.5,
-          "leadership_verdict_th": "ผู้ก่อตั้งคุมเอง (Founder-Led) + คนในถือหุ้นเองสูง 38.7% (Skin in the Game ชัดเจน)",
-          "skin_in_game_th": "คนในถือหุ้นเองสูง 38.7% และคุม SBC ดี — ผลประโยชน์ผูกกับผู้ถือหุ้นรายย่อยชัดเจน",
+          "leadership_verdict_th": "ผู้ก่อตั้งคุมเอง (Founder-Led) + คนในถือหุ้นเองสูง 38.2% (Skin in the Game ชัดเจน)",
+          "skin_in_game_th": "คนในถือหุ้นเองสูง 38.2% และคุม SBC ดี — ผลประโยชน์ผูกกับผู้ถือหุ้นรายย่อยชัดเจน",
           "capital_allocation_th": "โหมดลงทุนเชิงรุก (Builder): ทุ่ม R&D 6.3% เพื่อยึดตลาด S-Curve — ต้องตรวจว่ารายได้โตคุ้มเงินวิจัย",
           "ceo_track_record_th": "นำโดย Mr. Mark Adam  Barrocas — แนะนำตรวจประวัติการทำได้ตามเป้า (Say-Do Ratio) ใน Earnings Call 4 ไตรมาสล่าสุด",
           "diligence_results": [
@@ -20659,7 +20659,7 @@
         "current_challenge_th": "ราคาหุ้นเพิ่งถูกขายทำกำไรใน 5 วันล่าสุด -8.2% · จุดที่ต้องระวังในงบ: เสี่ยงกำไรกระดาษ: CFO/Net Income ต่ำเพียง 0.18x",
         "health_th": "อยู่ในโหมด 'ฟิตหุ่นสร้างกล้าม' (Builder · คะแนนงบ 45/100) — จงใจอัดงบ R&D 6.3% ของรายได้จนกำไรระยะสั้นดูบาง แต่กำลังสะสมสินทรัพย์เทคโนโลยีระยะยาว",
         "backers_th": "มีกองทุนสถาบันถือหุ้นอยู่ 70%",
-        "team_th": "นำโดย Mr. Mark Adam  Barrocas (ผู้ก่อตั้งนำทัพเอง (Founder-Led)) · คนในถือหุ้นเอง 38.7%"
+        "team_th": "นำโดย Mr. Mark Adam  Barrocas (ผู้ก่อตั้งนำทัพเอง (Founder-Led)) · คนในถือหุ้นเอง 38.2%"
       }
     },
     {
@@ -21000,13 +21000,13 @@
         "ta_signal_key": "wait_stop_falling",
         "ta_signal_label_th": "กำลังทิ้งตัว (รอหยุดไหลก่อนเปิดไม้ 1)",
         "rsi_14": 37.9,
-        "atr_14": 1.84,
+        "atr_14": 1.85,
         "atr_pct": 3.68,
         "support_20d": 49.74,
         "resistance_20d": 57.17,
         "macd_hist": -0.232,
         "macd_turning_up": false,
-        "stop_price": 46.98,
+        "stop_price": 46.97,
         "stop_pct_from_price": -6.4,
         "mm_tranches": [
           {
@@ -21047,7 +21047,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $46.98 (-6.4%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $46.97 (-6.4%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -21655,10 +21655,10 @@
       "five_day_return_pct": -1.76,
       "twenty_day_return_pct": -2.3,
       "rel_return_5d_vs_spy_pct": 1.37,
-      "vol_ratio_20d": 5.03,
+      "vol_ratio_20d": 5.07,
       "pct_from_52w_high": -39.84,
       "triggers": [
-        "Volume spike 5.03x 20D avg (>= 2.5x)",
+        "Volume spike 5.07x 20D avg (>= 2.5x)",
         "52W drawdown -39.84% (<= -25%)"
       ],
       "discovery_lanes": [
@@ -23383,13 +23383,13 @@
         "ta_signal_key": "oversold_falling",
         "ta_signal_label_th": "Oversold แต่ยังไหล (รอแท่งกลับตัวค่อยเข้าไม้ 1)",
         "rsi_14": 28.4,
-        "atr_14": 1.52,
-        "atr_pct": 1.86,
+        "atr_14": 1.55,
+        "atr_pct": 1.91,
         "support_20d": 81.33,
         "resistance_20d": 89.08,
         "macd_hist": -0.752,
         "macd_turning_up": false,
-        "stop_price": 79.05,
+        "stop_price": 79.0,
         "stop_pct_from_price": -3.0,
         "mm_tranches": [
           {
@@ -23430,7 +23430,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $79.05 (-3.0%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $79.00 (-3.0%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -23550,7 +23550,7 @@
       "five_day_return_pct": -5.97,
       "twenty_day_return_pct": -8.27,
       "rel_return_5d_vs_spy_pct": -2.84,
-      "vol_ratio_20d": 1.62,
+      "vol_ratio_20d": 1.63,
       "pct_from_52w_high": -13.23,
       "triggers": [
         "1D vol-adjusted drop -4.24% (z=-3.33 <= -2.5)"
@@ -25196,10 +25196,10 @@
       "valuation_anchors": {
         "market_cap_usd": 167868383232.0,
         "forward_pe": 18.31,
-        "trailing_pe": 14.93,
+        "trailing_pe": 14.42,
         "forward_eps": 4.37,
-        "trailing_eps": 5.36,
-        "implied_forward_eps_growth_pct": -18.47,
+        "trailing_eps": 5.55,
+        "implied_forward_eps_growth_pct": -21.26,
         "revenue_growth_yoy_pct": 1.6,
         "earnings_growth_yoy_pct": 93.2,
         "gross_margin_pct": 60.2,
@@ -25262,19 +25262,19 @@
         "rsi_14": 32.7,
         "atr_14": 1.69,
         "atr_pct": 2.11,
-        "support_20d": 79.97,
+        "support_20d": 79.96,
         "resistance_20d": 88.58,
         "macd_hist": -0.641,
         "macd_turning_up": false,
-        "stop_price": 77.44,
-        "stop_pct_from_price": -3.2,
+        "stop_price": 77.42,
+        "stop_pct_from_price": -3.3,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 79.97,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $79.97"
+            "trigger_price": 79.96,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $79.96"
           },
           {
             "tranche": 2,
@@ -25307,7 +25307,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $77.44 (-3.2%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $77.42 (-3.3%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -26194,19 +26194,19 @@
         "rsi_14": 32.1,
         "atr_14": 2.18,
         "atr_pct": 2.25,
-        "support_20d": 96.59,
+        "support_20d": 96.58,
         "resistance_20d": 108.28,
         "macd_hist": -0.718,
         "macd_turning_up": false,
-        "stop_price": 93.32,
-        "stop_pct_from_price": -3.7,
+        "stop_price": 93.31,
+        "stop_pct_from_price": -3.8,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 96.59,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $96.59"
+            "trigger_price": 96.58,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $96.58"
           },
           {
             "tranche": 2,
@@ -26239,7 +26239,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $93.32 (-3.7%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $93.31 (-3.8%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -26359,7 +26359,7 @@
       "five_day_return_pct": -14.42,
       "twenty_day_return_pct": -30.7,
       "rel_return_5d_vs_spy_pct": -11.29,
-      "vol_ratio_20d": 0.65,
+      "vol_ratio_20d": 0.66,
       "pct_from_52w_high": -82.03,
       "triggers": [
         "5D drop -14.42% (<= -12%)",
@@ -28081,19 +28081,19 @@
         "rsi_14": 30.6,
         "atr_14": 1.81,
         "atr_pct": 4.53,
-        "support_20d": 39.85,
+        "support_20d": 39.84,
         "resistance_20d": 48.88,
         "macd_hist": -0.465,
         "macd_turning_up": false,
-        "stop_price": 37.14,
-        "stop_pct_from_price": -7.1,
+        "stop_price": 37.12,
+        "stop_pct_from_price": -7.2,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 39.85,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $39.85"
+            "trigger_price": 39.84,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $39.84"
           },
           {
             "tranche": 2,
@@ -28126,7 +28126,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $37.14 (-7.1%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $37.12 (-7.2%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -29449,19 +29449,19 @@
         "rsi_14": 29.2,
         "atr_14": 2.78,
         "atr_pct": 2.2,
-        "support_20d": 125.81,
+        "support_20d": 125.8,
         "resistance_20d": 140.05,
         "macd_hist": -1.095,
         "macd_turning_up": false,
-        "stop_price": 121.64,
+        "stop_price": 121.63,
         "stop_pct_from_price": -3.5,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 125.81,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $125.81"
+            "trigger_price": 125.8,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $125.80"
           },
           {
             "tranche": 2,
@@ -29494,7 +29494,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $121.64 (-3.5%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $121.63 (-3.5%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -29614,7 +29614,7 @@
       "five_day_return_pct": -2.24,
       "twenty_day_return_pct": -15.72,
       "rel_return_5d_vs_spy_pct": 0.89,
-      "vol_ratio_20d": 0.95,
+      "vol_ratio_20d": 0.99,
       "pct_from_52w_high": -20.7,
       "triggers": [
         "Exponential pullback -20.70% from 52W high (-10% to -25%)",
@@ -31584,7 +31584,7 @@
       "five_day_return_pct": -9.78,
       "twenty_day_return_pct": -14.54,
       "rel_return_5d_vs_spy_pct": -6.65,
-      "vol_ratio_20d": 1.03,
+      "vol_ratio_20d": 1.04,
       "pct_from_52w_high": -59.99,
       "triggers": [
         "52W drawdown -59.99% (<= -25%)",
@@ -32549,7 +32549,7 @@
       "five_day_return_pct": 9.85,
       "twenty_day_return_pct": 10.22,
       "rel_return_5d_vs_spy_pct": 12.98,
-      "vol_ratio_20d": 1.51,
+      "vol_ratio_20d": 1.52,
       "pct_from_52w_high": -11.61,
       "triggers": [
         "Exponential pullback -11.61% from 52W high (-10% to -25%)",
@@ -34510,7 +34510,7 @@
       "five_day_return_pct": -8.92,
       "twenty_day_return_pct": -19.87,
       "rel_return_5d_vs_spy_pct": -5.79,
-      "vol_ratio_20d": 2.02,
+      "vol_ratio_20d": 2.03,
       "pct_from_52w_high": -39.97,
       "triggers": [
         "52W drawdown -39.97% (<= -25%)",
@@ -35236,9 +35236,9 @@
         "say_do_beats_4q": 3,
         "say_do_total_4q": 4,
         "say_do_avg_surprise_pct": 4.2,
-        "form4_buys_6m": 7,
+        "form4_buys_6m": 3,
         "form4_sells_6m": 0,
-        "form4_buy_value_usd": 2242901.0,
+        "form4_buy_value_usd": 1169228.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-10",
         "days_to_earnings": 60,
@@ -35380,7 +35380,7 @@
               "key": "form4",
               "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
               "status": "pass",
-              "answer_th": "คนในซื้อจริง 7 ครั้ง ($2M) vs ขาย 0 ครั้ง ($0) ใน 6 เดือน — สัญญาณความมั่นใจบวก"
+              "answer_th": "คนในซื้อจริง 3 ครั้ง ($1M) vs ขาย 0 ครั้ง ($0) ใน 6 เดือน — สัญญาณความมั่นใจบวก"
             },
             {
               "key": "capital_efficiency",
