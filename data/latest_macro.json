@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "fetched_at_utc": "2026-12-11T23:57:16Z",
+  "fetched_at_utc": "2026-12-12T00:01:47Z",
   "market_asof_date": "2026-12-11",
   "coverage": {
     "symbols_ok": 13,
@@ -73,48 +73,48 @@
       "name_th": "ธนาคารกลางยุโรป (ECB)",
       "proxy_symbol": "EURUSD=X",
       "proxy_label": "อัตราแลกเปลี่ยน EUR/USD (Market-Implied)",
-      "primary_value": 1.079,
+      "primary_value": 1.076,
       "primary_unit": "USD",
       "secondary_value": 105.49,
       "secondary_label": "Dollar Index (DXY)",
-      "chg_5d": -0.21,
-      "chg_20d": -2.35,
+      "chg_5d": -0.47,
+      "chg_20d": -2.61,
       "chg_unit": "pct",
       "watch_signal_th": "ดูค่าเงินยูโรเทียบดอลลาร์ (EUR/USD) เพื่อวัดส่วนต่างดอกเบี้ยสหรัฐฯ–ยุโรป",
       "how_it_affects_stocks_th": "บริษัทยักษ์ใหญ่ใน S&P 500 ขายของในยุโรปเยอะ หากยูโรอ่อนหนักเมื่อเทียบกับดอลลาร์ รายได้จากยุโรปเมื่อแปลงกลับเป็นดอลลาร์จะหดตัว (FX Headwind)",
-      "current_reading_th": "EUR/USD เคลื่อนไหวทรงตัวที่ 1.079 (5 วัน -0.21%, 20 วัน -2.35%) ยังไม่เกิดความต่างด้านดอกเบี้ยรุนแรง"
+      "current_reading_th": "EUR/USD เคลื่อนไหวทรงตัวที่ 1.076 (5 วัน -0.47%, 20 วัน -2.61%) ยังไม่เกิดความต่างด้านดอกเบี้ยรุนแรง"
     },
     {
       "code": "BOJ",
       "name_th": "ธนาคารกลางญี่ปุ่น (BOJ)",
       "proxy_symbol": "USDJPY=X",
       "proxy_label": "อัตราแลกเปลี่ยน USD/JPY (Yen Carry Proxy)",
-      "primary_value": 161.37,
+      "primary_value": 161.56,
       "primary_unit": "JPY",
       "secondary_value": null,
       "secondary_label": null,
-      "chg_5d": 0.27,
-      "chg_20d": 0.94,
+      "chg_5d": 0.39,
+      "chg_20d": 1.05,
       "chg_unit": "pct",
       "watch_signal_th": "จับตา USD/JPY — ตัววัดความเสี่ยง 'Yen Carry Trade' ที่เขย่าตลาดหุ้นโลกได้ในข้ามคืน",
       "how_it_affects_stocks_th": "กองทุนโลกชอบกู้เงินเยนดอกเบี้ยต่ำมาซื้อหุ้นสหรัฐฯ หาก BOJ ส่งสัญญาณขึ้นดอกเบี้ยจนเงินเยนแข็งค่าเร็ว (USD/JPY ร่วงแรง) กองทุนจะถูกบังคับขายหุ้นสหรัฐฯ เพื่อนำเงินไปคืนหนี้เยน",
-      "current_reading_th": "USD/JPY อยู่ที่ 161.37 (5 วัน +0.27%, 20 วัน +0.94%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
+      "current_reading_th": "USD/JPY อยู่ที่ 161.56 (5 วัน +0.39%, 20 วัน +1.05%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
     },
     {
       "code": "PBOC",
       "name_th": "ธนาคารกลางจีน (PBOC)",
       "proxy_symbol": "USDCNY=X",
       "proxy_label": "อัตราแลกเปลี่ยน USD/CNY (China Liquidity Proxy)",
-      "primary_value": 6.68,
+      "primary_value": 6.678,
       "primary_unit": "CNY",
       "secondary_value": null,
       "secondary_label": null,
-      "chg_5d": 0.3,
-      "chg_20d": 0.15,
+      "chg_5d": 0.27,
+      "chg_20d": 0.12,
       "chg_unit": "pct",
       "watch_signal_th": "ดูทิศทางเงินหยวน (USD/CNY) เพื่อประเมินแรงกระตุ้นเศรษฐกิจและกำลังซื้อของจีน",
       "how_it_affects_stocks_th": "นโยบายอัดฉีดสภาพคล่องของจีนส่งผลตรงต่อหุ้นสินค้าโภคภัณฑ์ (เช่น ทองแดง FCX), ชิป/ฮาร์ดแวร์ และแบรนด์สินค้าฟุ่มเฟือยสหรัฐฯ ที่มีฐานลูกค้าในเอเชีย",
-      "current_reading_th": "USD/CNY นิ่งอยู่ที่ 6.680 (5 วัน +0.30%, 20 วัน +0.15%) — PBOC คุมเสถียรภาพค่าเงินต่อเนื่อง"
+      "current_reading_th": "USD/CNY นิ่งอยู่ที่ 6.678 (5 วัน +0.27%, 20 วัน +0.12%) — PBOC คุมเสถียรภาพค่าเงินต่อเนื่อง"
     }
   ],
   "investor_trends": [
