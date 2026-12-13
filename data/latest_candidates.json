@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "run_id": "2026-12-12-004",
+  "run_id": "2026-12-13-001",
   "market_asof_date": "2026-12-11",
   "candidates": [
     {
@@ -293,7 +293,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 3880209.0,
         "next_earnings_date": "2027-02-10",
-        "days_to_earnings": 60,
+        "days_to_earnings": 59,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 4.4,
         "inventory_usd": 3288400000,
@@ -794,7 +794,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 1031240.0,
         "next_earnings_date": "2027-02-01",
-        "days_to_earnings": 51,
+        "days_to_earnings": 50,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 5.07,
         "inventory_usd": 2596000000,
@@ -1222,11 +1222,11 @@
       },
       "valuation_anchors": {
         "market_cap_usd": 72587788288.0,
-        "forward_pe": 8.34,
-        "trailing_pe": 9.15,
-        "forward_eps": 16.79,
-        "trailing_eps": 15.3,
-        "implied_forward_eps_growth_pct": 9.74,
+        "forward_pe": 8.37,
+        "trailing_pe": 9.04,
+        "forward_eps": 16.73,
+        "trailing_eps": 15.49,
+        "implied_forward_eps_growth_pct": 8.01,
         "revenue_growth_yoy_pct": 42.7,
         "earnings_growth_yoy_pct": 97.4,
         "gross_margin_pct": 63.0,
@@ -1245,7 +1245,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 7823372.0,
         "next_earnings_date": "2027-02-23",
-        "days_to_earnings": 73,
+        "days_to_earnings": 72,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 19.35,
         "inventory_usd": 938000000,
@@ -1732,7 +1732,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 159696.0,
         "next_earnings_date": "2027-02-02",
-        "days_to_earnings": 52,
+        "days_to_earnings": 51,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 4.8,
         "inventory_usd": null,
@@ -2220,7 +2220,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-17",
-        "days_to_earnings": 67,
+        "days_to_earnings": 66,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 14.85,
         "inventory_usd": 416000000,
@@ -2700,7 +2700,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 4510500.0,
         "next_earnings_date": "2027-03-02",
-        "days_to_earnings": 80,
+        "days_to_earnings": 79,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 3.34,
         "inventory_usd": null,
@@ -3150,10 +3150,10 @@
       "valuation_anchors": {
         "market_cap_usd": 88516829184.0,
         "forward_pe": 16.1,
-        "trailing_pe": 19.78,
+        "trailing_pe": 19.58,
         "forward_eps": 20.56,
-        "trailing_eps": 16.73,
-        "implied_forward_eps_growth_pct": 22.89,
+        "trailing_eps": 16.9,
+        "implied_forward_eps_growth_pct": 21.66,
         "revenue_growth_yoy_pct": 8.8,
         "earnings_growth_yoy_pct": 12.4,
         "gross_margin_pct": 50.2,
@@ -3172,7 +3172,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 192610809.0,
         "next_earnings_date": "2027-01-26",
-        "days_to_earnings": 45,
+        "days_to_earnings": 44,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 1.96,
         "inventory_usd": 304000000,
@@ -3192,7 +3192,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.39x)",
           "สร้าง True FCF หลังหัก SBC ได้จริง ($1.30B)",
-          "Forward P/E อยู่ที่ 16.1x พร้อมคาดการณ์กำไรปีหน้าโต +22.9% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 16.1x พร้อมคาดการณ์กำไรปีหน้าโต +21.7% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "สถานะยังเป็น valuation_status = not_ready — ห้ามสรุปว่าถูกจนกว่าจะทำ Fair Value และเผื่อ Margin of Safety ครบ"
@@ -3659,7 +3659,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 124845423.0,
         "next_earnings_date": "2027-02-10",
-        "days_to_earnings": 60,
+        "days_to_earnings": 59,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 25.6,
         "inventory_usd": 3016000000,
@@ -4146,7 +4146,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-03",
-        "days_to_earnings": 53,
+        "days_to_earnings": 52,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -1.14,
         "inventory_usd": 13308000000,
@@ -4635,7 +4635,7 @@
         "trailing_eps": 5.81,
         "implied_forward_eps_growth_pct": 216.35,
         "revenue_growth_yoy_pct": 33.0,
-        "earnings_growth_yoy_pct": 1028.6,
+        "earnings_growth_yoy_pct": 1029.6,
         "gross_margin_pct": 43.4,
         "insider_ownership_pct": 0.57,
         "institutional_ownership_pct": 95.5,
@@ -4652,7 +4652,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 27736886.0,
         "next_earnings_date": "2027-03-11",
-        "days_to_earnings": 89,
+        "days_to_earnings": 88,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 1.33,
         "inventory_usd": 835552000,
@@ -5139,7 +5139,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 3654245.0,
         "next_earnings_date": "2027-02-03",
-        "days_to_earnings": 53,
+        "days_to_earnings": 52,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -1.16,
         "inventory_usd": 13308000000,
@@ -5643,7 +5643,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 1024872576.0,
         "next_earnings_date": "2027-02-25",
-        "days_to_earnings": 75,
+        "days_to_earnings": 74,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 5.0,
         "inventory_usd": 29444000000,
@@ -6133,7 +6133,7 @@
         "form4_buy_value_usd": 161006578.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-10",
-        "days_to_earnings": 60,
+        "days_to_earnings": 59,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 1.0,
         "inventory_usd": 21000000,
@@ -6633,7 +6633,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-01-29",
-        "days_to_earnings": 48,
+        "days_to_earnings": 47,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 11.14,
         "inventory_usd": 4067000000,
@@ -7080,7 +7080,7 @@
         "form4_buy_value_usd": 199834.0,
         "form4_sell_value_usd": 1009698.0,
         "next_earnings_date": "2027-01-21",
-        "days_to_earnings": 40,
+        "days_to_earnings": 39,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 10.3,
         "inventory_usd": null,
@@ -7555,7 +7555,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 155093.0,
         "next_earnings_date": "2027-01-28",
-        "days_to_earnings": 47,
+        "days_to_earnings": 46,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 11.04,
         "inventory_usd": 3085000000,
@@ -8042,7 +8042,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 22979434.0,
         "next_earnings_date": "2027-02-04",
-        "days_to_earnings": 54,
+        "days_to_earnings": 53,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 927670000,
@@ -8521,7 +8521,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 140488498.0,
         "next_earnings_date": "2027-02-11",
-        "days_to_earnings": 61,
+        "days_to_earnings": 60,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -9009,7 +9009,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 34783980.0,
         "next_earnings_date": "2027-03-03",
-        "days_to_earnings": 81,
+        "days_to_earnings": 80,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 1.55,
         "inventory_usd": null,
@@ -9461,7 +9461,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 1899556165.0,
         "next_earnings_date": "2027-02-22",
-        "days_to_earnings": 72,
+        "days_to_earnings": 71,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 64000000,
@@ -9946,7 +9946,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 46,
+        "days_to_earnings": 45,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 13045000000,
@@ -10416,7 +10416,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 10771527.0,
         "next_earnings_date": "2027-02-02",
-        "days_to_earnings": 52,
+        "days_to_earnings": 51,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 10196000000,
@@ -10897,7 +10897,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-01-28",
-        "days_to_earnings": 47,
+        "days_to_earnings": 46,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 7024000000,
@@ -11391,7 +11391,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 56069574.0,
         "next_earnings_date": "2027-02-17",
-        "days_to_earnings": 67,
+        "days_to_earnings": 66,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 2.38,
         "inventory_usd": 319638000,
@@ -11870,7 +11870,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 8585649.0,
         "next_earnings_date": "2027-01-20",
-        "days_to_earnings": 39,
+        "days_to_earnings": 38,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 3265000000,
@@ -12288,7 +12288,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-01-29",
-        "days_to_earnings": 48,
+        "days_to_earnings": 47,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -12721,7 +12721,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 76577927.0,
         "next_earnings_date": "2027-02-03",
-        "days_to_earnings": 53,
+        "days_to_earnings": 52,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -13143,7 +13143,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-08",
-        "days_to_earnings": 58,
+        "days_to_earnings": 57,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -13587,7 +13587,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 269831174.0,
         "next_earnings_date": "2027-01-29",
-        "days_to_earnings": 48,
+        "days_to_earnings": 47,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 11393000000,
@@ -14047,7 +14047,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 2799750.0,
         "next_earnings_date": "2027-02-04",
-        "days_to_earnings": 54,
+        "days_to_earnings": 53,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 1977000000,
@@ -14495,7 +14495,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 30674924.0,
         "next_earnings_date": "2027-02-03",
-        "days_to_earnings": 53,
+        "days_to_earnings": 52,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 6248000000,
@@ -14924,7 +14924,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 6454784.0,
         "next_earnings_date": "2027-01-19",
-        "days_to_earnings": 38,
+        "days_to_earnings": 37,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -15336,7 +15336,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-01-25",
-        "days_to_earnings": 44,
+        "days_to_earnings": 43,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -15750,7 +15750,7 @@
         "form4_buy_value_usd": 1209050.0,
         "form4_sell_value_usd": 1584518.0,
         "next_earnings_date": "2027-01-20",
-        "days_to_earnings": 39,
+        "days_to_earnings": 38,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -16132,7 +16132,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 3158079.0,
         "next_earnings_date": "2027-02-03",
-        "days_to_earnings": 53,
+        "days_to_earnings": 52,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -16544,7 +16544,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 2062598.0,
         "next_earnings_date": "2027-02-02",
-        "days_to_earnings": 52,
+        "days_to_earnings": 51,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -17036,7 +17036,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 2363136.0,
         "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 46,
+        "days_to_earnings": 45,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 1.57,
         "inventory_usd": null,
@@ -17532,7 +17532,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 433432477.0,
         "next_earnings_date": "2027-03-02",
-        "days_to_earnings": 80,
+        "days_to_earnings": 79,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 0.21,
         "inventory_usd": null,
@@ -18026,7 +18026,7 @@
         "form4_buy_value_usd": 109567.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-23",
-        "days_to_earnings": 73,
+        "days_to_earnings": 72,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 21.45,
         "inventory_usd": null,
@@ -18510,7 +18510,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 322101378.0,
         "next_earnings_date": "2027-02-11",
-        "days_to_earnings": 61,
+        "days_to_earnings": 60,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 0.57,
         "inventory_usd": null,
@@ -19016,7 +19016,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 1995201.0,
         "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 46,
+        "days_to_earnings": 45,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -0.14,
         "inventory_usd": 14092000000,
@@ -19474,7 +19474,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 7.0,
         "next_earnings_date": "2027-02-18",
-        "days_to_earnings": 68,
+        "days_to_earnings": 67,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 0.45,
         "inventory_usd": null,
@@ -19963,11 +19963,11 @@
         "say_do_total_4q": 4,
         "say_do_avg_surprise_pct": 7.2,
         "form4_buys_6m": 0,
-        "form4_sells_6m": 38,
+        "form4_sells_6m": 37,
         "form4_buy_value_usd": 0.0,
-        "form4_sell_value_usd": 338158489.0,
+        "form4_sell_value_usd": 335834602.0,
         "next_earnings_date": "2027-02-09",
-        "days_to_earnings": 59,
+        "days_to_earnings": 58,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -0.23,
         "inventory_usd": null,
@@ -20105,7 +20105,7 @@
               "key": "form4",
               "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
               "status": "warn",
-              "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 38 ครั้ง ($338M) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
+              "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 37 ครั้ง ($336M) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
             },
             {
               "key": "capital_efficiency",
@@ -20465,7 +20465,7 @@
         "form4_buy_value_usd": null,
         "form4_sell_value_usd": null,
         "next_earnings_date": "2027-02-10",
-        "days_to_earnings": 60,
+        "days_to_earnings": 59,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -0.54,
         "inventory_usd": 1428175000,
@@ -20958,7 +20958,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-04",
-        "days_to_earnings": 54,
+        "days_to_earnings": 53,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 4.65,
         "inventory_usd": 2842000000,
@@ -21447,7 +21447,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 135974.0,
         "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 46,
+        "days_to_earnings": 45,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 4.18,
         "inventory_usd": 689000000,
@@ -21936,7 +21936,7 @@
         "form4_buy_value_usd": 998400.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-24",
-        "days_to_earnings": 74,
+        "days_to_earnings": 73,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 1.31,
         "inventory_usd": 4624000000,
@@ -22404,7 +22404,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-22",
-        "days_to_earnings": 72,
+        "days_to_earnings": 71,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 1942000000,
@@ -22886,7 +22886,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-22",
-        "days_to_earnings": 72,
+        "days_to_earnings": 71,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 1338000000,
@@ -23341,7 +23341,7 @@
         "form4_buy_value_usd": 133611.0,
         "form4_sell_value_usd": 204362.0,
         "next_earnings_date": "2027-02-18",
-        "days_to_earnings": 68,
+        "days_to_earnings": 67,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -10.51,
         "inventory_usd": null,
@@ -23816,7 +23816,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 4823980.0,
         "next_earnings_date": "2027-02-10",
-        "days_to_earnings": 60,
+        "days_to_earnings": 59,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -24280,7 +24280,7 @@
         "form4_buy_value_usd": 40700.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-18",
-        "days_to_earnings": 68,
+        "days_to_earnings": 67,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -24751,7 +24751,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 934227.0,
         "next_earnings_date": "2027-02-10",
-        "days_to_earnings": 60,
+        "days_to_earnings": 59,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -10.23,
         "inventory_usd": 800000000,
@@ -25218,7 +25218,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 585480.0,
         "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 46,
+        "days_to_earnings": 45,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 2577000000,
@@ -25687,7 +25687,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 87475.0,
         "next_earnings_date": "2027-02-19",
-        "days_to_earnings": 69,
+        "days_to_earnings": 68,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -8.61,
         "inventory_usd": 536000000,
@@ -26150,7 +26150,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 491688.0,
         "next_earnings_date": "2027-02-25",
-        "days_to_earnings": 75,
+        "days_to_earnings": 74,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -8.64,
         "inventory_usd": null,
@@ -26654,7 +26654,7 @@
         "form4_buy_value_usd": 1644601.0,
         "form4_sell_value_usd": 3063880.0,
         "next_earnings_date": "2027-03-01",
-        "days_to_earnings": 79,
+        "days_to_earnings": 78,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -22.88,
         "inventory_usd": 78988000,
@@ -27117,7 +27117,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-16",
-        "days_to_earnings": 66,
+        "days_to_earnings": 65,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 582000000,
@@ -27602,7 +27602,7 @@
         "form4_buy_value_usd": 49941.0,
         "form4_sell_value_usd": 15437168.0,
         "next_earnings_date": "2027-02-02",
-        "days_to_earnings": 52,
+        "days_to_earnings": 51,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -16.06,
         "inventory_usd": 15053640000,
@@ -28015,11 +28015,11 @@
       },
       "valuation_anchors": {
         "market_cap_usd": 13423524864.0,
-        "forward_pe": 7.0,
-        "trailing_pe": 6.66,
-        "forward_eps": 5.71,
-        "trailing_eps": 6.0,
-        "implied_forward_eps_growth_pct": -4.83,
+        "forward_pe": 7.03,
+        "trailing_pe": 6.5,
+        "forward_eps": 5.68,
+        "trailing_eps": 6.15,
+        "implied_forward_eps_growth_pct": -7.64,
         "revenue_growth_yoy_pct": 31.5,
         "earnings_growth_yoy_pct": 250.9,
         "gross_margin_pct": 79.0,
@@ -28038,7 +28038,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-24",
-        "days_to_earnings": 74,
+        "days_to_earnings": 73,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 344000000,
@@ -28506,7 +28506,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-04",
-        "days_to_earnings": 54,
+        "days_to_earnings": 53,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -12.21,
         "inventory_usd": 827000000,
@@ -28966,7 +28966,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 2217653.0,
         "next_earnings_date": "2027-02-16",
-        "days_to_earnings": 66,
+        "days_to_earnings": 65,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -29406,7 +29406,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 4289293.0,
         "next_earnings_date": "2027-01-28",
-        "days_to_earnings": 47,
+        "days_to_earnings": 46,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -29882,10 +29882,10 @@
       "valuation_anchors": {
         "market_cap_usd": 3266857140224.0,
         "forward_pe": 18.13,
-        "trailing_pe": 24.8,
+        "trailing_pe": 22.96,
         "forward_eps": 24.26,
-        "trailing_eps": 17.74,
-        "implied_forward_eps_growth_pct": 36.75,
+        "trailing_eps": 19.16,
+        "implied_forward_eps_growth_pct": 26.62,
         "revenue_growth_yoy_pct": 18.8,
         "earnings_growth_yoy_pct": 32.3,
         "gross_margin_pct": 67.7,
@@ -29904,7 +29904,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 82036487.0,
         "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 46,
+        "days_to_earnings": 45,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 1.88,
         "inventory_usd": 1835000000,
@@ -29924,7 +29924,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.58x)",
           "สร้าง True FCF หลังหัก SBC ได้จริง ($15.50B)",
-          "Forward P/E อยู่ที่ 18.1x พร้อมคาดการณ์กำไรปีหน้าโต +36.8% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 18.1x พร้อมคาดการณ์กำไรปีหน้าโต +26.6% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "มีสต็อกสินค้าคงคลังสูง ($1.83B) — ต้องเช็กใน 10-Q ว่าของขายช้าลงหรือเป็นการตุนรับออเดอร์",
@@ -30399,7 +30399,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 6595625.0,
         "next_earnings_date": "2027-02-10",
-        "days_to_earnings": 60,
+        "days_to_earnings": 59,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 2.69,
         "inventory_usd": 1292713000,
@@ -30884,7 +30884,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 12445466.0,
         "next_earnings_date": "2027-01-25",
-        "days_to_earnings": 44,
+        "days_to_earnings": 43,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 4.34,
         "inventory_usd": 4249059000,
@@ -31374,7 +31374,7 @@
         "form4_buy_value_usd": 620390.0,
         "form4_sell_value_usd": 26211764.0,
         "next_earnings_date": "2027-02-02",
-        "days_to_earnings": 52,
+        "days_to_earnings": 51,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 4.61,
         "inventory_usd": 22214000000,
@@ -31858,7 +31858,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 3485642.0,
         "next_earnings_date": "2027-01-26",
-        "days_to_earnings": 45,
+        "days_to_earnings": 44,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 3646000000,
@@ -32340,7 +32340,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 20260605.0,
         "next_earnings_date": "2027-02-25",
-        "days_to_earnings": 75,
+        "days_to_earnings": 74,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 3.24,
         "inventory_usd": null,
@@ -32825,7 +32825,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 141356115.0,
         "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 46,
+        "days_to_earnings": 45,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -0.55,
         "inventory_usd": null,
@@ -33313,7 +33313,7 @@
         "form4_buy_value_usd": 122253519.0,
         "form4_sell_value_usd": 367834913.0,
         "next_earnings_date": "2027-02-01",
-        "days_to_earnings": 51,
+        "days_to_earnings": 50,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 0.77,
         "inventory_usd": null,
@@ -33507,498 +33507,6 @@
         "health_th": "อยู่ในโหมด 'ฟิตหุ่นสร้างกล้าม' (Builder · คะแนนงบ —/100) — จงใจอัดงบ R&D 9.7% ของรายได้จนกำไรระยะสั้นดูบาง แต่กำลังสะสมสินทรัพย์เทคโนโลยีระยะยาว",
         "backers_th": "มีกองทุนสถาบันถือหุ้นอยู่ 67% · ได้รับความเชื่อมั่นจากกระทรวงกลาโหมสหรัฐฯ และองค์กรขนาดใหญ่ที่ต้องการ AI ที่ปลอดภัยระดับสูง",
         "team_th": "นำโดย Dr. Alexander C. Karp J.D. (ผู้ก่อตั้งนำทัพเอง (Founder-Led)) · คนในถือหุ้นเอง 3.5% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (24% ของ FCF)"
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "company": "Amazon",
-      "sector": "Consumer Discretionary",
-      "industry": "Broadline Retail",
-      "cik": "0001018724",
-      "status": "C",
-      "price_usd": 252.39,
-      "price_asof": "2026-12-11",
-      "one_day_return_pct": 1.0,
-      "five_day_return_pct": -0.84,
-      "twenty_day_return_pct": -5.63,
-      "rel_return_5d_vs_spy_pct": 2.29,
-      "vol_ratio_20d": 0.85,
-      "pct_from_52w_high": -11.14,
-      "triggers": [
-        "Exponential pullback -11.14% from 52W high (-10% to -25%)",
-        "Recent SEC filing (8-K; latest 2026-12-04)"
-      ],
-      "discovery_lanes": [
-        "5. Capital Allocation / Event",
-        "6. Exponential / IP Pullback"
-      ],
-      "valuation_status": "not_ready",
-      "fair_value_bear": null,
-      "fair_value_base": null,
-      "fair_value_bull": null,
-      "business_thesis": null,
-      "variant_perception": null,
-      "falsifiers": [],
-      "value_trap_flags": [
-        "กระแสเงินสดอิสระ (FCF) ติดลบ (-$61.83B)"
-      ],
-      "evidence_urls": [
-        "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm"
-      ],
-      "latest_10q_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
-      "latest_10q_form": "10-Q",
-      "latest_10q_date": "2026-10-30",
-      "sec_fundamentals_snapshot": {
-        "revenue": {
-          "value": 584069000000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-10-30",
-          "form": "10-Q",
-          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-          "stale": false,
-          "start_date": "2026-01-01",
-          "period_days": 273,
-          "period_type": "ytd_9m"
-        },
-        "operating_income": {
-          "value": 79389000000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-10-30",
-          "form": "10-Q",
-          "tag": "OperatingIncomeLoss",
-          "stale": false,
-          "start_date": "2026-01-01",
-          "period_days": 273,
-          "period_type": "ytd_9m"
-        },
-        "net_income": {
-          "value": 113587000000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-10-30",
-          "form": "10-Q",
-          "tag": "NetIncomeLoss",
-          "stale": false,
-          "start_date": "2026-01-01",
-          "period_days": 273,
-          "period_type": "ytd_9m"
-        },
-        "cfo": {
-          "value": 113841000000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-10-30",
-          "form": "10-Q",
-          "tag": "NetCashProvidedByUsedInOperatingActivities",
-          "stale": false,
-          "start_date": "2026-01-01",
-          "period_days": 273,
-          "period_type": "ytd_9m"
-        },
-        "capex": {
-          "value": 175670000000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-10-30",
-          "form": "10-Q",
-          "tag": "PaymentsToAcquireProductiveAssets",
-          "stale": false,
-          "start_date": "2026-01-01",
-          "period_days": 273,
-          "period_type": "ytd_9m"
-        },
-        "cash": {
-          "value": 55783000000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-10-30",
-          "form": "10-Q",
-          "tag": "CashAndCashEquivalentsAtCarryingValue",
-          "stale": false
-        },
-        "long_term_debt": {
-          "value": 173125000000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-10-30",
-          "form": "10-Q",
-          "tag": "LongTermDebtNoncurrent",
-          "stale": false
-        },
-        "sbc": {
-          "value": 15476000000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-10-30",
-          "form": "10-Q",
-          "tag": "ShareBasedCompensation",
-          "stale": false,
-          "start_date": "2026-01-01",
-          "period_days": 273,
-          "period_type": "ytd_9m"
-        },
-        "inventory": {
-          "value": 42632000000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-10-30",
-          "form": "10-Q",
-          "tag": "InventoryNet",
-          "stale": false
-        },
-        "accounts_receivable": {
-          "value": 98242000000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-10-30",
-          "form": "10-Q",
-          "tag": "AccountsReceivableNetCurrent",
-          "stale": false
-        },
-        "research_and_development": null,
-        "gross_profit": {
-          "value": 5531000000,
-          "end_date": "2009-12-31",
-          "filing_date": "2010-01-29",
-          "form": "10-K",
-          "tag": "GrossProfit",
-          "stale": true,
-          "start_date": "2009-01-01",
-          "period_days": 365,
-          "period_type": "annual"
-        },
-        "cost_of_revenue": {
-          "value": 277814000000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-10-30",
-          "form": "10-Q",
-          "tag": "CostOfGoodsAndServicesSold",
-          "stale": false,
-          "start_date": "2026-01-01",
-          "period_days": 273,
-          "period_type": "ytd_9m"
-        },
-        "ppe_net": {
-          "value": 508862000000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-10-30",
-          "form": "10-Q",
-          "tag": "PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization",
-          "stale": false
-        },
-        "intangible_assets": {
-          "value": 9197000000,
-          "end_date": "2025-12-31",
-          "filing_date": "2026-02-06",
-          "form": "10-K",
-          "tag": "IntangibleAssetsNetExcludingGoodwill",
-          "stale": false
-        },
-        "goodwill": {
-          "value": 23743000000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-10-30",
-          "form": "10-Q",
-          "tag": "Goodwill",
-          "stale": false
-        },
-        "fcf": {
-          "value": -61829000000,
-          "start_date": "2026-01-01",
-          "end_date": "2026-09-30",
-          "filing_date": "2026-10-30",
-          "form": "10-Q",
-          "period_days": 273,
-          "period_type": "ytd_9m",
-          "stale": false
-        },
-        "fcf_after_sbc": {
-          "value": -77305000000,
-          "start_date": "2026-01-01",
-          "end_date": "2026-09-30",
-          "filing_date": "2026-10-30",
-          "form": "10-Q",
-          "period_days": 273,
-          "period_type": "ytd_9m",
-          "stale": false
-        },
-        "net_debt": {
-          "value": 117342000000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-10-30",
-          "form": "10-Q",
-          "stale": false
-        }
-      },
-      "sec_missing_fields": [],
-      "quality_assessment": {
-        "traffic_light": "RED",
-        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
-        "capital_allocation_regime": "leveraged_capex",
-        "capital_allocation_label_th": "🔴 ลงทุนหนักบนหนี้สูง (Leveraged CapEx — เปราะบางเมื่อน้ำลด)",
-        "quality_score": 62,
-        "priority_rank_score": -0.58,
-        "metrics": {
-          "operating_margin_pct": 13.59,
-          "cfo_margin_pct": 19.49,
-          "cash_conversion_ratio": 1.0,
-          "cfo_to_operating_income": 1.43,
-          "fcf_margin_pct": -10.59,
-          "sbc_pct_of_fcf": null,
-          "sbc_pct_of_cfo": 13.59,
-          "net_debt_usd": 117342000000.0,
-          "net_debt_to_cfo_annualized": 0.77,
-          "capex_pct_of_cfo": 154.31,
-          "data_freshness": "fresh"
-        },
-        "fake_rich_checks": [
-          {
-            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
-            "status": "pass",
-            "detail_th": "CFO/Net Income = 1.00x (>= 0.80x) กำไรแปลงเป็นเงินสดได้ดี"
-          },
-          {
-            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
-            "status": "fail",
-            "detail_th": "FCF ติดลบ (-$61.83B) กระแสเงินสดจากการดำเนินงานไม่พอรายจ่ายลงทุน"
-          },
-          {
-            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
-            "status": "pass",
-            "detail_th": "หนี้สุทธิ $117.34B (0.77x ของ CFO ต่อปี <= 3.0x) อยู่ในระดับคุมได้"
-          },
-          {
-            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
-            "status": "pass",
-            "detail_th": "Operating Margin แข็งแรงที่ 13.6% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
-          },
-          {
-            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
-            "status": "pass",
-            "detail_th": "ข้อมูลงบ SEC ครบถ้วนและสดใหม่ (งวดล่าสุด 2026-09-30)"
-          }
-        ],
-        "strengths_th": [
-          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.00x)",
-          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.77x)",
-          "Operating Margin แข็งแรง (13.6%)"
-        ],
-        "red_flags_th": [
-          "กระแสเงินสดอิสระ (FCF) ติดลบ (-$61.83B)"
-        ],
-        "one_line_verdict_th": "พบสัญญาณเสี่ยงสำคัญ (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน) — ระวังกับดักมูลค่า ควรข้ามหรือรอหลักฐานการฟื้นตัวก่อน"
-      },
-      "valuation_anchors": {
-        "market_cap_usd": 2729127968768.0,
-        "forward_pe": 23.09,
-        "trailing_pe": 20.4,
-        "forward_eps": 10.93,
-        "trailing_eps": 12.37,
-        "implied_forward_eps_growth_pct": -11.64,
-        "revenue_growth_yoy_pct": 12.1,
-        "earnings_growth_yoy_pct": -3.1,
-        "gross_margin_pct": 51.4,
-        "insider_ownership_pct": 8.86,
-        "institutional_ownership_pct": 69.1,
-        "ceo_name": "Mr. Andrew R. Jassy",
-        "ceo_title": "President, CEO & Director",
-        "founder_led": true,
-        "roe_pct": 27.4,
-        "roa_pct": 6.6,
-        "say_do_beats_4q": 2,
-        "say_do_total_4q": 4,
-        "say_do_avg_surprise_pct": 69.8,
-        "form4_buys_6m": 0,
-        "form4_sells_6m": 22,
-        "form4_buy_value_usd": 0.0,
-        "form4_sell_value_usd": 383551934.0,
-        "next_earnings_date": "2027-02-04",
-        "days_to_earnings": 54,
-        "source": "yfinance_consensus",
-        "true_fcf_yield_pct": -3.79,
-        "inventory_usd": 42632000000,
-        "accounts_receivable_usd": 98242000000
-      },
-      "morningstar_lens": {
-        "moat_proxy": "Watch",
-        "moat_label_th": "⚠️ None / Watch (คูเมืองยังไม่ชัด)",
-        "moat_why_th": "อัตรากำไรหรือการแปลงเงินสดยังไม่โดดเด่นพอจะยืนยันคูเมืองทางธุรกิจได้จากงบอย่างเดียว",
-        "uncertainty": "Low",
-        "uncertainty_label_th": "🟢 ต่ำ (Low)",
-        "recommended_mos_pct": "15–20%",
-        "uncertainty_why_th": "ราคาค่อนข้างนิ่งและผันผวนต่ำ — เผื่อส่วนลดความปลอดภัย 15–20% ก็เพียงพอสำหรับธุรกิจมั่นคง",
-        "capital_allocation": "Poor",
-        "capital_allocation_label_th": "🚩 Poor / Caution (ต้องระวังการจัดสรรทุน)",
-        "capital_allocation_why_th": "หนี้สินสูงเทียบกระแสเงินสด, FCF ติดลบ หรือ SBC กินเงินสดหนัก — ควรระวังความเสี่ยงด้านงบดุลและการเจือจางผู้ถือหุ้น",
-        "bulls_say_th": [
-          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.00x)",
-          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.77x)"
-        ],
-        "bears_say_th": [
-          "กระแสเงินสดอิสระ (FCF) ติดลบ (-$61.83B)",
-          "มีสต็อกสินค้าคงคลังสูง ($42.63B) — ต้องเช็กใน 10-Q ว่าของขายช้าลงหรือเป็นการตุนรับออเดอร์",
-          "สถานะยังเป็น valuation_status = not_ready — ห้ามสรุปว่าถูกจนกว่าจะทำ Fair Value และเผื่อ Margin of Safety ครบ"
-        ],
-        "methodology_note_th": "กรอบวิเคราะห์แบบ Morningstar 4 เสาหลัก (คำนวณจากงบ SEC + ราคาตลาดจริงเพื่อช่วยศึกษา ไม่ใช่บทวิเคราะห์ลิขสิทธิ์ของ Morningstar)"
-      },
-      "theme_2027": {
-        "key": "ai_monetizer",
-        "short_label_th": "AI Monetizer",
-        "label_th": "AI Monetizer (ซอฟต์แวร์/แพลตฟอร์ม)",
-        "macro_note_th": "ตรงกับธีม 2027 ที่ 7 ธนาคารชี้ว่าเงินจะไหลจากโครงสร้างพื้นฐานมาสู่ผู้ทำเงินจริง — แต่ต้องเช็กใน 10-Q ว่ารายได้โตชนะต้นทุน AI Inferencing และ RPO ไม่ชะลอ"
-      },
-      "timing_signals": {
-        "entry_state": "wait_base",
-        "entry_label_th": "รอสร้างฐาน (ยังไม่กลับตัว)",
-        "entry_reason_th": "แรงขายเริ่มชะลอแต่ราคายังต่ำกว่าแนวต้านเฉลี่ย (เทียบ MA20 -1.6%, เทียบ MA50 -1.6%) — รอจังหวะราคาปิดเหนือ MA20 หรือแบ่งเข้าทีละน้อยเมื่อราคาต่ำกว่า Fair Value ส่วนตัว",
-        "position_sizing_th": "แบ่งแผนเป็น 3 ไม้ (30% / 30% / 40%) — เริ่มไม้แรกได้เฉพาะเมื่อผ่าน Fair Value ส่วนตัวแล้ว",
-        "ta_signal_key": "wait_ma20_break",
-        "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
-        "rsi_14": 46.7,
-        "atr_14": 8.68,
-        "atr_pct": 3.44,
-        "support_20d": 235.96,
-        "resistance_20d": 274.0,
-        "macd_hist": -0.627,
-        "macd_turning_up": false,
-        "stop_price": 222.94,
-        "stop_pct_from_price": -11.7,
-        "mm_tranches": [
-          {
-            "tranche": 1,
-            "alloc_pct": 25,
-            "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 235.96,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $235.96"
-          },
-          {
-            "tranche": 2,
-            "alloc_pct": 35,
-            "name_th": "ไม้ 2 · ยืนยันรถออก (35%)",
-            "trigger_price": 256.6,
-            "condition_th": "ราคาปิดยืนเหนือ MA20 ($256.60) ได้ 2 วันติดพร้อมวอลุ่มรับซื้อ (ยืนยันการกลับตัว)"
-          },
-          {
-            "tranche": 3,
-            "alloc_pct": 40,
-            "name_th": "ไม้ 3 · เต็มสัดส่วน (40%)",
-            "trigger_price": 256.49,
-            "condition_th": "ยืนเหนือ MA50 ($256.49) หรือย่อทดสอบ $256.60 แล้วไม่หลุด (Higher Low)"
-          }
-        ],
-        "ma_20d": 256.6,
-        "ma_50d": 256.49,
-        "ma_200d": 248.63,
-        "pct_vs_ma20": -1.64,
-        "pct_vs_ma50": -1.6,
-        "pct_vs_ma200": 1.51,
-        "below_ma200": false,
-        "exit_rules_th": [
-          {
-            "type": "stop_thesis",
-            "label_th": "จุดขายตัดขาดทุน (พื้นฐานเปลี่ยน)",
-            "trigger_th": "งบ 10-Q ถัดไป RPO/ARR ชะลอลงต่อ หรือต้นทุน AI บีบ Operating Margin หลุดเกณฑ์ → ตัดใจออกทันที"
-          },
-          {
-            "type": "stop_risk",
-            "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $222.94 (-11.7%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
-          },
-          {
-            "type": "take_profit",
-            "label_th": "จุดแบ่งขายทำกำไร (Trim / Lock Profit)",
-            "trigger_th": "เมื่อราคาวิ่งเกิน Fair Value ส่วนตัว +20–30% หรือพุ่งห่าง $248.63 เกิน +35% → ทยอยรินขาย 25–50%"
-          }
-        ],
-        "governance_note_th": "สัญญาณจังหวะเข้า–ออกช่วยคุมความเสี่ยงเท่านั้น ไม่ใช่คำสั่งซื้อทันที (ต้องกรอก Fair Value ส่วนตัวใน Watchlist ก่อนเสมอ)"
-      },
-      "business_anatomy": {
-        "is_builder_visionary": false,
-        "builder_badge_th": null,
-        "builder_note_th": null,
-        "what_they_sell_th": "ดำเนินธุรกิจขายสินค้าและบริการในกลุ่ม Broadline Retail",
-        "how_they_make_money_th": "ขายสินค้า/บริการให้ผู้บริโภคหรือลูกค้าองค์กร สร้างรายได้และกระแสเงินสดจากการดำเนินงาน",
-        "where_money_goes_th": "ต้นทุนขาย/ผลิต 48% ของรายได้ · ลงทุนเครื่องจักร/โครงสร้าง (CapEx) 30.1% · จ่ายหุ้นพนักงาน (SBC) 2.6%",
-        "tangible_vs_intangible": {
-          "ppe_net_usd": 508862000000.0,
-          "intangible_assets_usd": 9197000000.0,
-          "goodwill_usd": 23743000000.0,
-          "rd_usd": null,
-          "rd_pct_of_revenue": null,
-          "gross_margin_pct": 52.4,
-          "asset_profile_th": "เน้นสินทรัพย์จับต้องได้ (โรงงาน/โครงข่าย/เครื่องจักร)",
-          "ip_patent_moat_th": "จุดแข็งอยู่ที่แบรนด์, ช่องทางจัดจำหน่าย, ทำเล หรือความประหยัดต่อขนาด (Scale)",
-          "research_pipeline_th": "เช็กการขยายสาขา/ผู้ใช้ใหม่ และความสามารถในการขึ้นราคาสู้เงินเฟ้อ (Pricing Power)"
-        },
-        "leadership": {
-          "ceo_name": "Mr. Andrew R. Jassy",
-          "ceo_title": "President, CEO & Director",
-          "founder_led": true,
-          "archetype_th": "Capital Allocator / Operator CEO",
-          "insider_ownership_pct": 8.86,
-          "institutional_ownership_pct": 69.1,
-          "leadership_verdict_th": "ผู้ก่อตั้งคุมเอง (Founder-Led) + คนในถือหุ้นเองสูง 8.9% (Skin in the Game ชัดเจน)",
-          "skin_in_game_th": "คนในถือหุ้นเองสูง 8.9% และคุม SBC ดี — ผลประโยชน์ผูกกับผู้ถือหุ้นรายย่อยชัดเจน",
-          "capital_allocation_th": "จุดเสี่ยง: การจัดสรรเงินทุนพึ่งพาหนี้หรือเผาเงินสดสูง ต้องระวังหากดอกเบี้ยอยู่สูงนาน",
-          "ceo_track_record_th": "Andy Jassy (อดีตผู้ปั้น AWS, โดยมี Jeff Bezos เป็น Executive Chair) ปรับโครงสร้างขนส่งค้าปลีกจนมาร์จิ้นพุ่ง และเร่งลงทุนชิป AI (Trainium) ใน AWS",
-          "diligence_results": [
-            {
-              "key": "say_do",
-              "label_th": "Say-Do Ratio (4 ไตรมาสล่าสุด)",
-              "status": "warn",
-              "answer_th": "ทำได้เกินเป้า 2/4 ไตรมาสล่าสุด (เฉลี่ย +69.8%) — มีบางไตรมาสพลาดเป้า ต้องติดตามใกล้ชิด"
-            },
-            {
-              "key": "form4",
-              "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
-              "status": "warn",
-              "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 22 ครั้ง ($384M) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
-            },
-            {
-              "key": "capital_efficiency",
-              "label_th": "ประสิทธิภาพเงินทุน (ROE / ROA)",
-              "status": "pass",
-              "answer_th": "ROE 27.4% · ROA 6.6% — ใช้เงินทุนได้คุ้มค่ามากระดับบริษัทคุณภาพสูง"
-            },
-            {
-              "key": "crisis_test",
-              "label_th": "บททดสอบวิกฤต & จุดจับตา CEO",
-              "status": "pass",
-              "answer_th": "ผ่านการพิสูจน์แล้ว — จุดจับตาปัจจุบัน: เช็กผลตอบแทนจากงบ CapEx มหาศาลด้าน AI Data Center และการแข่งขันคลาวด์กับ Azure"
-            }
-          ]
-        }
-      },
-      "conviction_assessment": {
-        "conviction_score": 48,
-        "total_score": 56,
-        "weight_label_th": "สูตรมาตรฐาน (งบ SEC 60% + อนาคต & ผู้บริหาร 40%)",
-        "pillars": [
-          {
-            "key": "leadership",
-            "label_th": "ผู้บริหาร & Skin in the Game",
-            "score": 21,
-            "max": 25
-          },
-          {
-            "key": "ip_rd",
-            "label_th": "สิทธิบัตร/IP & งบวิจัย R&D",
-            "score": 5,
-            "max": 25
-          },
-          {
-            "key": "future_tam",
-            "label_th": "ขนาดตลาดอนาคต (2035 TAM)",
-            "score": 6,
-            "max": 25
-          },
-          {
-            "key": "growth_backers",
-            "label_th": "การเติบโต & แรงหนุนสถาบัน",
-            "score": 16,
-            "max": 25
-          }
-        ]
-      },
-      "life_story": {
-        "origin_growth_th": "ก่อตั้งปี 1994 ในโรงรถที่ซีแอตเทิล โดย Jeff Bezos เริ่มจากร้านหนังสือออนไลน์ ก่อนขยายเป็นอาณาจักรอีคอมเมิร์ซ, คลาวด์อันดับ 1 ของโลก (AWS) และธุรกิจโฆษณา",
-        "hardships_th": "เคยผ่านฟองสบู่ดอทคอมปี 2000 ที่หุ้นร่วง 90% และภาวะขยายคลังสินค้าเกินตัวหลังโควิดปี 2022 ก่อนปรับเครือข่ายขนส่งระดับภูมิภาคจนกำไรค้าปลีกและ AWS พุ่งแรง",
-        "current_challenge_th": "ราคาหุ้นกำลังพักฐานย่อตัว -11.1% จากจุดสูงสุด 52 สัปดาห์ · จุดที่ต้องระวังในงบ: กระแสเงินสดอิสระ (FCF) ติดลบ (-$61.83B)",
-        "health_th": "สุขภาพงบยังไม่ผ่านเกณฑ์ปลอดภัย หรือข้อมูลงบ US-GAAP ยังไม่ครบ (เช่น หุ้นต่างชาติยื่นงบ 20-F) — ต้องเปิดอ่านงบฉบับเต็มก่อนตัดสินใจทุกครั้ง",
-        "backers_th": "มีกองทุนสถาบันถือหุ้นอยู่ 69% · สมาชิก Amazon Prime กว่า 200 ล้านครัวเรือน และองค์กรทั่วโลกที่รันระบบบน AWS",
-        "team_th": "นำโดย Mr. Andrew R. Jassy (ผู้ก่อตั้งนำทัพเอง (Founder-Led)) · คนในถือหุ้นเอง 8.9%"
       }
     },
     {
@@ -34300,7 +33808,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 1536127839.0,
         "next_earnings_date": "2027-02-09",
-        "days_to_earnings": 59,
+        "days_to_earnings": 58,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 1.91,
         "inventory_usd": 3209800000,
@@ -34768,7 +34276,7 @@
         "form4_buy_value_usd": 417931.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-24",
-        "days_to_earnings": 74,
+        "days_to_earnings": 73,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 3368000000,
@@ -34962,6 +34470,498 @@
         "health_th": "สุขภาพงบยังไม่ผ่านเกณฑ์ปลอดภัย หรือข้อมูลงบ US-GAAP ยังไม่ครบ (เช่น หุ้นต่างชาติยื่นงบ 20-F) — ต้องเปิดอ่านงบฉบับเต็มก่อนตัดสินใจทุกครั้ง",
         "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 85%",
         "team_th": "นำโดย Mr. Joseph  Dominguez (CEO มืออาชีพ) · คนในถือหุ้นเอง 0.3%"
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon",
+      "sector": "Consumer Discretionary",
+      "industry": "Broadline Retail",
+      "cik": "0001018724",
+      "status": "C",
+      "price_usd": 252.39,
+      "price_asof": "2026-12-11",
+      "one_day_return_pct": 1.0,
+      "five_day_return_pct": -0.84,
+      "twenty_day_return_pct": -5.63,
+      "rel_return_5d_vs_spy_pct": 2.29,
+      "vol_ratio_20d": 0.85,
+      "pct_from_52w_high": -11.14,
+      "triggers": [
+        "Exponential pullback -11.14% from 52W high (-10% to -25%)",
+        "Recent SEC filing (8-K; latest 2026-12-04)"
+      ],
+      "discovery_lanes": [
+        "5. Capital Allocation / Event",
+        "6. Exponential / IP Pullback"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [
+        "กระแสเงินสดอิสระ (FCF) ติดลบ (-$61.83B)"
+      ],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm"
+      ],
+      "latest_10q_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+      "latest_10q_form": "10-Q",
+      "latest_10q_date": "2026-10-30",
+      "sec_fundamentals_snapshot": {
+        "revenue": {
+          "value": 584069000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-30",
+          "form": "10-Q",
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "operating_income": {
+          "value": 79389000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-30",
+          "form": "10-Q",
+          "tag": "OperatingIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "net_income": {
+          "value": 113587000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-30",
+          "form": "10-Q",
+          "tag": "NetIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cfo": {
+          "value": 113841000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-30",
+          "form": "10-Q",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "capex": {
+          "value": 175670000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-30",
+          "form": "10-Q",
+          "tag": "PaymentsToAcquireProductiveAssets",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cash": {
+          "value": 55783000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-30",
+          "form": "10-Q",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "stale": false
+        },
+        "long_term_debt": {
+          "value": 173125000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-30",
+          "form": "10-Q",
+          "tag": "LongTermDebtNoncurrent",
+          "stale": false
+        },
+        "sbc": {
+          "value": 15476000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-30",
+          "form": "10-Q",
+          "tag": "ShareBasedCompensation",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "inventory": {
+          "value": 42632000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-30",
+          "form": "10-Q",
+          "tag": "InventoryNet",
+          "stale": false
+        },
+        "accounts_receivable": {
+          "value": 98242000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-30",
+          "form": "10-Q",
+          "tag": "AccountsReceivableNetCurrent",
+          "stale": false
+        },
+        "research_and_development": null,
+        "gross_profit": {
+          "value": 5531000000,
+          "end_date": "2009-12-31",
+          "filing_date": "2010-01-29",
+          "form": "10-K",
+          "tag": "GrossProfit",
+          "stale": true,
+          "start_date": "2009-01-01",
+          "period_days": 365,
+          "period_type": "annual"
+        },
+        "cost_of_revenue": {
+          "value": 277814000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-30",
+          "form": "10-Q",
+          "tag": "CostOfGoodsAndServicesSold",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "ppe_net": {
+          "value": 508862000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-30",
+          "form": "10-Q",
+          "tag": "PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization",
+          "stale": false
+        },
+        "intangible_assets": {
+          "value": 9197000000,
+          "end_date": "2025-12-31",
+          "filing_date": "2026-02-06",
+          "form": "10-K",
+          "tag": "IntangibleAssetsNetExcludingGoodwill",
+          "stale": false
+        },
+        "goodwill": {
+          "value": 23743000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-30",
+          "form": "10-Q",
+          "tag": "Goodwill",
+          "stale": false
+        },
+        "fcf": {
+          "value": -61829000000,
+          "start_date": "2026-01-01",
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-30",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "fcf_after_sbc": {
+          "value": -77305000000,
+          "start_date": "2026-01-01",
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-30",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "net_debt": {
+          "value": 117342000000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-10-30",
+          "form": "10-Q",
+          "stale": false
+        }
+      },
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "RED",
+        "traffic_light_label_th": "🔴 ระวังกับดัก / ข้อมูลไม่พร้อม",
+        "capital_allocation_regime": "leveraged_capex",
+        "capital_allocation_label_th": "🔴 ลงทุนหนักบนหนี้สูง (Leveraged CapEx — เปราะบางเมื่อน้ำลด)",
+        "quality_score": 62,
+        "priority_rank_score": -7.78,
+        "metrics": {
+          "operating_margin_pct": 13.59,
+          "cfo_margin_pct": 19.49,
+          "cash_conversion_ratio": 1.0,
+          "cfo_to_operating_income": 1.43,
+          "fcf_margin_pct": -10.59,
+          "sbc_pct_of_fcf": null,
+          "sbc_pct_of_cfo": 13.59,
+          "net_debt_usd": 117342000000.0,
+          "net_debt_to_cfo_annualized": 0.77,
+          "capex_pct_of_cfo": 154.31,
+          "data_freshness": "fresh"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "pass",
+            "detail_th": "CFO/Net Income = 1.00x (>= 0.80x) กำไรแปลงเป็นเงินสดได้ดี"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "fail",
+            "detail_th": "FCF ติดลบ (-$61.83B) กระแสเงินสดจากการดำเนินงานไม่พอรายจ่ายลงทุน"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "pass",
+            "detail_th": "หนี้สุทธิ $117.34B (0.77x ของ CFO ต่อปี <= 3.0x) อยู่ในระดับคุมได้"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "pass",
+            "detail_th": "Operating Margin แข็งแรงที่ 13.6% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "pass",
+            "detail_th": "ข้อมูลงบ SEC ครบถ้วนและสดใหม่ (งวดล่าสุด 2026-09-30)"
+          }
+        ],
+        "strengths_th": [
+          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.00x)",
+          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.77x)",
+          "Operating Margin แข็งแรง (13.6%)"
+        ],
+        "red_flags_th": [
+          "กระแสเงินสดอิสระ (FCF) ติดลบ (-$61.83B)"
+        ],
+        "one_line_verdict_th": "พบสัญญาณเสี่ยงสำคัญ (กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน) — ระวังกับดักมูลค่า ควรข้ามหรือรอหลักฐานการฟื้นตัวก่อน"
+      },
+      "valuation_anchors": {
+        "market_cap_usd": null,
+        "forward_pe": null,
+        "trailing_pe": null,
+        "forward_eps": null,
+        "trailing_eps": null,
+        "implied_forward_eps_growth_pct": null,
+        "revenue_growth_yoy_pct": null,
+        "earnings_growth_yoy_pct": null,
+        "gross_margin_pct": null,
+        "insider_ownership_pct": null,
+        "institutional_ownership_pct": null,
+        "ceo_name": null,
+        "ceo_title": null,
+        "founder_led": true,
+        "roe_pct": null,
+        "roa_pct": null,
+        "say_do_beats_4q": 2,
+        "say_do_total_4q": 4,
+        "say_do_avg_surprise_pct": 69.8,
+        "form4_buys_6m": 0,
+        "form4_sells_6m": 22,
+        "form4_buy_value_usd": 0.0,
+        "form4_sell_value_usd": 383551934.0,
+        "next_earnings_date": null,
+        "days_to_earnings": null,
+        "source": "yfinance_consensus",
+        "true_fcf_yield_pct": null,
+        "inventory_usd": 42632000000,
+        "accounts_receivable_usd": 98242000000
+      },
+      "morningstar_lens": {
+        "moat_proxy": "Watch",
+        "moat_label_th": "⚠️ None / Watch (คูเมืองยังไม่ชัด)",
+        "moat_why_th": "อัตรากำไรหรือการแปลงเงินสดยังไม่โดดเด่นพอจะยืนยันคูเมืองทางธุรกิจได้จากงบอย่างเดียว",
+        "uncertainty": "Low",
+        "uncertainty_label_th": "🟢 ต่ำ (Low)",
+        "recommended_mos_pct": "15–20%",
+        "uncertainty_why_th": "ราคาค่อนข้างนิ่งและผันผวนต่ำ — เผื่อส่วนลดความปลอดภัย 15–20% ก็เพียงพอสำหรับธุรกิจมั่นคง",
+        "capital_allocation": "Poor",
+        "capital_allocation_label_th": "🚩 Poor / Caution (ต้องระวังการจัดสรรทุน)",
+        "capital_allocation_why_th": "หนี้สินสูงเทียบกระแสเงินสด, FCF ติดลบ หรือ SBC กินเงินสดหนัก — ควรระวังความเสี่ยงด้านงบดุลและการเจือจางผู้ถือหุ้น",
+        "bulls_say_th": [
+          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.00x)",
+          "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.77x)"
+        ],
+        "bears_say_th": [
+          "กระแสเงินสดอิสระ (FCF) ติดลบ (-$61.83B)",
+          "มีสต็อกสินค้าคงคลังสูง ($42.63B) — ต้องเช็กใน 10-Q ว่าของขายช้าลงหรือเป็นการตุนรับออเดอร์",
+          "สถานะยังเป็น valuation_status = not_ready — ห้ามสรุปว่าถูกจนกว่าจะทำ Fair Value และเผื่อ Margin of Safety ครบ"
+        ],
+        "methodology_note_th": "กรอบวิเคราะห์แบบ Morningstar 4 เสาหลัก (คำนวณจากงบ SEC + ราคาตลาดจริงเพื่อช่วยศึกษา ไม่ใช่บทวิเคราะห์ลิขสิทธิ์ของ Morningstar)"
+      },
+      "theme_2027": {
+        "key": "ai_monetizer",
+        "short_label_th": "AI Monetizer",
+        "label_th": "AI Monetizer (ซอฟต์แวร์/แพลตฟอร์ม)",
+        "macro_note_th": "ตรงกับธีม 2027 ที่ 7 ธนาคารชี้ว่าเงินจะไหลจากโครงสร้างพื้นฐานมาสู่ผู้ทำเงินจริง — แต่ต้องเช็กใน 10-Q ว่ารายได้โตชนะต้นทุน AI Inferencing และ RPO ไม่ชะลอ"
+      },
+      "timing_signals": {
+        "entry_state": "wait_base",
+        "entry_label_th": "รอสร้างฐาน (ยังไม่กลับตัว)",
+        "entry_reason_th": "แรงขายเริ่มชะลอแต่ราคายังต่ำกว่าแนวต้านเฉลี่ย (เทียบ MA20 -1.6%, เทียบ MA50 -1.6%) — รอจังหวะราคาปิดเหนือ MA20 หรือแบ่งเข้าทีละน้อยเมื่อราคาต่ำกว่า Fair Value ส่วนตัว",
+        "position_sizing_th": "แบ่งแผนเป็น 3 ไม้ (30% / 30% / 40%) — เริ่มไม้แรกได้เฉพาะเมื่อผ่าน Fair Value ส่วนตัวแล้ว",
+        "ta_signal_key": "wait_ma20_break",
+        "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
+        "rsi_14": 46.7,
+        "atr_14": 8.68,
+        "atr_pct": 3.44,
+        "support_20d": 235.96,
+        "resistance_20d": 274.0,
+        "macd_hist": -0.627,
+        "macd_turning_up": false,
+        "stop_price": 222.94,
+        "stop_pct_from_price": -11.7,
+        "mm_tranches": [
+          {
+            "tranche": 1,
+            "alloc_pct": 25,
+            "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
+            "trigger_price": 235.96,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $235.96"
+          },
+          {
+            "tranche": 2,
+            "alloc_pct": 35,
+            "name_th": "ไม้ 2 · ยืนยันรถออก (35%)",
+            "trigger_price": 256.6,
+            "condition_th": "ราคาปิดยืนเหนือ MA20 ($256.60) ได้ 2 วันติดพร้อมวอลุ่มรับซื้อ (ยืนยันการกลับตัว)"
+          },
+          {
+            "tranche": 3,
+            "alloc_pct": 40,
+            "name_th": "ไม้ 3 · เต็มสัดส่วน (40%)",
+            "trigger_price": 256.49,
+            "condition_th": "ยืนเหนือ MA50 ($256.49) หรือย่อทดสอบ $256.60 แล้วไม่หลุด (Higher Low)"
+          }
+        ],
+        "ma_20d": 256.6,
+        "ma_50d": 256.49,
+        "ma_200d": 248.63,
+        "pct_vs_ma20": -1.64,
+        "pct_vs_ma50": -1.6,
+        "pct_vs_ma200": 1.51,
+        "below_ma200": false,
+        "exit_rules_th": [
+          {
+            "type": "stop_thesis",
+            "label_th": "จุดขายตัดขาดทุน (พื้นฐานเปลี่ยน)",
+            "trigger_th": "งบ 10-Q ถัดไป RPO/ARR ชะลอลงต่อ หรือต้นทุน AI บีบ Operating Margin หลุดเกณฑ์ → ตัดใจออกทันที"
+          },
+          {
+            "type": "stop_risk",
+            "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
+            "trigger_th": "หลุด $222.94 (-11.7%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+          },
+          {
+            "type": "take_profit",
+            "label_th": "จุดแบ่งขายทำกำไร (Trim / Lock Profit)",
+            "trigger_th": "เมื่อราคาวิ่งเกิน Fair Value ส่วนตัว +20–30% หรือพุ่งห่าง $248.63 เกิน +35% → ทยอยรินขาย 25–50%"
+          }
+        ],
+        "governance_note_th": "สัญญาณจังหวะเข้า–ออกช่วยคุมความเสี่ยงเท่านั้น ไม่ใช่คำสั่งซื้อทันที (ต้องกรอก Fair Value ส่วนตัวใน Watchlist ก่อนเสมอ)"
+      },
+      "business_anatomy": {
+        "is_builder_visionary": false,
+        "builder_badge_th": null,
+        "builder_note_th": null,
+        "what_they_sell_th": "ดำเนินธุรกิจขายสินค้าและบริการในกลุ่ม Broadline Retail",
+        "how_they_make_money_th": "ขายสินค้า/บริการให้ผู้บริโภคหรือลูกค้าองค์กร สร้างรายได้และกระแสเงินสดจากการดำเนินงาน",
+        "where_money_goes_th": "ต้นทุนขาย/ผลิต 48% ของรายได้ · ลงทุนเครื่องจักร/โครงสร้าง (CapEx) 30.1% · จ่ายหุ้นพนักงาน (SBC) 2.6%",
+        "tangible_vs_intangible": {
+          "ppe_net_usd": 508862000000.0,
+          "intangible_assets_usd": 9197000000.0,
+          "goodwill_usd": 23743000000.0,
+          "rd_usd": null,
+          "rd_pct_of_revenue": null,
+          "gross_margin_pct": 52.4,
+          "asset_profile_th": "เน้นสินทรัพย์จับต้องได้ (โรงงาน/โครงข่าย/เครื่องจักร)",
+          "ip_patent_moat_th": "จุดแข็งอยู่ที่แบรนด์, ช่องทางจัดจำหน่าย, ทำเล หรือความประหยัดต่อขนาด (Scale)",
+          "research_pipeline_th": "เช็กการขยายสาขา/ผู้ใช้ใหม่ และความสามารถในการขึ้นราคาสู้เงินเฟ้อ (Pricing Power)"
+        },
+        "leadership": {
+          "ceo_name": null,
+          "ceo_title": null,
+          "founder_led": true,
+          "archetype_th": "Capital Allocator / Operator CEO",
+          "insider_ownership_pct": null,
+          "institutional_ownership_pct": null,
+          "leadership_verdict_th": "ผู้ก่อตั้งยังคงนำทัพ (Founder-Led) — มักกล้าลงทุนระยะยาว 5–10 ปีเพื่อสร้าง S-Curve",
+          "skin_in_game_th": "ผู้ก่อตั้งยังนำทัพเอง (Founder-Led) — แรงจูงใจมักมองเกมยาว 5–10 ปีมากกว่ากำไรรายไตรมาส",
+          "capital_allocation_th": "จุดเสี่ยง: การจัดสรรเงินทุนพึ่งพาหนี้หรือเผาเงินสดสูง ต้องระวังหากดอกเบี้ยอยู่สูงนาน",
+          "ceo_track_record_th": "Andy Jassy (อดีตผู้ปั้น AWS, โดยมี Jeff Bezos เป็น Executive Chair) ปรับโครงสร้างขนส่งค้าปลีกจนมาร์จิ้นพุ่ง และเร่งลงทุนชิป AI (Trainium) ใน AWS",
+          "diligence_results": [
+            {
+              "key": "say_do",
+              "label_th": "Say-Do Ratio (4 ไตรมาสล่าสุด)",
+              "status": "warn",
+              "answer_th": "ทำได้เกินเป้า 2/4 ไตรมาสล่าสุด (เฉลี่ย +69.8%) — มีบางไตรมาสพลาดเป้า ต้องติดตามใกล้ชิด"
+            },
+            {
+              "key": "form4",
+              "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
+              "status": "warn",
+              "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 22 ครั้ง ($384M) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
+            },
+            {
+              "key": "capital_efficiency",
+              "label_th": "ประสิทธิภาพเงินทุน (ROE / ROA)",
+              "status": "neutral",
+              "answer_th": "ยังไม่มีตัวเลข ROE/ROA ล่าสุดจากฟีดข้อมูล"
+            },
+            {
+              "key": "crisis_test",
+              "label_th": "บททดสอบวิกฤต & จุดจับตา CEO",
+              "status": "pass",
+              "answer_th": "ผ่านการพิสูจน์แล้ว — จุดจับตาปัจจุบัน: เช็กผลตอบแทนจากงบ CapEx มหาศาลด้าน AI Data Center และการแข่งขันคลาวด์กับ Azure"
+            }
+          ]
+        }
+      },
+      "conviction_assessment": {
+        "conviction_score": 24,
+        "total_score": 47,
+        "weight_label_th": "สูตรมาตรฐาน (งบ SEC 60% + อนาคต & ผู้บริหาร 40%)",
+        "pillars": [
+          {
+            "key": "leadership",
+            "label_th": "ผู้บริหาร & Skin in the Game",
+            "score": 13,
+            "max": 25
+          },
+          {
+            "key": "ip_rd",
+            "label_th": "สิทธิบัตร/IP & งบวิจัย R&D",
+            "score": 5,
+            "max": 25
+          },
+          {
+            "key": "future_tam",
+            "label_th": "ขนาดตลาดอนาคต (2035 TAM)",
+            "score": 6,
+            "max": 25
+          },
+          {
+            "key": "growth_backers",
+            "label_th": "การเติบโต & แรงหนุนสถาบัน",
+            "score": 0,
+            "max": 25
+          }
+        ]
+      },
+      "life_story": {
+        "origin_growth_th": "ก่อตั้งปี 1994 ในโรงรถที่ซีแอตเทิล โดย Jeff Bezos เริ่มจากร้านหนังสือออนไลน์ ก่อนขยายเป็นอาณาจักรอีคอมเมิร์ซ, คลาวด์อันดับ 1 ของโลก (AWS) และธุรกิจโฆษณา",
+        "hardships_th": "เคยผ่านฟองสบู่ดอทคอมปี 2000 ที่หุ้นร่วง 90% และภาวะขยายคลังสินค้าเกินตัวหลังโควิดปี 2022 ก่อนปรับเครือข่ายขนส่งระดับภูมิภาคจนกำไรค้าปลีกและ AWS พุ่งแรง",
+        "current_challenge_th": "ราคาหุ้นกำลังพักฐานย่อตัว -11.1% จากจุดสูงสุด 52 สัปดาห์ · จุดที่ต้องระวังในงบ: กระแสเงินสดอิสระ (FCF) ติดลบ (-$61.83B)",
+        "health_th": "สุขภาพงบยังไม่ผ่านเกณฑ์ปลอดภัย หรือข้อมูลงบ US-GAAP ยังไม่ครบ (เช่น หุ้นต่างชาติยื่นงบ 20-F) — ต้องเปิดอ่านงบฉบับเต็มก่อนตัดสินใจทุกครั้ง",
+        "backers_th": "สมาชิก Amazon Prime กว่า 200 ล้านครัวเรือน และองค์กรทั่วโลกที่รันระบบบน AWS",
+        "team_th": "มีผู้ก่อตั้งยังคงคุมทิศทางบริษัท (Founder-Led)"
       }
     },
     {
@@ -35236,12 +35236,12 @@
         "say_do_beats_4q": 3,
         "say_do_total_4q": 4,
         "say_do_avg_surprise_pct": 4.2,
-        "form4_buys_6m": 3,
+        "form4_buys_6m": 1,
         "form4_sells_6m": 0,
-        "form4_buy_value_usd": 1169228.0,
+        "form4_buy_value_usd": 519500.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-10",
-        "days_to_earnings": 60,
+        "days_to_earnings": 59,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 6.77,
         "inventory_usd": null,
@@ -35380,7 +35380,7 @@
               "key": "form4",
               "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
               "status": "pass",
-              "answer_th": "คนในซื้อจริง 3 ครั้ง ($1M) vs ขาย 0 ครั้ง ($0) ใน 6 เดือน — สัญญาณความมั่นใจบวก"
+              "answer_th": "คนในซื้อจริง 1 ครั้ง ($519,500) vs ขาย 0 ครั้ง ($0) ใน 6 เดือน — สัญญาณความมั่นใจบวก"
             },
             {
               "key": "capital_efficiency",
