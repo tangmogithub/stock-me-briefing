@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "run_id": "2026-12-15-001",
-  "created_at_utc": "2026-12-15T03:27:51Z",
-  "market_asof_date": "2026-12-14",
+  "run_id": "2026-12-15-003",
+  "created_at_utc": "2026-12-15T23:02:55Z",
+  "market_asof_date": "2026-12-15",
   "source_feed_status": "complete",
   "analysis_eligible": true,
   "universe": {
     "unique_companies": 515,
     "constituent_lines": 515,
     "source": "sp500_plus_exponential_515_11sectors",
-    "asof_date": "2026-12-15"
+    "asof_date": "2026-12-16"
   },
   "coverage": {
     "price_checked": 515,
@@ -20,8 +20,8 @@
     "percent_coverage": 100.0
   },
   "source_timestamps": {
-    "yfinance_prices_utc": "2026-12-15T03:26:14Z",
-    "sec_edgar_utc": "2026-12-15T03:26:23Z"
+    "yfinance_prices_utc": "2026-12-15T23:00:33Z",
+    "sec_edgar_utc": "2026-12-15T23:00:51Z"
   },
   "notes": "MVP daily scan complete; valuation_status remains not_ready until AI Research Council and DCF/multiple valuation models are completed."
 }
