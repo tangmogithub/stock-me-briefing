@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "run_id": "2026-12-14-002",
+  "run_id": "2026-12-15-001",
   "market_asof_date": "2026-12-14",
   "candidates": [
     {
@@ -16,7 +16,7 @@
       "five_day_return_pct": -7.35,
       "twenty_day_return_pct": -9.8,
       "rel_return_5d_vs_spy_pct": -4.07,
-      "vol_ratio_20d": 0.85,
+      "vol_ratio_20d": 0.89,
       "pct_from_52w_high": -33.65,
       "triggers": [
         "Sector underperformance -6.89% vs Communication Services median (-0.46%)",
@@ -293,7 +293,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-03",
-        "days_to_earnings": 51,
+        "days_to_earnings": 50,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -1.15,
         "inventory_usd": 13308000000,
@@ -502,7 +502,7 @@
       "five_day_return_pct": -7.37,
       "twenty_day_return_pct": -10.01,
       "rel_return_5d_vs_spy_pct": -4.09,
-      "vol_ratio_20d": 0.75,
+      "vol_ratio_20d": 0.8,
       "pct_from_52w_high": -33.95,
       "triggers": [
         "Sector underperformance -6.91% vs Communication Services median (-0.46%)",
@@ -779,7 +779,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 3654245.0,
         "next_earnings_date": "2027-02-03",
-        "days_to_earnings": 51,
+        "days_to_earnings": 50,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -1.16,
         "inventory_usd": 13308000000,
@@ -1281,7 +1281,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 1024872576.0,
         "next_earnings_date": "2027-02-25",
-        "days_to_earnings": 73,
+        "days_to_earnings": 72,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 5.04,
         "inventory_usd": 29444000000,
@@ -1760,10 +1760,10 @@
       "valuation_anchors": {
         "market_cap_usd": 15092191232.0,
         "forward_pe": 7.42,
-        "trailing_pe": 11.31,
+        "trailing_pe": 11.47,
         "forward_eps": 6.29,
-        "trailing_eps": 4.13,
-        "implied_forward_eps_growth_pct": 52.3,
+        "trailing_eps": 4.07,
+        "implied_forward_eps_growth_pct": 54.55,
         "revenue_growth_yoy_pct": 10.0,
         "earnings_growth_yoy_pct": null,
         "gross_margin_pct": 14.6,
@@ -1782,7 +1782,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-01-29",
-        "days_to_earnings": 46,
+        "days_to_earnings": 45,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 11.31,
         "inventory_usd": 4067000000,
@@ -2259,7 +2259,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 155093.0,
         "next_earnings_date": "2027-01-28",
-        "days_to_earnings": 45,
+        "days_to_earnings": 44,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 11.08,
         "inventory_usd": 3085000000,
@@ -2740,10 +2740,10 @@
       "valuation_anchors": {
         "market_cap_usd": 24377589760.0,
         "forward_pe": 7.81,
-        "trailing_pe": 10.5,
+        "trailing_pe": 10.83,
         "forward_eps": 3.52,
-        "trailing_eps": 2.62,
-        "implied_forward_eps_growth_pct": 34.35,
+        "trailing_eps": 2.54,
+        "implied_forward_eps_growth_pct": 38.58,
         "revenue_growth_yoy_pct": 9.3,
         "earnings_growth_yoy_pct": 0.5,
         "gross_margin_pct": 18.7,
@@ -2762,7 +2762,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 4118175.0,
         "next_earnings_date": "2027-02-23",
-        "days_to_earnings": 71,
+        "days_to_earnings": 70,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 11.12,
         "inventory_usd": 12296000000,
@@ -2972,10 +2972,10 @@
       "five_day_return_pct": -2.0,
       "twenty_day_return_pct": 6.83,
       "rel_return_5d_vs_spy_pct": 1.29,
-      "vol_ratio_20d": 2.79,
+      "vol_ratio_20d": 2.81,
       "pct_from_52w_high": -7.78,
       "triggers": [
-        "Volume spike 2.79x 20D avg (>= 2.5x)"
+        "Volume spike 2.81x 20D avg (>= 2.5x)"
       ],
       "discovery_lanes": [],
       "valuation_status": "not_ready",
@@ -3214,7 +3214,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 95631.0,
         "next_earnings_date": "2027-02-02",
-        "days_to_earnings": 50,
+        "days_to_earnings": 49,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 3.35,
         "inventory_usd": 48867000,
@@ -3672,10 +3672,10 @@
       "valuation_anchors": {
         "market_cap_usd": 34606628864.0,
         "forward_pe": 13.93,
-        "trailing_pe": 16.18,
+        "trailing_pe": 16.57,
         "forward_eps": 5.49,
-        "trailing_eps": 4.73,
-        "implied_forward_eps_growth_pct": 16.07,
+        "trailing_eps": 4.62,
+        "implied_forward_eps_growth_pct": 18.83,
         "revenue_growth_yoy_pct": 7.2,
         "earnings_growth_yoy_pct": 39.0,
         "gross_margin_pct": 39.3,
@@ -3694,7 +3694,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-03",
-        "days_to_earnings": 51,
+        "days_to_earnings": 50,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 3.31,
         "inventory_usd": 2628000000,
@@ -3714,7 +3714,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 0.87x)",
           "สร้าง True FCF หลังหัก SBC ได้จริง ($857.0M)",
-          "Forward P/E อยู่ที่ 13.9x พร้อมคาดการณ์กำไรปีหน้าโต +16.1% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 13.9x พร้อมคาดการณ์กำไรปีหน้าโต +18.8% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "หนี้สินค่อนข้างสูง (Net Debt/CFO 3.91x)",
@@ -3739,19 +3739,19 @@
         "rsi_14": 38.3,
         "atr_14": 2.15,
         "atr_pct": 2.81,
-        "support_20d": 76.3,
+        "support_20d": 76.29,
         "resistance_20d": 85.32,
         "macd_hist": -1.141,
         "macd_turning_up": false,
-        "stop_price": 73.08,
+        "stop_price": 73.07,
         "stop_pct_from_price": -4.5,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 76.3,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $76.30"
+            "trigger_price": 76.29,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $76.29"
           },
           {
             "tranche": 2,
@@ -3784,7 +3784,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $73.08 (-4.5%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $73.07 (-4.5%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -4152,10 +4152,10 @@
       "valuation_anchors": {
         "market_cap_usd": 22158714880.0,
         "forward_pe": 9.13,
-        "trailing_pe": 11.26,
+        "trailing_pe": 11.7,
         "forward_eps": 2.94,
-        "trailing_eps": 2.38,
-        "implied_forward_eps_growth_pct": 23.53,
+        "trailing_eps": 2.29,
+        "implied_forward_eps_growth_pct": 28.38,
         "revenue_growth_yoy_pct": 1.8,
         "earnings_growth_yoy_pct": 2400.0,
         "gross_margin_pct": 14.8,
@@ -4173,8 +4173,8 @@
         "form4_sells_6m": 4,
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 7696367.0,
-        "next_earnings_date": "2027-01-20",
-        "days_to_earnings": 37,
+        "next_earnings_date": "2027-01-26",
+        "days_to_earnings": 42,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 3265000000,
@@ -4194,7 +4194,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.04x)",
           "กระแสเงินสดอิสระ (FCF) เป็นบวก ($772.0M)",
-          "Forward P/E อยู่ที่ 9.1x พร้อมคาดการณ์กำไรปีหน้าโต +23.5% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 9.1x พร้อมคาดการณ์กำไรปีหน้าโต +28.4% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "มีสต็อกสินค้าคงคลังสูง ($3.27B) — ต้องเช็กใน 10-Q ว่าของขายช้าลงหรือเป็นการตุนรับออเดอร์",
@@ -4217,13 +4217,13 @@
         "ta_signal_key": "oversold_falling",
         "ta_signal_label_th": "Oversold แต่ยังไหล (รอแท่งกลับตัวค่อยเข้าไม้ 1)",
         "rsi_14": 24.2,
-        "atr_14": 1.09,
-        "atr_pct": 4.08,
+        "atr_14": 1.1,
+        "atr_pct": 4.1,
         "support_20d": 26.77,
         "resistance_20d": 33.31,
         "macd_hist": -0.416,
         "macd_turning_up": false,
-        "stop_price": 25.13,
+        "stop_price": 25.12,
         "stop_pct_from_price": -6.2,
         "mm_tranches": [
           {
@@ -4264,7 +4264,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $25.13 (-6.2%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $25.12 (-6.2%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -4590,10 +4590,10 @@
       "valuation_anchors": {
         "market_cap_usd": 20916156416.0,
         "forward_pe": 35.67,
-        "trailing_pe": 14.31,
+        "trailing_pe": 14.57,
         "forward_eps": 2.9,
-        "trailing_eps": 7.23,
-        "implied_forward_eps_growth_pct": -59.89,
+        "trailing_eps": 7.1,
+        "implied_forward_eps_growth_pct": -59.15,
         "revenue_growth_yoy_pct": 1.9,
         "earnings_growth_yoy_pct": -38.4,
         "gross_margin_pct": 35.1,
@@ -4612,7 +4612,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 28029141.0,
         "next_earnings_date": "2027-02-08",
-        "days_to_earnings": 56,
+        "days_to_earnings": 55,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -5033,7 +5033,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-08",
-        "days_to_earnings": 56,
+        "days_to_earnings": 55,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -5413,10 +5413,10 @@
       "valuation_anchors": {
         "market_cap_usd": 19166969856.0,
         "forward_pe": 5.88,
-        "trailing_pe": 6.42,
+        "trailing_pe": 6.52,
         "forward_eps": 10.47,
-        "trailing_eps": 9.58,
-        "implied_forward_eps_growth_pct": 9.29,
+        "trailing_eps": 9.44,
+        "implied_forward_eps_growth_pct": 10.91,
         "revenue_growth_yoy_pct": -4.7,
         "earnings_growth_yoy_pct": -6.3,
         "gross_margin_pct": 0.0,
@@ -5435,7 +5435,7 @@
         "form4_buy_value_usd": 887.0,
         "form4_sell_value_usd": 847287.0,
         "next_earnings_date": "2027-01-26",
-        "days_to_earnings": 43,
+        "days_to_earnings": 42,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -5842,10 +5842,10 @@
       "valuation_anchors": {
         "market_cap_usd": 26971410432.0,
         "forward_pe": 8.92,
-        "trailing_pe": 9.82,
+        "trailing_pe": 9.97,
         "forward_eps": 21.08,
-        "trailing_eps": 19.14,
-        "implied_forward_eps_growth_pct": 10.14,
+        "trailing_eps": 18.86,
+        "implied_forward_eps_growth_pct": 11.77,
         "revenue_growth_yoy_pct": 0.5,
         "earnings_growth_yoy_pct": 4.6,
         "gross_margin_pct": 0.0,
@@ -5864,7 +5864,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 6454784.0,
         "next_earnings_date": "2027-01-19",
-        "days_to_earnings": 36,
+        "days_to_earnings": 35,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -6279,7 +6279,7 @@
         "form4_buy_value_usd": 1209050.0,
         "form4_sell_value_usd": 1584518.0,
         "next_earnings_date": "2027-01-20",
-        "days_to_earnings": 37,
+        "days_to_earnings": 36,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -6487,7 +6487,7 @@
       "five_day_return_pct": -14.01,
       "twenty_day_return_pct": 1.87,
       "rel_return_5d_vs_spy_pct": -10.72,
-      "vol_ratio_20d": 1.41,
+      "vol_ratio_20d": 1.44,
       "pct_from_52w_high": -18.87,
       "triggers": [
         "5D drop -14.01% (<= -12%)",
@@ -6775,7 +6775,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 318276768.0,
         "next_earnings_date": "2027-02-09",
-        "days_to_earnings": 57,
+        "days_to_earnings": 56,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -0.22,
         "inventory_usd": null,
@@ -7251,10 +7251,10 @@
       "valuation_anchors": {
         "market_cap_usd": 33714485248.0,
         "forward_pe": 30.24,
-        "trailing_pe": 40.14,
+        "trailing_pe": 40.48,
         "forward_eps": 7.91,
-        "trailing_eps": 5.96,
-        "implied_forward_eps_growth_pct": 32.72,
+        "trailing_eps": 5.91,
+        "implied_forward_eps_growth_pct": 33.84,
         "revenue_growth_yoy_pct": 21.2,
         "earnings_growth_yoy_pct": 79.7,
         "gross_margin_pct": 50.6,
@@ -7273,7 +7273,7 @@
         "form4_buy_value_usd": null,
         "form4_sell_value_usd": null,
         "next_earnings_date": "2027-02-10",
-        "days_to_earnings": 58,
+        "days_to_earnings": 57,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -0.54,
         "inventory_usd": 1428175000,
@@ -7293,7 +7293,7 @@
         "bulls_say_th": [
           "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 1.25x)",
           "Operating Margin แข็งแรง (15.3%)",
-          "Forward P/E อยู่ที่ 30.2x พร้อมคาดการณ์กำไรปีหน้าโต +32.7% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 30.2x พร้อมคาดการณ์กำไรปีหน้าโต +33.8% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "เสี่ยงกำไรกระดาษ: CFO/Net Income ต่ำเพียง 0.18x",
@@ -7741,10 +7741,10 @@
       "valuation_anchors": {
         "market_cap_usd": 26581209088.0,
         "forward_pe": 15.71,
-        "trailing_pe": 17.37,
+        "trailing_pe": 17.63,
         "forward_eps": 4.44,
-        "trailing_eps": 4.02,
-        "implied_forward_eps_growth_pct": 10.45,
+        "trailing_eps": 3.96,
+        "implied_forward_eps_growth_pct": 12.12,
         "revenue_growth_yoy_pct": 6.1,
         "earnings_growth_yoy_pct": 13.7,
         "gross_margin_pct": 30.0,
@@ -7763,7 +7763,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 135974.0,
         "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 44,
+        "days_to_earnings": 43,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 4.25,
         "inventory_usd": 689000000,
@@ -7971,7 +7971,7 @@
       "five_day_return_pct": -7.51,
       "twenty_day_return_pct": -5.02,
       "rel_return_5d_vs_spy_pct": -4.22,
-      "vol_ratio_20d": 1.3,
+      "vol_ratio_20d": 1.39,
       "pct_from_52w_high": -9.45,
       "triggers": [
         "5D vol-adjusted drop -7.51% (z=-2.94 <= -2.5)",
@@ -8228,7 +8228,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-22",
-        "days_to_earnings": 70,
+        "days_to_earnings": 69,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 1942000000,
@@ -8662,10 +8662,10 @@
       "valuation_anchors": {
         "market_cap_usd": 19066923008.0,
         "forward_pe": 17.76,
-        "trailing_pe": 18.11,
+        "trailing_pe": 18.15,
         "forward_eps": 4.58,
-        "trailing_eps": 4.49,
-        "implied_forward_eps_growth_pct": 2.0,
+        "trailing_eps": 4.48,
+        "implied_forward_eps_growth_pct": 2.23,
         "revenue_growth_yoy_pct": 15.8,
         "earnings_growth_yoy_pct": 27.6,
         "gross_margin_pct": 52.9,
@@ -8684,7 +8684,7 @@
         "form4_buy_value_usd": 133611.0,
         "form4_sell_value_usd": 204362.0,
         "next_earnings_date": "2027-02-18",
-        "days_to_earnings": 66,
+        "days_to_earnings": 65,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -10.53,
         "inventory_usd": null,
@@ -8893,10 +8893,10 @@
       "five_day_return_pct": 20.19,
       "twenty_day_return_pct": 2.93,
       "rel_return_5d_vs_spy_pct": 23.47,
-      "vol_ratio_20d": 2.58,
+      "vol_ratio_20d": 2.59,
       "pct_from_52w_high": -43.65,
       "triggers": [
-        "Volume spike 2.58x 20D avg (>= 2.5x)",
+        "Volume spike 2.59x 20D avg (>= 2.5x)",
         "52W drawdown -43.65% (<= -25%)"
       ],
       "discovery_lanes": [
@@ -9148,7 +9148,7 @@
         "form4_buy_value_usd": 12535790.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-24",
-        "days_to_earnings": 72,
+        "days_to_earnings": 71,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 0.42,
         "inventory_usd": null,
@@ -9615,7 +9615,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 585480.0,
         "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 44,
+        "days_to_earnings": 43,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 2577000000,
@@ -10062,10 +10062,10 @@
       "valuation_anchors": {
         "market_cap_usd": 24509470720.0,
         "forward_pe": 15.37,
-        "trailing_pe": 18.71,
+        "trailing_pe": 18.82,
         "forward_eps": 2.12,
-        "trailing_eps": 1.74,
-        "implied_forward_eps_growth_pct": 21.84,
+        "trailing_eps": 1.73,
+        "implied_forward_eps_growth_pct": 22.54,
         "revenue_growth_yoy_pct": 11.5,
         "earnings_growth_yoy_pct": 13.1,
         "gross_margin_pct": 44.2,
@@ -10084,7 +10084,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 87475.0,
         "next_earnings_date": "2027-02-19",
-        "days_to_earnings": 67,
+        "days_to_earnings": 66,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -8.67,
         "inventory_usd": 536000000,
@@ -10104,7 +10104,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.23x)",
           "Operating Margin แข็งแรง (26.8%)",
-          "Forward P/E อยู่ที่ 15.4x พร้อมคาดการณ์กำไรปีหน้าโต +21.8% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 15.4x พร้อมคาดการณ์กำไรปีหน้าโต +22.5% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "กระแสเงินสดอิสระ (FCF) ติดลบ (-$501.0M)",
@@ -10589,7 +10589,7 @@
         "form4_buy_value_usd": 1644601.0,
         "form4_sell_value_usd": 3063880.0,
         "next_earnings_date": "2027-03-01",
-        "days_to_earnings": 77,
+        "days_to_earnings": 76,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -23.35,
         "inventory_usd": 78988000,
@@ -10631,7 +10631,7 @@
         "ta_signal_label_th": "กำลังทิ้งตัว (รอหยุดไหลก่อนเปิดไม้ 1)",
         "rsi_14": 33.7,
         "atr_14": 2.85,
-        "atr_pct": 12.16,
+        "atr_pct": 12.17,
         "support_20d": 22.5,
         "resistance_20d": 32.04,
         "macd_hist": 0.272,
@@ -11095,7 +11095,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 437248.0,
         "next_earnings_date": "2027-02-04",
-        "days_to_earnings": 52,
+        "days_to_earnings": 51,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 8.66,
         "inventory_usd": 2704000000,
@@ -11140,7 +11140,7 @@
         "rsi_14": 30.8,
         "atr_14": 2.07,
         "atr_pct": 3.77,
-        "support_20d": 53.41,
+        "support_20d": 53.4,
         "resistance_20d": 65.54,
         "macd_hist": -0.584,
         "macd_turning_up": false,
@@ -11151,8 +11151,8 @@
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 53.41,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $53.41"
+            "trigger_price": 53.4,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $53.40"
           },
           {
             "tranche": 2,
@@ -11530,10 +11530,10 @@
       "valuation_anchors": {
         "market_cap_usd": 44769628160.0,
         "forward_pe": 14.31,
-        "trailing_pe": 16.9,
+        "trailing_pe": 17.03,
         "forward_eps": 3.02,
-        "trailing_eps": 2.56,
-        "implied_forward_eps_growth_pct": 17.97,
+        "trailing_eps": 2.54,
+        "implied_forward_eps_growth_pct": 18.9,
         "revenue_growth_yoy_pct": 9.2,
         "earnings_growth_yoy_pct": -18.6,
         "gross_margin_pct": 41.5,
@@ -11552,7 +11552,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-11",
-        "days_to_earnings": 59,
+        "days_to_earnings": 58,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -11572,7 +11572,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.88x)",
           "Operating Margin แข็งแรง (22.2%)",
-          "Forward P/E อยู่ที่ 14.3x พร้อมคาดการณ์กำไรปีหน้าโต +18.0% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 14.3x พร้อมคาดการณ์กำไรปีหน้าโต +18.9% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "กระแสเงินสดอิสระ (FCF) ติดลบ (-$634.0M)",
@@ -12038,7 +12038,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 66082824.0,
         "next_earnings_date": "2027-02-12",
-        "days_to_earnings": 60,
+        "days_to_earnings": 59,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -4.67,
         "inventory_usd": 313000000,
@@ -12501,7 +12501,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-16",
-        "days_to_earnings": 64,
+        "days_to_earnings": 63,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 582000000,
@@ -12995,7 +12995,7 @@
         "form4_buy_value_usd": 2008915.0,
         "form4_sell_value_usd": 523666.0,
         "next_earnings_date": "2027-01-26",
-        "days_to_earnings": 43,
+        "days_to_earnings": 42,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -0.8,
         "inventory_usd": null,
@@ -13038,19 +13038,19 @@
         "rsi_14": 29.6,
         "atr_14": 5.47,
         "atr_pct": 3.62,
-        "support_20d": 150.09,
+        "support_20d": 150.06,
         "resistance_20d": 177.8,
         "macd_hist": -0.808,
         "macd_turning_up": false,
-        "stop_price": 141.88,
-        "stop_pct_from_price": -6.1,
+        "stop_price": 141.85,
+        "stop_pct_from_price": -6.2,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 150.09,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $150.09"
+            "trigger_price": 150.06,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $150.06"
           },
           {
             "tranche": 2,
@@ -13083,7 +13083,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $141.88 (-6.1%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $141.85 (-6.2%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -13495,7 +13495,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 13556657.0,
         "next_earnings_date": "2027-02-09",
-        "days_to_earnings": 57,
+        "days_to_earnings": 56,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -2.6,
         "inventory_usd": 34100000,
@@ -13703,7 +13703,7 @@
       "five_day_return_pct": -10.73,
       "twenty_day_return_pct": -12.69,
       "rel_return_5d_vs_spy_pct": -7.45,
-      "vol_ratio_20d": 1.4,
+      "vol_ratio_20d": 1.41,
       "pct_from_52w_high": -16.42,
       "triggers": [
         "Sector underperformance -7.17% vs Industrials median (-3.56%)",
@@ -13970,10 +13970,10 @@
       "valuation_anchors": {
         "market_cap_usd": 14593047552.0,
         "forward_pe": 14.99,
-        "trailing_pe": 17.59,
+        "trailing_pe": 18.24,
         "forward_eps": 6.55,
-        "trailing_eps": 5.58,
-        "implied_forward_eps_growth_pct": 17.38,
+        "trailing_eps": 5.38,
+        "implied_forward_eps_growth_pct": 21.75,
         "revenue_growth_yoy_pct": -0.7,
         "earnings_growth_yoy_pct": 438.8,
         "gross_margin_pct": 32.2,
@@ -13992,7 +13992,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 105164.0,
         "next_earnings_date": "2027-02-03",
-        "days_to_earnings": 51,
+        "days_to_earnings": 50,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 6.97,
         "inventory_usd": 3841500000,
@@ -14202,7 +14202,7 @@
       "five_day_return_pct": -8.23,
       "twenty_day_return_pct": -16.7,
       "rel_return_5d_vs_spy_pct": -4.94,
-      "vol_ratio_20d": 1.72,
+      "vol_ratio_20d": 1.83,
       "pct_from_52w_high": -24.01,
       "triggers": [
         "5D vol-adjusted drop -8.23% (z=-2.74 <= -2.5)"
@@ -14413,7 +14413,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 1160710.0,
         "next_earnings_date": "2027-01-15",
-        "days_to_earnings": 32,
+        "days_to_earnings": 31,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -14820,10 +14820,10 @@
       "valuation_anchors": {
         "market_cap_usd": 20312918016.0,
         "forward_pe": 8.4,
-        "trailing_pe": 9.38,
+        "trailing_pe": 9.57,
         "forward_eps": 2.85,
-        "trailing_eps": 2.55,
-        "implied_forward_eps_growth_pct": 11.76,
+        "trailing_eps": 2.5,
+        "implied_forward_eps_growth_pct": 14.0,
         "revenue_growth_yoy_pct": 5.2,
         "earnings_growth_yoy_pct": 16.4,
         "gross_margin_pct": 0.0,
@@ -14842,7 +14842,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 37.0,
         "next_earnings_date": "2027-01-22",
-        "days_to_earnings": 39,
+        "days_to_earnings": 38,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -15050,7 +15050,7 @@
       "five_day_return_pct": -8.48,
       "twenty_day_return_pct": -15.74,
       "rel_return_5d_vs_spy_pct": -5.19,
-      "vol_ratio_20d": 1.54,
+      "vol_ratio_20d": 1.67,
       "pct_from_52w_high": -20.71,
       "triggers": [
         "5D vol-adjusted drop -8.48% (z=-2.56 <= -2.5)"
@@ -15234,10 +15234,10 @@
       "valuation_anchors": {
         "market_cap_usd": 80076349440.0,
         "forward_pe": 8.77,
-        "trailing_pe": 10.0,
+        "trailing_pe": 10.22,
         "forward_eps": 5.86,
-        "trailing_eps": 5.14,
-        "implied_forward_eps_growth_pct": 14.01,
+        "trailing_eps": 5.03,
+        "implied_forward_eps_growth_pct": 16.5,
         "revenue_growth_yoy_pct": 8.4,
         "earnings_growth_yoy_pct": 10.2,
         "gross_margin_pct": 0.0,
@@ -15256,7 +15256,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 5482005.0,
         "next_earnings_date": "2027-01-15",
-        "days_to_earnings": 32,
+        "days_to_earnings": 31,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -15274,7 +15274,8 @@
         "capital_allocation_label_th": "⚪ รอข้อมูลงบครบ",
         "capital_allocation_why_th": "ยังไม่มีงบ SEC ครบถ้วน จึงยังไม่ให้เกรดการจัดสรรเงินทุนของผู้บริหาร",
         "bulls_say_th": [
-          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.58x)"
+          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.58x)",
+          "Forward P/E อยู่ที่ 8.8x พร้อมคาดการณ์กำไรปีหน้าโต +16.5% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "ข้อมูลงบ SEC หลักเก่าเกินเกณฑ์ (หนี้สินระยะยาว)",
@@ -15693,7 +15694,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 4289293.0,
         "next_earnings_date": "2027-01-28",
-        "days_to_earnings": 45,
+        "days_to_earnings": 44,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -15734,13 +15735,13 @@
         "ta_signal_key": "tranche_1_watch",
         "ta_signal_label_th": "Oversold เริ่มแผ่ว (จ้องไม้ 1 กันตกรถ)",
         "rsi_14": 27.3,
-        "atr_14": 2.73,
-        "atr_pct": 2.19,
+        "atr_14": 2.74,
+        "atr_pct": 2.2,
         "support_20d": 124.31,
         "resistance_20d": 140.05,
         "macd_hist": -1.355,
         "macd_turning_up": false,
-        "stop_price": 120.22,
+        "stop_price": 120.2,
         "stop_pct_from_price": -3.6,
         "mm_tranches": [
           {
@@ -15781,7 +15782,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $120.22 (-3.6%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $120.20 (-3.6%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -16099,7 +16100,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 114593156.0,
         "next_earnings_date": "2027-02-03",
-        "days_to_earnings": 51,
+        "days_to_earnings": 50,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -16140,7 +16141,7 @@
         "ta_signal_label_th": "Oversold แต่ยังไหล (รอแท่งกลับตัวค่อยเข้าไม้ 1)",
         "rsi_14": 23.2,
         "atr_14": 2.8,
-        "atr_pct": 2.49,
+        "atr_pct": 2.5,
         "support_20d": 110.64,
         "resistance_20d": 128.71,
         "macd_hist": -1.497,
@@ -16306,7 +16307,7 @@
       "five_day_return_pct": -7.98,
       "twenty_day_return_pct": -6.73,
       "rel_return_5d_vs_spy_pct": -4.7,
-      "vol_ratio_20d": 1.06,
+      "vol_ratio_20d": 1.13,
       "pct_from_52w_high": -8.1,
       "triggers": [
         "5D vol-adjusted drop -7.98% (z=-2.50 <= -2.5)"
@@ -16515,7 +16516,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 36794111.0,
         "next_earnings_date": "2027-01-21",
-        "days_to_earnings": 38,
+        "days_to_earnings": 37,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -16555,21 +16556,21 @@
         "ta_signal_key": "wait_ma20_break",
         "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
         "rsi_14": 33.5,
-        "atr_14": 8.31,
+        "atr_14": 8.32,
         "atr_pct": 2.22,
-        "support_20d": 374.75,
+        "support_20d": 374.72,
         "resistance_20d": 414.01,
         "macd_hist": -3.375,
         "macd_turning_up": false,
-        "stop_price": 362.29,
+        "stop_price": 362.24,
         "stop_pct_from_price": -3.4,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 374.75,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $374.75"
+            "trigger_price": 374.72,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $374.72"
           },
           {
             "tranche": 2,
@@ -16602,7 +16603,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $362.29 (-3.4%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $362.24 (-3.4%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -17008,7 +17009,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 65635396.0,
         "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 44,
+        "days_to_earnings": 43,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 5.75,
         "inventory_usd": 4550544000,
@@ -17051,13 +17052,13 @@
         "ta_signal_key": "wait_stop_falling",
         "ta_signal_label_th": "กำลังทิ้งตัว (รอหยุดไหลก่อนเปิดไม้ 1)",
         "rsi_14": 37.1,
-        "atr_14": 14.16,
+        "atr_14": 14.17,
         "atr_pct": 8.12,
         "support_20d": 171.26,
         "resistance_20d": 221.61,
         "macd_hist": 0.064,
         "macd_turning_up": false,
-        "stop_price": 150.02,
+        "stop_price": 150.0,
         "stop_pct_from_price": -14.0,
         "mm_tranches": [
           {
@@ -17098,7 +17099,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $150.02 (-14.0%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $150.00 (-14.0%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -17203,7 +17204,34 @@
         "health_th": "สุขภาพการเงินแข็งแรงมาก (ไฟเขียว · คะแนน 100/100) — ทำกำไรและเงินสดเข้าจริง หนี้อยู่ในเกณฑ์ปลอดภัย แถมยังอัดงบวิจัย R&D 8.1% เพื่อสร้างอนาคตต่อด้วย",
         "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 89% · เป็นซัพพลายเออร์หลักที่ขาดไม่ได้ของโรงงานชิประดับโลกอย่าง TSMC, Samsung, SK Hynix และ Micron",
         "team_th": "นำโดย Mr. Timothy M. Archer (CEO มืออาชีพ) · คนในถือหุ้นเอง 0.4% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (4% ของ FCF)"
-      }
+      },
+      "auto_10q_findings": [
+        {
+          "topic": "demand_revenue",
+          "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
+          "excerpt_en": "In the three months ended September 27, 2026 (the “September 2026 quarter”), revenue increased 22% compared to the three months ended June 28, 2026 (the “June 2026 quarter”), driven by strong customer demand for semiconductor equipment systems from customers within the foundry and memory market segments. The increase in gross margin as a percentage of revenue in the Septembe..."
+        },
+        {
+          "topic": "margins_rd",
+          "label_th": "มาร์จิ้น & งบวิจัย R&D",
+          "excerpt_en": "Gross margin as a percentage of re venue increased in the September 2026 quarter compared to the June 2026 quarter, driven mainly by favorable customer and product mix."
+        },
+        {
+          "topic": "inventory_wc",
+          "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
+          "excerpt_en": "Changes in operating asset and liability accounts, net of foreign exchange impact, in the three months ended September 27, 2026 included the following sources of cash: increases in accrued expenses and other liabilities of $832.7 million, accounts payable of $289.8 million and deferred gross profit of $150.2 million. These sources of cash were offset by the following uses of..."
+        },
+        {
+          "topic": "china_geo_risk",
+          "label_th": "ความเสี่ยงจีน / ส่งออก / ภาษีศุลกากร",
+          "excerpt_en": "Our customers (and their customers and other downstream parties) may also be adversely affected by the tariffs, export controls, and other trade issues described above. Additionally, certain materials are primarily available in a limited number of countries, including rare earth elements, minerals, and metals. The supplies, equipment, raw materials, and other inputs necessar..."
+        },
+        {
+          "topic": "liquidity_capalloc",
+          "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
+          "excerpt_en": "Our cash, cash equivalents, and restricted cash balances increased to $7.45 billion at the end of the September 2026 quarter compared to $5.60 billion at the end of the June 2026 quarter. This increase was primarily the result of $3.50 billion of cash generated from operating activities, partially offset by $1.02 billion of share repurchases, including net share settlement o..."
+        }
+      ]
     },
     {
       "ticker": "MCHP",
@@ -17429,7 +17457,7 @@
         "capital_allocation_regime": "cash_compounder",
         "capital_allocation_label_th": "🟢 เครื่องจักรผลิตเงินสดยั่งยืน (Cash Compounder)",
         "quality_score": 90,
-        "priority_rank_score": 95.81,
+        "priority_rank_score": 98.21,
         "metrics": {
           "operating_margin_pct": 25.8,
           "cfo_margin_pct": 29.96,
@@ -17504,7 +17532,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 564723.0,
         "next_earnings_date": "2027-02-04",
-        "days_to_earnings": 52,
+        "days_to_earnings": 51,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 4.83,
         "inventory_usd": 1117300000,
@@ -17608,8 +17636,8 @@
         "is_builder_visionary": true,
         "builder_badge_th": "นักสร้างอนาคต (Builder / ทุ่ม R&D)",
         "builder_note_th": "บริษัทอัดงบ R&D สูงถึง 20.2% ของรายได้ ($627M) — ตามหลัก Michael Mauboussin งบ R&D ถูกหักเป็นค่าใช้จ่ายทันทีทำให้กำไรระยะสั้นดูบางกว่าความเป็นจริง ต้องดูควบคู่กับความคืบหน้าสินค้า/สิทธิบัตร",
-        "what_they_sell_th": "พัฒนาและจำหน่ายเทคโนโลยี/ซอฟต์แวร์หรือชิ้นส่วนอิเล็กทรอนิกส์ในกลุ่ม Semiconductors",
-        "how_they_make_money_th": "ขายซอฟต์แวร์/ไลเซนส์แบบต่อเนื่อง (Recurring) หรือขายฮาร์ดแวร์/ชิปเฉพาะทางให้ลูกค้าองค์กร",
+        "what_they_sell_th": "ชิปไมโครคอนโทรลเลอร์ (MCU), FPGA และชิปอนาล็อกสำหรับรถยนต์ อุตสาหกรรม Data Center และอวกาศ",
+        "how_they_make_money_th": "ขายชิปเฉพาะทางอายุการใช้งานยาว 10–15 ปีให้ลูกค้าอุตสาหกรรมกว่า 120,000 รายทั่วโลก",
         "where_money_goes_th": "ต้นทุนขาย/ผลิต 35% ของรายได้ · วิจัยพัฒนา (R&D) 20.2% ($627M) · ลงทุนเครื่องจักร/โครงสร้าง (CapEx) 1.2% · จ่ายหุ้นพนักงาน (SBC) 4.7%",
         "tangible_vs_intangible": {
           "ppe_net_usd": 1074300000.0,
@@ -17619,20 +17647,20 @@
           "rd_pct_of_revenue": 20.2,
           "gross_margin_pct": 64.6,
           "asset_profile_th": "เน้นสินทรัพย์จับต้องไม่ได้ (IP & R&D เข้มข้น)",
-          "ip_patent_moat_th": "จุดแข็งหลักอยู่ที่สิทธิบัตรเทคโนโลยี, ซอฟต์แวร์ที่ลูกค้าย้ายหนียาก (Switching Cost) และเงินลงทุน R&D สะสม",
-          "research_pipeline_th": "เช็กสัดส่วนงบ R&D ต่อรายได้และคำอธิบายสินค้าใหม่ในงบ 10-Q/10-K เพื่อดูว่านวัตกรรมยังนำหน้าคู่แข่งหรือไม่"
+          "ip_patent_moat_th": "วิศวกรเขียนโค้ดฝังตัวผูกกับชุดพัฒนาของ Microchip (Switching Cost สูงมาก) + สิทธิบัตรชิปเชื่อมต่อ PCIe สำหรับ AI Server",
+          "research_pipeline_th": "พัฒนาชิปเชื่อมต่อความเร็วสูง (PCIe Gen 6) สำหรับ AI Data Center และชิปควบคุมรถยนต์ไฟฟ้า"
         },
         "leadership": {
           "ceo_name": "Mr. Stephen  Sanghi",
           "ceo_title": "CEO, President & Chair of the Board",
           "founder_led": false,
-          "archetype_th": "Steward / Professional CEO",
+          "archetype_th": "Veteran Turnaround CEO",
           "insider_ownership_pct": 1.79,
           "institutional_ownership_pct": 101.1,
           "leadership_verdict_th": "บริหารโดยผู้บริหารมืออาชีพ (Professional CEO) — เน้นตรวจวินัยจัดสรรเงินทุน (ROIC/Buyback) ในงบ 10-Q",
           "skin_in_game_th": "คนในถือหุ้น 1.8% (มาตรฐานบริษัทใหญ่) — ต้องดูวินัยการซื้อหุ้นคืนและปันผลประกอบ",
           "capital_allocation_th": "ยอดเยี่ยม: ทั้งปั้นเงินสดจริง + อัดงบวิจัย R&D 20.2% สร้างปราการอนาคตโดยไม่ก่อหนี้เกินตัว",
-          "ceo_track_record_th": "นำโดย Mr. Stephen  Sanghi — แนะนำตรวจประวัติการทำได้ตามเป้า (Say-Do Ratio) ใน Earnings Call 4 ไตรมาสล่าสุด",
+          "ceo_track_record_th": "Steve Sanghi (อดีต CEO ผู้สร้าง Microchip มานานกว่า 30 ปี) กลับมานำทัพแก้เกมช่วงวิกฤตสต็อกชิปอุตสาหกรรมและคุมต้นทุนโรงงานอย่างเข้มงวด",
           "diligence_results": [
             {
               "key": "say_do",
@@ -17655,27 +17683,27 @@
             {
               "key": "crisis_test",
               "label_th": "บททดสอบวิกฤต & จุดจับตา CEO",
-              "status": "warn",
-              "answer_th": "ต้องจับตาการรับมือช่วงเศรษฐกิจชะลอ — เช็กการซื้อ/ขายหุ้นของคนใน (Form 4) และทิศทาง ROIC ว่าดีขึ้นหรือแย่ลง"
+              "status": "pass",
+              "answer_th": "ผ่านการพิสูจน์แล้ว — จุดจับตาปัจจุบัน: เช็กจำนวนวันสินค้าคงคลัง (Inventory Days) ว่าเริ่มลดลงและคำสั่งซื้อเริ่มฟื้นจริงหรือยัง"
             }
           ]
         }
       },
       "conviction_assessment": {
-        "conviction_score": 79,
-        "total_score": 84,
+        "conviction_score": 87,
+        "total_score": 88,
         "weight_label_th": "สูตร Builder (งบ SEC 45% + อนาคต & ผู้บริหาร 55%)",
         "pillars": [
           {
             "key": "leadership",
             "label_th": "ผู้บริหาร & Skin in the Game",
-            "score": 15,
+            "score": 18,
             "max": 25
           },
           {
             "key": "ip_rd",
             "label_th": "สิทธิบัตร/IP & งบวิจัย R&D",
-            "score": 17,
+            "score": 22,
             "max": 25
           },
           {
@@ -17693,13 +17721,40 @@
         ]
       },
       "life_story": {
-        "origin_growth_th": "Microchip Technology เป็นบริษัทจดทะเบียนในตลาดสหรัฐฯ กลุ่ม Information Technology (Semiconductors) ที่เติบโตจนผ่านเกณฑ์เข้าสู่จักรวาลบริษัทชั้นนำและสร้างฐานรายได้ในอุตสาหกรรมเฉพาะทางของตัวเอง",
-        "hardships_th": "ผ่านวัฏจักรดอกเบี้ยขาขึ้นและแรงกดดันเงินเฟ้อช่วงปี 2022–2025 มาได้จนยังยืนหยัดในกลุ่มบริษัทขนาดใหญ่ (แนะนำเช็กประวัติการผ่านวิกฤตและหนี้สินย้อนหลัง 5 ปีเพิ่มเติมในรายงาน 10-K)",
+        "origin_growth_th": "แยกตัวจาก General Instrument ปี 1989 ที่รัฐแอริโซนา สหรัฐฯ เติบโตเป็นผู้นำชิปไมโครคอนโทรลเลอร์ (MCU) และชิปอนาล็อกที่ฝังอยู่ในรถยนต์ เครื่องจักรอุตสาหกรรม และระบบอวกาศ",
+        "hardships_th": "ผ่านวัฏจักรสต็อกชิปอุตสาหกรรมล้นตลาดอย่างหนักช่วงปี 2024–2025 จนยอดขายและราคาหุ้นตกเกิน 40% ก่อนดึงอดีต CEO Steve Sanghi กลับมาช่วยปรับโครงสร้างและเคลียร์สต็อก",
         "current_challenge_th": "ราคาหุ้นกำลังถูกตลาดเทขายลงมาจากจุดสูงสุด 52 สัปดาห์แล้ว -44.0% · ยังไม่พบธงแดงรุนแรงในงบย้อนหลัง — แรงกดดันหลักมาจากภาวะตลาด/กลุ่มอุตสาหกรรม",
         "health_th": "สุขภาพการเงินแข็งแรงมาก (ไฟเขียว · คะแนน 90/100) — ทำกำไรและเงินสดเข้าจริง หนี้อยู่ในเกณฑ์ปลอดภัย แถมยังอัดงบวิจัย R&D 20.2% เพื่อสร้างอนาคตต่อด้วย",
-        "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 101%",
+        "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 101% · มีลูกค้าอุตสาหกรรมและรถยนต์กระจายกว่า 120,000 รายทั่วโลก ทำให้ไม่พึ่งพาลูกค้ารายใดรายหนึ่งมากเกินไป",
         "team_th": "นำโดย Mr. Stephen  Sanghi (CEO มืออาชีพ) · คนในถือหุ้นเอง 1.8% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (16% ของ FCF)"
-      }
+      },
+      "auto_10q_findings": [
+        {
+          "topic": "demand_revenue",
+          "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
+          "excerpt_en": "Tariffs and trade restrictions also affect our customers. If customers face reduced availability of labor, materials, or components, whether due to trade restrictions, supplier disruptions, escalating shipping constraints, or public health issues, they may reduce or suspend production of their own products, leading to decreased demand for our products. For example, in 2025,..."
+        },
+        {
+          "topic": "margins_rd",
+          "label_th": "มาร์จิ้น & งบวิจัย R&D",
+          "excerpt_en": "We anticipate that our gross margins will fluctuate over time, driven primarily by capacity utilization levels, the overall mix of products sold during the period, as well as manufacturing yields, unabsorbed capacity charges, and competitive and economic conditions in the markets we serve. We continue to transition products to more advanced process technologies to reduce fut..."
+        },
+        {
+          "topic": "inventory_wc",
+          "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
+          "excerpt_en": "Net cash provided by operating activities was $930.7 million in the six months ended September 30, 2026 primarily due to net income of $631.2 million, adjusted for non-cash and non-operating charges of $436.1 million and net cash outflows of $136.6 million from changes in our operating assets and liabilities. The primary drivers of the changes in operating assets and liabili..."
+        },
+        {
+          "topic": "china_geo_risk",
+          "label_th": "ความเสี่ยงจีน / ส่งออก / ภาษีศุลกากร",
+          "excerpt_en": "• the issuance of new export controls or trade sanctions, tariffs or other trade barriers, fines, restrictions or delays in our ability to export or import products, or increase costs associated with the manufacture or transfer of products;"
+        },
+        {
+          "topic": "liquidity_capalloc",
+          "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
+          "excerpt_en": "The amount, timing, and execution of repurchases of shares of our common stock may fluctuate based on the share price of our common stock, general business and market conditions, tax regulations impacting share repurchases and other factors including our operating results, level of cash flow, leverage ratios, capital expenditures and dividend payments on our common stock and..."
+        }
+      ]
     },
     {
       "ticker": "NXPI",
@@ -18004,7 +18059,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 1031240.0,
         "next_earnings_date": "2027-02-01",
-        "days_to_earnings": 49,
+        "days_to_earnings": 48,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 5.31,
         "inventory_usd": 2596000000,
@@ -18198,7 +18253,561 @@
         "health_th": "สุขภาพการเงินแข็งแรงมาก (ไฟเขียว · คะแนน 87/100) — ทำกำไรและเงินสดเข้าจริง หนี้อยู่ในเกณฑ์ปลอดภัย แถมยังอัดงบวิจัย R&D 17.3% เพื่อสร้างอนาคตต่อด้วย",
         "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 101% · ได้รับความไว้วางใจจากค่ายรถยนต์ชั้นนำทั่วโลก (Tier-1 Auto) และผู้ผลิตสมาร์ทโฟนรายใหญ่",
         "team_th": "นำโดย Mr. Rafael  Sotomayor (CEO มืออาชีพ) · คนในถือหุ้นเอง 0.4% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (12% ของ FCF)"
-      }
+      },
+      "auto_10q_findings": [
+        {
+          "topic": "demand_revenue",
+          "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
+          "excerpt_en": "Revenue for the three months ended September 27, 2026, was $3,786 million compared to $3,496 million for the three months ended June 28, 2026, an increase of $290 million or 8.3% quarter-on-quarter, slightly ahead of management's expectations. Within our end markets, the Automotive end market increased $132 million or 6.8%, the Industrial & IoT end market increased $47 milli..."
+        },
+        {
+          "topic": "margins_rd",
+          "label_th": "มาร์จิ้น & งบวิจัย R&D",
+          "excerpt_en": "The Company has operating and finance lease arrangements related to buildings (corporate offices, research and development and manufacturing facilities and datacenters), land, machinery and installations and other equipment (vehicles and certain office equipment). As of September 27, 2026, amounts related to future lease payments for operating lease obligations totaled $ 700..."
+        },
+        {
+          "topic": "inventory_wc",
+          "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
+          "excerpt_en": "- Increase in inventories of $180 million to align inventory on hand with expected demand,"
+        },
+        {
+          "topic": "china_geo_risk",
+          "label_th": "ความเสี่ยงจีน / ส่งออก / ภาษีศุลกากร",
+          "excerpt_en": "• recent changes in global trade policy including tariffs and related trade actions announced by the U.S., China and other countries, potential increase of barriers to international trade, including the imposition of new or increased tariffs, and resulting disruptions to our established supply chains;"
+        },
+        {
+          "topic": "liquidity_capalloc",
+          "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
+          "excerpt_en": "We derive our liquidity and capital resources primarily from our cash flows from operations. We continue to generate strong positive operating cash flows. At the end of the third quarter of 2026, our cash balance was $3,943 million, an increase of $676 million compared to December 31, 2025. Taking into account the available amount of the unsecured revolving credit facility o..."
+        }
+      ]
+    },
+    {
+      "ticker": "ALB",
+      "company": "Albemarle Corporation",
+      "sector": "Materials",
+      "industry": "Specialty Chemicals",
+      "cik": "0000915913",
+      "status": "C",
+      "price_usd": 78.18,
+      "price_asof": "2026-12-14",
+      "one_day_return_pct": -0.55,
+      "five_day_return_pct": -7.39,
+      "twenty_day_return_pct": -16.41,
+      "rel_return_5d_vs_spy_pct": -4.1,
+      "vol_ratio_20d": 0.74,
+      "pct_from_52w_high": -63.53,
+      "triggers": [
+        "52W drawdown -63.53% (<= -25%)",
+        "Recent SEC filing (8-K; latest 2026-12-07)"
+      ],
+      "discovery_lanes": [
+        "1. Valuation Compression",
+        "5. Capital Allocation / Event"
+      ],
+      "valuation_status": "not_ready",
+      "fair_value_bear": null,
+      "fair_value_base": null,
+      "fair_value_bull": null,
+      "business_thesis": null,
+      "variant_perception": null,
+      "falsifiers": [],
+      "value_trap_flags": [],
+      "evidence_urls": [
+        "https://www.sec.gov/Archives/edgar/data/915913/000091591326000136/alb-20261204.htm"
+      ],
+      "latest_10q_url": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000129/alb-20260930.htm",
+      "latest_10q_form": "10-Q",
+      "latest_10q_date": "2026-11-04",
+      "sec_fundamentals_snapshot": {
+        "revenue": {
+          "value": 4725141000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "tag": "Revenues",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "operating_income": {
+          "value": 834610000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "tag": "OperatingIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "net_income": {
+          "value": 1095805000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "tag": "NetIncomeLoss",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cfo": {
+          "value": 1462037000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "capex": {
+          "value": 250781000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cash": {
+          "value": 1845999000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "stale": false
+        },
+        "long_term_debt": {
+          "value": 1806750000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "tag": "LongTermDebtNoncurrent",
+          "stale": false
+        },
+        "sbc": {
+          "value": 24220000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "tag": "ShareBasedCompensation",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "inventory": {
+          "value": 1392595000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "tag": "InventoryNet",
+          "stale": false
+        },
+        "accounts_receivable": {
+          "value": 606375000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "tag": "AccountsReceivableNetCurrent",
+          "stale": false
+        },
+        "research_and_development": {
+          "value": 21010000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "tag": "ResearchAndDevelopmentExpense",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "gross_profit": {
+          "value": 1391991000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "tag": "GrossProfit",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "cost_of_revenue": {
+          "value": 3333150000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "tag": "CostOfRevenue",
+          "stale": false,
+          "start_date": "2026-01-01",
+          "period_days": 273,
+          "period_type": "ytd_9m"
+        },
+        "ppe_net": {
+          "value": 8383981000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "tag": "PropertyPlantAndEquipmentNet",
+          "stale": false
+        },
+        "intangible_assets": {
+          "value": 198105000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "tag": "IntangibleAssetsNetExcludingGoodwill",
+          "stale": false
+        },
+        "goodwill": {
+          "value": 1485728000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "tag": "Goodwill",
+          "stale": false
+        },
+        "fcf": {
+          "value": 1211256000,
+          "start_date": "2026-01-01",
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "fcf_after_sbc": {
+          "value": 1187036000,
+          "start_date": "2026-01-01",
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "period_days": 273,
+          "period_type": "ytd_9m",
+          "stale": false
+        },
+        "net_debt": {
+          "value": -39249000,
+          "end_date": "2026-09-30",
+          "filing_date": "2026-11-04",
+          "form": "10-Q",
+          "stale": false
+        }
+      },
+      "sec_missing_fields": [],
+      "quality_assessment": {
+        "traffic_light": "GREEN",
+        "traffic_light_label_th": "🟢 น่าเจาะลึก (พื้นฐานแกร่ง)",
+        "capital_allocation_regime": "cash_compounder",
+        "capital_allocation_label_th": "🟢 เครื่องจักรผลิตเงินสดยั่งยืน (Cash Compounder)",
+        "quality_score": 94,
+        "priority_rank_score": 88.34,
+        "metrics": {
+          "operating_margin_pct": 17.66,
+          "cfo_margin_pct": 30.94,
+          "cash_conversion_ratio": 1.33,
+          "cfo_to_operating_income": 1.75,
+          "fcf_margin_pct": 25.63,
+          "sbc_pct_of_fcf": 2.0,
+          "sbc_pct_of_cfo": 1.66,
+          "net_debt_usd": -39249000.0,
+          "net_debt_to_cfo_annualized": -0.02,
+          "capex_pct_of_cfo": 17.15,
+          "data_freshness": "fresh"
+        },
+        "fake_rich_checks": [
+          {
+            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
+            "status": "pass",
+            "detail_th": "CFO/Net Income = 1.33x (>= 0.80x) กำไรแปลงเป็นเงินสดได้ดี"
+          },
+          {
+            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
+            "status": "pass",
+            "detail_th": "True FCF เป็นบวกแข็งแรง ($1.19B) และ SBC เพียง 2.0% ของ FCF"
+          },
+          {
+            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
+            "status": "pass",
+            "detail_th": "เงินสดมากกว่าหนี้ระยะยาว (Net Cash $39.2M) งบดุลปลอดภัยสูง"
+          },
+          {
+            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
+            "status": "pass",
+            "detail_th": "Operating Margin แข็งแรงที่ 17.7% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
+          },
+          {
+            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
+            "status": "pass",
+            "detail_th": "ข้อมูลงบ SEC ครบถ้วนและสดใหม่ (งวดล่าสุด 2026-09-30)"
+          }
+        ],
+        "strengths_th": [
+          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.33x)",
+          "สร้าง True FCF หลังหัก SBC ได้จริง ($1.19B)",
+          "งบดุลแกร่ง มีเงินสดสุทธิ ($39.2M)",
+          "Operating Margin แข็งแรง (17.7%)"
+        ],
+        "red_flags_th": [],
+        "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า"
+      },
+      "valuation_anchors": {
+        "market_cap_usd": 9226009600.0,
+        "forward_pe": 11.56,
+        "trailing_pe": 18.84,
+        "forward_eps": 6.77,
+        "trailing_eps": 4.15,
+        "implied_forward_eps_growth_pct": 63.13,
+        "revenue_growth_yoy_pct": 18.8,
+        "earnings_growth_yoy_pct": null,
+        "gross_margin_pct": 26.2,
+        "insider_ownership_pct": 0.2,
+        "institutional_ownership_pct": 102.2,
+        "ceo_name": "Mr. Jerry Kent Masters Jr.",
+        "ceo_title": "Chairman & CEO",
+        "founder_led": false,
+        "roe_pct": 7.0,
+        "roa_pct": 4.0,
+        "say_do_beats_4q": 3,
+        "say_do_total_4q": 4,
+        "say_do_avg_surprise_pct": 33.4,
+        "form4_buys_6m": 0,
+        "form4_sells_6m": 0,
+        "form4_buy_value_usd": 0.0,
+        "form4_sell_value_usd": 0.0,
+        "next_earnings_date": "2027-02-10",
+        "days_to_earnings": 57,
+        "source": "yfinance_consensus",
+        "true_fcf_yield_pct": 17.2,
+        "inventory_usd": 1392595000,
+        "accounts_receivable_usd": 606375000
+      },
+      "morningstar_lens": {
+        "moat_proxy": "Narrow",
+        "moat_label_th": "🛡️ Narrow Moat (คูเมืองแคบ — Proxy)",
+        "moat_why_th": "Operating Margin ดี (17.7%) แสดงถึงความได้เปรียบเชิงแข่งขันระดับหนึ่ง แต่ยังต้องเช็กว่าคู่แข่งหรือรอบวัฏจักรจะบีบมาร์จิ้นใน 3 ปีหรือไม่",
+        "uncertainty": "Very High",
+        "uncertainty_label_th": "🔥 สูงมาก (Very High)",
+        "recommended_mos_pct": "40–50%",
+        "uncertainty_why_th": "ราคาแกว่งแรงมาก (จาก 52W High -63.5%) — ตามกรอบ Morningstar ควรเผื่อส่วนลดความปลอดภัย (Margin of Safety) 40–50% จาก Fair Value ส่วนตัว",
+        "capital_allocation": "Exemplary",
+        "capital_allocation_label_th": "⭐ Exemplary (จัดสรรทุนยอดเยี่ยม)",
+        "capital_allocation_why_th": "งบดุลปลอดภัยมาก (หนี้ต่ำ/มีเงินสดสุทธิ) ลงทุนแล้วเหลือเงินสดอิสระสูง และไม่แจกหุ้นพนักงาน (SBC) เบียดบังผู้ถือหุ้น",
+        "bulls_say_th": [
+          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.33x)",
+          "สร้าง True FCF หลังหัก SBC ได้จริง ($1.19B)",
+          "True FCF Yield สูงถึง 17.20% สูงกว่าดอกเบี้ยพันธบัตรระยะยาว — ราคาเริ่มสะท้อนส่วนลด"
+        ],
+        "bears_say_th": [
+          "มีสต็อกสินค้าคงคลังสูง ($1.39B) — ต้องเช็กใน 10-Q ว่าของขายช้าลงหรือเป็นการตุนรับออเดอร์",
+          "ราคาลงลึก -63.5% จาก 52W High อาจสะท้อนความกังวลตลาดเรื่องการเติบโตชะลอหรือคู่แข่งใหม่",
+          "สถานะยังเป็น valuation_status = not_ready — ห้ามสรุปว่าถูกจนกว่าจะทำ Fair Value และเผื่อ Margin of Safety ครบ"
+        ],
+        "methodology_note_th": "กรอบวิเคราะห์แบบ Morningstar 4 เสาหลัก (คำนวณจากงบ SEC + ราคาตลาดจริงเพื่อช่วยศึกษา ไม่ใช่บทวิเคราะห์ลิขสิทธิ์ของ Morningstar)"
+      },
+      "theme_2027": {
+        "key": "resilience",
+        "short_label_th": "Resilience",
+        "label_th": "Resilience (อุตสาหกรรม/ตั้งรับ)",
+        "macro_note_th": "ช่วยกระจายพอร์ตออกนอก Mega-Cap (ธีม Broaden ที่ 7 ธนาคารเห็นตรงกัน) — เน้นเช็กอำนาจตั้งราคาและเทียบ True FCF Yield กับพันธบัตร 10 ปี"
+      },
+      "timing_signals": {
+        "entry_state": "wait_base",
+        "entry_label_th": "รอสร้างฐาน (ยังไม่กลับตัว)",
+        "entry_reason_th": "แรงขายเริ่มชะลอแต่ราคายังต่ำกว่าแนวต้านเฉลี่ย (เทียบ MA20 -5.4%, เทียบ MA50 -14.2%) — รอจังหวะราคาปิดเหนือ MA20 หรือแบ่งเข้าทีละน้อยเมื่อราคาต่ำกว่า Fair Value ส่วนตัว",
+        "position_sizing_th": "แบ่งแผนเป็น 3 ไม้ (30% / 30% / 40%) — เริ่มไม้แรกได้เฉพาะเมื่อผ่าน Fair Value ส่วนตัวแล้ว",
+        "ta_signal_key": "wait_ma20_break",
+        "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
+        "rsi_14": 34.1,
+        "atr_14": 3.45,
+        "atr_pct": 4.41,
+        "support_20d": 76.34,
+        "resistance_20d": 91.76,
+        "macd_hist": 0.016,
+        "macd_turning_up": false,
+        "stop_price": 71.17,
+        "stop_pct_from_price": -9.0,
+        "mm_tranches": [
+          {
+            "tranche": 1,
+            "alloc_pct": 25,
+            "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
+            "trigger_price": 76.34,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $76.34"
+          },
+          {
+            "tranche": 2,
+            "alloc_pct": 35,
+            "name_th": "ไม้ 2 · ยืนยันรถออก (35%)",
+            "trigger_price": 82.63,
+            "condition_th": "ราคาปิดยืนเหนือ MA20 ($82.63) ได้ 2 วันติดพร้อมวอลุ่มรับซื้อ (ยืนยันการกลับตัว)"
+          },
+          {
+            "tranche": 3,
+            "alloc_pct": 40,
+            "name_th": "ไม้ 3 · เต็มสัดส่วน (40%)",
+            "trigger_price": 91.07,
+            "condition_th": "ยืนเหนือ MA50 ($91.07) หรือย่อทดสอบ $82.63 แล้วไม่หลุด (Higher Low)"
+          }
+        ],
+        "ma_20d": 82.63,
+        "ma_50d": 91.07,
+        "ma_200d": 136.24,
+        "pct_vs_ma20": -5.39,
+        "pct_vs_ma50": -14.15,
+        "pct_vs_ma200": -42.62,
+        "below_ma200": true,
+        "exit_rules_th": [
+          {
+            "type": "stop_thesis",
+            "label_th": "จุดขายตัดขาดทุน (พื้นฐานเปลี่ยน)",
+            "trigger_th": "งบ 10-Q ถัดไป True FCF พลิกติดลบ หรือหนี้สุทธิพุ่งเกิน 3x CFO → ตัดใจออกทันที"
+          },
+          {
+            "type": "stop_risk",
+            "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
+            "trigger_th": "หลุด $71.17 (-9.0%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+          },
+          {
+            "type": "take_profit",
+            "label_th": "จุดแบ่งขายทำกำไร (Trim / Lock Profit)",
+            "trigger_th": "เมื่อราคาวิ่งเกิน Fair Value ส่วนตัว +20–30% หรือพุ่งห่าง $136.24 เกิน +35% → ทยอยรินขาย 25–50%"
+          }
+        ],
+        "governance_note_th": "สัญญาณจังหวะเข้า–ออกช่วยคุมความเสี่ยงเท่านั้น ไม่ใช่คำสั่งซื้อทันที (ต้องกรอก Fair Value ส่วนตัวใน Watchlist ก่อนเสมอ)"
+      },
+      "business_anatomy": {
+        "is_builder_visionary": false,
+        "builder_badge_th": null,
+        "builder_note_th": null,
+        "what_they_sell_th": "ผลิตอุปกรณ์โครงสร้างพื้นฐาน พลังงาน วัตถุดิบ หรือบริการวิศวกรรมในกลุ่ม Specialty Chemicals",
+        "how_they_make_money_th": "ขายสินค้า/โครงการตามสัญญาระยะยาว + รายได้ประจำจากบริการซ่อมบำรุงและอะไหล่",
+        "where_money_goes_th": "ต้นทุนขาย/ผลิต 70% ของรายได้ · วิจัยพัฒนา (R&D) 0.4% ($21M) · ลงทุนเครื่องจักร/โครงสร้าง (CapEx) 5.3%",
+        "tangible_vs_intangible": {
+          "ppe_net_usd": 8383981000.0,
+          "intangible_assets_usd": 198105000.0,
+          "goodwill_usd": 1485728000.0,
+          "rd_usd": 21010000.0,
+          "rd_pct_of_revenue": 0.4,
+          "gross_margin_pct": 29.5,
+          "asset_profile_th": "เน้นสินทรัพย์จับต้องได้ (โรงงาน/โครงข่าย/เครื่องจักร)",
+          "ip_patent_moat_th": "จุดแข็งอยู่ที่โรงงาน/โครงข่ายที่สร้างใหม่ได้ยาก (Tangible Assets) + มาตรฐานวิศวกรรมและขนาดเศรษฐกิจ",
+          "research_pipeline_th": "เช็กยอดงานในมือ (Backlog), อัตราการขยายกำลังผลิต และประสิทธิภาพการลงทุน (CapEx ROI)"
+        },
+        "leadership": {
+          "ceo_name": "Mr. Jerry Kent Masters Jr.",
+          "ceo_title": "Chairman & CEO",
+          "founder_led": false,
+          "archetype_th": "Cyclical Steward CEO",
+          "insider_ownership_pct": 0.2,
+          "institutional_ownership_pct": 102.2,
+          "leadership_verdict_th": "บริหารโดยผู้บริหารมืออาชีพ (Professional CEO) — เน้นตรวจวินัยจัดสรรเงินทุน (ROIC/Buyback) ในงบ 10-Q",
+          "skin_in_game_th": "คนในถือหุ้น 0.2% (มาตรฐานบริษัทใหญ่) — ต้องดูวินัยการซื้อหุ้นคืนและปันผลประกอบ",
+          "capital_allocation_th": "วินัยดีมาก: สร้างกระแสเงินสดอิสระได้จริง คุมหนี้ต่ำ มีศักยภาพคืนเงินผู้ถือหุ้นหรือลงทุนต่อยอดได้เอง",
+          "ceo_track_record_th": "Kent Masters พยายามประคองงบดุลช่วงราคาลิเธียมตกต่ำสุดขีดด้วยการหั่นงบลงทุน CapEx และคุมต้นทุนการผลิตในแหล่งชิลี/ออสเตรเลีย",
+          "diligence_results": [
+            {
+              "key": "say_do",
+              "label_th": "Say-Do Ratio (4 ไตรมาสล่าสุด)",
+              "status": "pass",
+              "answer_th": "ทำได้ตาม/เกินเป้า 3/4 ไตรมาสล่าสุด (เฉลี่ย +33.4%) — ผู้บริหารส่งมอบผลงานตรงตามที่สัญญา"
+            },
+            {
+              "key": "form4",
+              "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
+              "status": "neutral",
+              "answer_th": "ไม่พบรายการซื้อขายเงินสดของคนใน (Form 4) ในช่วง 6 เดือนล่าสุด"
+            },
+            {
+              "key": "capital_efficiency",
+              "label_th": "ประสิทธิภาพเงินทุน (ROE / ROA)",
+              "status": "neutral",
+              "answer_th": "ROE 7.0% · ROA 4.0% — ประสิทธิภาพเงินทุนระดับปานกลาง"
+            },
+            {
+              "key": "crisis_test",
+              "label_th": "บททดสอบวิกฤต & จุดจับตา CEO",
+              "status": "pass",
+              "answer_th": "ผ่านการพิสูจน์แล้ว — จุดจับตาปัจจุบัน: เช็กราคาลิเธียมตลาดโลกและกระแสเงินสดอิสระว่าจะกลับมาเป็นบวกได้เมื่อไหร่"
+            }
+          ]
+        }
+      },
+      "conviction_assessment": {
+        "conviction_score": 42,
+        "total_score": 73,
+        "weight_label_th": "สูตรมาตรฐาน (งบ SEC 60% + อนาคต & ผู้บริหาร 40%)",
+        "pillars": [
+          {
+            "key": "leadership",
+            "label_th": "ผู้บริหาร & Skin in the Game",
+            "score": 16,
+            "max": 25
+          },
+          {
+            "key": "ip_rd",
+            "label_th": "สิทธิบัตร/IP & งบวิจัย R&D",
+            "score": 0,
+            "max": 25
+          },
+          {
+            "key": "future_tam",
+            "label_th": "ขนาดตลาดอนาคต (2035 TAM)",
+            "score": 6,
+            "max": 25
+          },
+          {
+            "key": "growth_backers",
+            "label_th": "การเติบโต & แรงหนุนสถาบัน",
+            "score": 20,
+            "max": 25
+          }
+        ]
+      },
+      "life_story": {
+        "origin_growth_th": "ก่อตั้งปี 1994 ที่รัฐนอร์ทแคโรไลนา สหรัฐฯ เติบโตเป็นผู้ผลิตลิเธียมรายใหญ่ที่สุดในโลกฝั่งตะวันตก (จากแหล่งแร่ต้นทุนต่ำในชิลีและออสเตรเลีย) สำหรับแบตเตอรี่ EV และระบบกักเก็บพลังงาน",
+        "hardships_th": "เผชิญวิกฤตราคาลิเธียมดิ่งลงกว่า 80% จากจุดสูงสุดปี 2022 เพราะซัพพลายจีนล้นตลาด จนต้องตัดลดงบ CapEx และปรับโครงสร้างต้นทุนเพื่อรักษาสภาพคล่องรอวัฏจักรรอบใหม่",
+        "current_challenge_th": "ราคาหุ้นกำลังถูกตลาดเทขายลงมาจากจุดสูงสุด 52 สัปดาห์แล้ว -63.5% · ยังไม่พบธงแดงรุนแรงในงบย้อนหลัง — แรงกดดันหลักมาจากภาวะตลาด/กลุ่มอุตสาหกรรม",
+        "health_th": "สุขภาพการเงินแข็งแรงมาก (ไฟเขียว · คะแนน 94/100) — ทำกำไรและเงินสดเข้าจริง หนี้อยู่ในเกณฑ์ปลอดภัย",
+        "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 102% · มีสัญญาขายลิเธียมระยะยาวกับค่ายรถยนต์ไฟฟ้าและผู้ผลิตแบตเตอรี่รายใหญ่ในสหรัฐฯ-ยุโรป",
+        "team_th": "นำโดย Mr. Jerry Kent Masters Jr. (CEO มืออาชีพ) · คนในถือหุ้นเอง 0.2% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (2% ของ FCF)"
+      },
+      "auto_10q_findings": [
+        {
+          "topic": "demand_revenue",
+          "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
+          "excerpt_en": "During the year ended December 31, 2025, the Company received $ 350 million from a customer for the delivery of specified amounts of spodumene and lithium salts over the next 5 years. Deferred revenue of $ 21.9 million and $ 65.6 million was recognized in Net sales during the three-month and nine-month periods ended September 30, 2026, respectively. There was no deferred rev..."
+        },
+        {
+          "topic": "margins_rd",
+          "label_th": "มาร์จิ้น & งบวิจัย R&D",
+          "excerpt_en": "(c) Other segment items are comprised of Research and development expenses excluding depreciation and amortization."
+        },
+        {
+          "topic": "inventory_wc",
+          "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
+          "excerpt_en": "The Company purchases certain of its inventory from its equity method investments (primarily the Windfield Holdings Pty. Ltd. (“Windfield”) joint venture) and eliminates the balance of intra-entity profits on purchases of such inventory that remains unsold at the balance sheet date in Inventories, specifically finished goods, and equally reduces Equity in net income of uncon..."
+        },
+        {
+          "topic": "china_geo_risk",
+          "label_th": "ความเสี่ยงจีน / ส่งออก / ภาษีศุลกากร",
+          "excerpt_en": "The Company continues to monitor the current situation in the Middle East, where our business operations have generally continued as normal with some shipping and raw material delays. However, we have experienced, and may continue to experience, increased shipping and fuel costs, as well as costs for certain raw materials, amid rising prices that could negatively impact our..."
+        },
+        {
+          "topic": "liquidity_capalloc",
+          "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
+          "excerpt_en": "• Other income, net - $ 38.0 million loss resulting from the redemption of preferred equity in a Grace subsidiary and $ 1.9 million of charges for asset retirement obligations at a site not part of our operations, partially offset by $ 19.8 million of income from PIK dividends of the preferred equity in a Grace subsidiary prior to redemption and a $ 2.4 million gain primaril..."
+        }
+      ]
     },
     {
       "ticker": "MSFT",
@@ -18213,7 +18822,7 @@
       "five_day_return_pct": -6.62,
       "twenty_day_return_pct": -18.11,
       "rel_return_5d_vs_spy_pct": -3.34,
-      "vol_ratio_20d": 0.93,
+      "vol_ratio_20d": 0.98,
       "pct_from_52w_high": -22.81,
       "triggers": [
         "Exponential pullback -22.81% from 52W high (-10% to -25%)",
@@ -18503,7 +19112,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 82036487.0,
         "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 44,
+        "days_to_earnings": 43,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 1.93,
         "inventory_usd": 1835000000,
@@ -18697,507 +19306,19 @@
         "health_th": "สุขภาพการเงินแข็งแรงมาก (ไฟเขียว · คะแนน 89/100) — ทำกำไรและเงินสดเข้าจริง หนี้อยู่ในเกณฑ์ปลอดภัย แถมยังอัดงบวิจัย R&D 9.8% เพื่อสร้างอนาคตต่อด้วย",
         "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 77% · เป็นพันธมิตรเชิงกลยุทธ์กับ OpenAI และมีองค์กร Fortune 500 เกือบทั้งโลกเป็นฐานลูกค้าประจำ",
         "team_th": "นำโดย Mr. Satya  Nadella (CEO มืออาชีพ) · คนในถือหุ้นเอง 0.1% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (17% ของ FCF)"
-      }
-    },
-    {
-      "ticker": "ALB",
-      "company": "Albemarle Corporation",
-      "sector": "Materials",
-      "industry": "Specialty Chemicals",
-      "cik": "0000915913",
-      "status": "C",
-      "price_usd": 78.18,
-      "price_asof": "2026-12-14",
-      "one_day_return_pct": -0.55,
-      "five_day_return_pct": -7.39,
-      "twenty_day_return_pct": -16.41,
-      "rel_return_5d_vs_spy_pct": -4.1,
-      "vol_ratio_20d": 0.74,
-      "pct_from_52w_high": -63.53,
-      "triggers": [
-        "52W drawdown -63.53% (<= -25%)",
-        "Recent SEC filing (8-K; latest 2026-12-07)"
-      ],
-      "discovery_lanes": [
-        "1. Valuation Compression",
-        "5. Capital Allocation / Event"
-      ],
-      "valuation_status": "not_ready",
-      "fair_value_bear": null,
-      "fair_value_base": null,
-      "fair_value_bull": null,
-      "business_thesis": null,
-      "variant_perception": null,
-      "falsifiers": [],
-      "value_trap_flags": [],
-      "evidence_urls": [
-        "https://www.sec.gov/Archives/edgar/data/915913/000091591326000136/alb-20261204.htm"
-      ],
-      "latest_10q_url": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000129/alb-20260930.htm",
-      "latest_10q_form": "10-Q",
-      "latest_10q_date": "2026-11-04",
-      "sec_fundamentals_snapshot": {
-        "revenue": {
-          "value": 4725141000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "tag": "Revenues",
-          "stale": false,
-          "start_date": "2026-01-01",
-          "period_days": 273,
-          "period_type": "ytd_9m"
+      },
+      "auto_10q_findings": [
+        {
+          "topic": "demand_revenue",
+          "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
+          "excerpt_en": "Preparing financial statements requires management to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenue, and expenses. Examples of estimates and assumptions include: for revenue recognition, determining the nature and timing of satisfaction of performance obligations, and determining the standalone selling price of performance ob..."
         },
-        "operating_income": {
-          "value": 834610000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "tag": "OperatingIncomeLoss",
-          "stale": false,
-          "start_date": "2026-01-01",
-          "period_days": 273,
-          "period_type": "ytd_9m"
-        },
-        "net_income": {
-          "value": 1095805000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "tag": "NetIncomeLoss",
-          "stale": false,
-          "start_date": "2026-01-01",
-          "period_days": 273,
-          "period_type": "ytd_9m"
-        },
-        "cfo": {
-          "value": 1462037000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "tag": "NetCashProvidedByUsedInOperatingActivities",
-          "stale": false,
-          "start_date": "2026-01-01",
-          "period_days": 273,
-          "period_type": "ytd_9m"
-        },
-        "capex": {
-          "value": 250781000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
-          "stale": false,
-          "start_date": "2026-01-01",
-          "period_days": 273,
-          "period_type": "ytd_9m"
-        },
-        "cash": {
-          "value": 1845999000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "tag": "CashAndCashEquivalentsAtCarryingValue",
-          "stale": false
-        },
-        "long_term_debt": {
-          "value": 1806750000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "tag": "LongTermDebtNoncurrent",
-          "stale": false
-        },
-        "sbc": {
-          "value": 24220000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "tag": "ShareBasedCompensation",
-          "stale": false,
-          "start_date": "2026-01-01",
-          "period_days": 273,
-          "period_type": "ytd_9m"
-        },
-        "inventory": {
-          "value": 1392595000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "tag": "InventoryNet",
-          "stale": false
-        },
-        "accounts_receivable": {
-          "value": 606375000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "tag": "AccountsReceivableNetCurrent",
-          "stale": false
-        },
-        "research_and_development": {
-          "value": 21010000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "tag": "ResearchAndDevelopmentExpense",
-          "stale": false,
-          "start_date": "2026-01-01",
-          "period_days": 273,
-          "period_type": "ytd_9m"
-        },
-        "gross_profit": {
-          "value": 1391991000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "tag": "GrossProfit",
-          "stale": false,
-          "start_date": "2026-01-01",
-          "period_days": 273,
-          "period_type": "ytd_9m"
-        },
-        "cost_of_revenue": {
-          "value": 3333150000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "tag": "CostOfRevenue",
-          "stale": false,
-          "start_date": "2026-01-01",
-          "period_days": 273,
-          "period_type": "ytd_9m"
-        },
-        "ppe_net": {
-          "value": 8383981000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "tag": "PropertyPlantAndEquipmentNet",
-          "stale": false
-        },
-        "intangible_assets": {
-          "value": 198105000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "tag": "IntangibleAssetsNetExcludingGoodwill",
-          "stale": false
-        },
-        "goodwill": {
-          "value": 1485728000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "tag": "Goodwill",
-          "stale": false
-        },
-        "fcf": {
-          "value": 1211256000,
-          "start_date": "2026-01-01",
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "period_days": 273,
-          "period_type": "ytd_9m",
-          "stale": false
-        },
-        "fcf_after_sbc": {
-          "value": 1187036000,
-          "start_date": "2026-01-01",
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "period_days": 273,
-          "period_type": "ytd_9m",
-          "stale": false
-        },
-        "net_debt": {
-          "value": -39249000,
-          "end_date": "2026-09-30",
-          "filing_date": "2026-11-04",
-          "form": "10-Q",
-          "stale": false
+        {
+          "topic": "inventory_wc",
+          "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
+          "excerpt_en": "As of September 30, 2026 and June 30, 2026, long-term accounts receivable, net of allowance for doubtful accounts, was $ 5.6 billion and $ 5.5 billion, respectively, and is included in other long-term assets in our consolidated balance sheets."
         }
-      },
-      "sec_missing_fields": [],
-      "quality_assessment": {
-        "traffic_light": "GREEN",
-        "traffic_light_label_th": "🟢 น่าเจาะลึก (พื้นฐานแกร่ง)",
-        "capital_allocation_regime": "cash_compounder",
-        "capital_allocation_label_th": "🟢 เครื่องจักรผลิตเงินสดยั่งยืน (Cash Compounder)",
-        "quality_score": 94,
-        "priority_rank_score": 87.44,
-        "metrics": {
-          "operating_margin_pct": 17.66,
-          "cfo_margin_pct": 30.94,
-          "cash_conversion_ratio": 1.33,
-          "cfo_to_operating_income": 1.75,
-          "fcf_margin_pct": 25.63,
-          "sbc_pct_of_fcf": 2.0,
-          "sbc_pct_of_cfo": 1.66,
-          "net_debt_usd": -39249000.0,
-          "net_debt_to_cfo_annualized": -0.02,
-          "capex_pct_of_cfo": 17.15,
-          "data_freshness": "fresh"
-        },
-        "fake_rich_checks": [
-          {
-            "check_th": "กำไรจริงเป็นเงินสดไหม (Cash Conversion: CFO / Net Income)",
-            "status": "pass",
-            "detail_th": "CFO/Net Income = 1.33x (>= 0.80x) กำไรแปลงเป็นเงินสดได้ดี"
-          },
-          {
-            "check_th": "กระแสเงินสดอิสระจริงหลังหักหุ้นพนักงาน (True FCF = FCF - SBC)",
-            "status": "pass",
-            "detail_th": "True FCF เป็นบวกแข็งแรง ($1.19B) และ SBC เพียง 2.0% ของ FCF"
-          },
-          {
-            "check_th": "ฐานะหนี้สินปลอดภัยไหม (Net Debt vs Cash / CFO)",
-            "status": "pass",
-            "detail_th": "เงินสดมากกว่าหนี้ระยะยาว (Net Cash $39.2M) งบดุลปลอดภัยสูง"
-          },
-          {
-            "check_th": "อัตรากำไรจากการดำเนินงานแข็งแรงไหม (Operating Margin)",
-            "status": "pass",
-            "detail_th": "Operating Margin แข็งแรงที่ 17.7% (>= 12%) สะท้อนคุณภาพธุรกิจหลัก"
-          },
-          {
-            "check_th": "ความสดใหม่และความครบถ้วนของงบ SEC (Data Freshness & Completeness)",
-            "status": "pass",
-            "detail_th": "ข้อมูลงบ SEC ครบถ้วนและสดใหม่ (งวดล่าสุด 2026-09-30)"
-          }
-        ],
-        "strengths_th": [
-          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.33x)",
-          "สร้าง True FCF หลังหัก SBC ได้จริง ($1.19B)",
-          "งบดุลแกร่ง มีเงินสดสุทธิ ($39.2M)",
-          "Operating Margin แข็งแรง (17.7%)"
-        ],
-        "red_flags_th": [],
-        "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า"
-      },
-      "valuation_anchors": {
-        "market_cap_usd": 9226009600.0,
-        "forward_pe": 11.56,
-        "trailing_pe": 18.84,
-        "forward_eps": 6.77,
-        "trailing_eps": 4.15,
-        "implied_forward_eps_growth_pct": 63.13,
-        "revenue_growth_yoy_pct": 18.8,
-        "earnings_growth_yoy_pct": null,
-        "gross_margin_pct": 26.2,
-        "insider_ownership_pct": 0.2,
-        "institutional_ownership_pct": 102.2,
-        "ceo_name": "Mr. Jerry Kent Masters Jr.",
-        "ceo_title": "Chairman & CEO",
-        "founder_led": false,
-        "roe_pct": 7.0,
-        "roa_pct": 4.0,
-        "say_do_beats_4q": 3,
-        "say_do_total_4q": 4,
-        "say_do_avg_surprise_pct": 33.4,
-        "form4_buys_6m": 0,
-        "form4_sells_6m": 0,
-        "form4_buy_value_usd": 0.0,
-        "form4_sell_value_usd": 0.0,
-        "next_earnings_date": "2027-02-10",
-        "days_to_earnings": 58,
-        "source": "yfinance_consensus",
-        "true_fcf_yield_pct": 17.2,
-        "inventory_usd": 1392595000,
-        "accounts_receivable_usd": 606375000
-      },
-      "morningstar_lens": {
-        "moat_proxy": "Narrow",
-        "moat_label_th": "🛡️ Narrow Moat (คูเมืองแคบ — Proxy)",
-        "moat_why_th": "Operating Margin ดี (17.7%) แสดงถึงความได้เปรียบเชิงแข่งขันระดับหนึ่ง แต่ยังต้องเช็กว่าคู่แข่งหรือรอบวัฏจักรจะบีบมาร์จิ้นใน 3 ปีหรือไม่",
-        "uncertainty": "Very High",
-        "uncertainty_label_th": "🔥 สูงมาก (Very High)",
-        "recommended_mos_pct": "40–50%",
-        "uncertainty_why_th": "ราคาแกว่งแรงมาก (จาก 52W High -63.5%) — ตามกรอบ Morningstar ควรเผื่อส่วนลดความปลอดภัย (Margin of Safety) 40–50% จาก Fair Value ส่วนตัว",
-        "capital_allocation": "Exemplary",
-        "capital_allocation_label_th": "⭐ Exemplary (จัดสรรทุนยอดเยี่ยม)",
-        "capital_allocation_why_th": "งบดุลปลอดภัยมาก (หนี้ต่ำ/มีเงินสดสุทธิ) ลงทุนแล้วเหลือเงินสดอิสระสูง และไม่แจกหุ้นพนักงาน (SBC) เบียดบังผู้ถือหุ้น",
-        "bulls_say_th": [
-          "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.33x)",
-          "สร้าง True FCF หลังหัก SBC ได้จริง ($1.19B)",
-          "True FCF Yield สูงถึง 17.20% สูงกว่าดอกเบี้ยพันธบัตรระยะยาว — ราคาเริ่มสะท้อนส่วนลด"
-        ],
-        "bears_say_th": [
-          "มีสต็อกสินค้าคงคลังสูง ($1.39B) — ต้องเช็กใน 10-Q ว่าของขายช้าลงหรือเป็นการตุนรับออเดอร์",
-          "ราคาลงลึก -63.5% จาก 52W High อาจสะท้อนความกังวลตลาดเรื่องการเติบโตชะลอหรือคู่แข่งใหม่",
-          "สถานะยังเป็น valuation_status = not_ready — ห้ามสรุปว่าถูกจนกว่าจะทำ Fair Value และเผื่อ Margin of Safety ครบ"
-        ],
-        "methodology_note_th": "กรอบวิเคราะห์แบบ Morningstar 4 เสาหลัก (คำนวณจากงบ SEC + ราคาตลาดจริงเพื่อช่วยศึกษา ไม่ใช่บทวิเคราะห์ลิขสิทธิ์ของ Morningstar)"
-      },
-      "theme_2027": {
-        "key": "resilience",
-        "short_label_th": "Resilience",
-        "label_th": "Resilience (อุตสาหกรรม/ตั้งรับ)",
-        "macro_note_th": "ช่วยกระจายพอร์ตออกนอก Mega-Cap (ธีม Broaden ที่ 7 ธนาคารเห็นตรงกัน) — เน้นเช็กอำนาจตั้งราคาและเทียบ True FCF Yield กับพันธบัตร 10 ปี"
-      },
-      "timing_signals": {
-        "entry_state": "wait_base",
-        "entry_label_th": "รอสร้างฐาน (ยังไม่กลับตัว)",
-        "entry_reason_th": "แรงขายเริ่มชะลอแต่ราคายังต่ำกว่าแนวต้านเฉลี่ย (เทียบ MA20 -5.4%, เทียบ MA50 -14.2%) — รอจังหวะราคาปิดเหนือ MA20 หรือแบ่งเข้าทีละน้อยเมื่อราคาต่ำกว่า Fair Value ส่วนตัว",
-        "position_sizing_th": "แบ่งแผนเป็น 3 ไม้ (30% / 30% / 40%) — เริ่มไม้แรกได้เฉพาะเมื่อผ่าน Fair Value ส่วนตัวแล้ว",
-        "ta_signal_key": "wait_ma20_break",
-        "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
-        "rsi_14": 34.1,
-        "atr_14": 3.45,
-        "atr_pct": 4.41,
-        "support_20d": 76.34,
-        "resistance_20d": 91.76,
-        "macd_hist": 0.016,
-        "macd_turning_up": false,
-        "stop_price": 71.17,
-        "stop_pct_from_price": -9.0,
-        "mm_tranches": [
-          {
-            "tranche": 1,
-            "alloc_pct": 25,
-            "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 76.34,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $76.34"
-          },
-          {
-            "tranche": 2,
-            "alloc_pct": 35,
-            "name_th": "ไม้ 2 · ยืนยันรถออก (35%)",
-            "trigger_price": 82.63,
-            "condition_th": "ราคาปิดยืนเหนือ MA20 ($82.63) ได้ 2 วันติดพร้อมวอลุ่มรับซื้อ (ยืนยันการกลับตัว)"
-          },
-          {
-            "tranche": 3,
-            "alloc_pct": 40,
-            "name_th": "ไม้ 3 · เต็มสัดส่วน (40%)",
-            "trigger_price": 91.07,
-            "condition_th": "ยืนเหนือ MA50 ($91.07) หรือย่อทดสอบ $82.63 แล้วไม่หลุด (Higher Low)"
-          }
-        ],
-        "ma_20d": 82.63,
-        "ma_50d": 91.07,
-        "ma_200d": 136.24,
-        "pct_vs_ma20": -5.39,
-        "pct_vs_ma50": -14.15,
-        "pct_vs_ma200": -42.62,
-        "below_ma200": true,
-        "exit_rules_th": [
-          {
-            "type": "stop_thesis",
-            "label_th": "จุดขายตัดขาดทุน (พื้นฐานเปลี่ยน)",
-            "trigger_th": "งบ 10-Q ถัดไป True FCF พลิกติดลบ หรือหนี้สุทธิพุ่งเกิน 3x CFO → ตัดใจออกทันที"
-          },
-          {
-            "type": "stop_risk",
-            "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $71.17 (-9.0%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
-          },
-          {
-            "type": "take_profit",
-            "label_th": "จุดแบ่งขายทำกำไร (Trim / Lock Profit)",
-            "trigger_th": "เมื่อราคาวิ่งเกิน Fair Value ส่วนตัว +20–30% หรือพุ่งห่าง $136.24 เกิน +35% → ทยอยรินขาย 25–50%"
-          }
-        ],
-        "governance_note_th": "สัญญาณจังหวะเข้า–ออกช่วยคุมความเสี่ยงเท่านั้น ไม่ใช่คำสั่งซื้อทันที (ต้องกรอก Fair Value ส่วนตัวใน Watchlist ก่อนเสมอ)"
-      },
-      "business_anatomy": {
-        "is_builder_visionary": false,
-        "builder_badge_th": null,
-        "builder_note_th": null,
-        "what_they_sell_th": "ผลิตอุปกรณ์โครงสร้างพื้นฐาน พลังงาน วัตถุดิบ หรือบริการวิศวกรรมในกลุ่ม Specialty Chemicals",
-        "how_they_make_money_th": "ขายสินค้า/โครงการตามสัญญาระยะยาว + รายได้ประจำจากบริการซ่อมบำรุงและอะไหล่",
-        "where_money_goes_th": "ต้นทุนขาย/ผลิต 70% ของรายได้ · วิจัยพัฒนา (R&D) 0.4% ($21M) · ลงทุนเครื่องจักร/โครงสร้าง (CapEx) 5.3%",
-        "tangible_vs_intangible": {
-          "ppe_net_usd": 8383981000.0,
-          "intangible_assets_usd": 198105000.0,
-          "goodwill_usd": 1485728000.0,
-          "rd_usd": 21010000.0,
-          "rd_pct_of_revenue": 0.4,
-          "gross_margin_pct": 29.5,
-          "asset_profile_th": "เน้นสินทรัพย์จับต้องได้ (โรงงาน/โครงข่าย/เครื่องจักร)",
-          "ip_patent_moat_th": "จุดแข็งอยู่ที่โรงงาน/โครงข่ายที่สร้างใหม่ได้ยาก (Tangible Assets) + มาตรฐานวิศวกรรมและขนาดเศรษฐกิจ",
-          "research_pipeline_th": "เช็กยอดงานในมือ (Backlog), อัตราการขยายกำลังผลิต และประสิทธิภาพการลงทุน (CapEx ROI)"
-        },
-        "leadership": {
-          "ceo_name": "Mr. Jerry Kent Masters Jr.",
-          "ceo_title": "Chairman & CEO",
-          "founder_led": false,
-          "archetype_th": "Steward / Professional CEO",
-          "insider_ownership_pct": 0.2,
-          "institutional_ownership_pct": 102.2,
-          "leadership_verdict_th": "บริหารโดยผู้บริหารมืออาชีพ (Professional CEO) — เน้นตรวจวินัยจัดสรรเงินทุน (ROIC/Buyback) ในงบ 10-Q",
-          "skin_in_game_th": "คนในถือหุ้น 0.2% (มาตรฐานบริษัทใหญ่) — ต้องดูวินัยการซื้อหุ้นคืนและปันผลประกอบ",
-          "capital_allocation_th": "วินัยดีมาก: สร้างกระแสเงินสดอิสระได้จริง คุมหนี้ต่ำ มีศักยภาพคืนเงินผู้ถือหุ้นหรือลงทุนต่อยอดได้เอง",
-          "ceo_track_record_th": "นำโดย Mr. Jerry Kent Masters Jr. — แนะนำตรวจประวัติการทำได้ตามเป้า (Say-Do Ratio) ใน Earnings Call 4 ไตรมาสล่าสุด",
-          "diligence_results": [
-            {
-              "key": "say_do",
-              "label_th": "Say-Do Ratio (4 ไตรมาสล่าสุด)",
-              "status": "pass",
-              "answer_th": "ทำได้ตาม/เกินเป้า 3/4 ไตรมาสล่าสุด (เฉลี่ย +33.4%) — ผู้บริหารส่งมอบผลงานตรงตามที่สัญญา"
-            },
-            {
-              "key": "form4",
-              "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
-              "status": "neutral",
-              "answer_th": "ไม่พบรายการซื้อขายเงินสดของคนใน (Form 4) ในช่วง 6 เดือนล่าสุด"
-            },
-            {
-              "key": "capital_efficiency",
-              "label_th": "ประสิทธิภาพเงินทุน (ROE / ROA)",
-              "status": "neutral",
-              "answer_th": "ROE 7.0% · ROA 4.0% — ประสิทธิภาพเงินทุนระดับปานกลาง"
-            },
-            {
-              "key": "crisis_test",
-              "label_th": "บททดสอบวิกฤต & จุดจับตา CEO",
-              "status": "pass",
-              "answer_th": "งบดุลแกร่ง (เงินสดรับมือหนี้ได้ดี) ช่วยให้ผู้บริหารมีเกราะกันกระแทกยามตลาดผันผวน"
-            }
-          ]
-        }
-      },
-      "conviction_assessment": {
-        "conviction_score": 39,
-        "total_score": 72,
-        "weight_label_th": "สูตรมาตรฐาน (งบ SEC 60% + อนาคต & ผู้บริหาร 40%)",
-        "pillars": [
-          {
-            "key": "leadership",
-            "label_th": "ผู้บริหาร & Skin in the Game",
-            "score": 13,
-            "max": 25
-          },
-          {
-            "key": "ip_rd",
-            "label_th": "สิทธิบัตร/IP & งบวิจัย R&D",
-            "score": 0,
-            "max": 25
-          },
-          {
-            "key": "future_tam",
-            "label_th": "ขนาดตลาดอนาคต (2035 TAM)",
-            "score": 6,
-            "max": 25
-          },
-          {
-            "key": "growth_backers",
-            "label_th": "การเติบโต & แรงหนุนสถาบัน",
-            "score": 20,
-            "max": 25
-          }
-        ]
-      },
-      "life_story": {
-        "origin_growth_th": "Albemarle Corporation เป็นบริษัทจดทะเบียนในตลาดสหรัฐฯ กลุ่ม Materials (Specialty Chemicals) ที่เติบโตจนผ่านเกณฑ์เข้าสู่จักรวาลบริษัทชั้นนำและสร้างฐานรายได้ในอุตสาหกรรมเฉพาะทางของตัวเอง",
-        "hardships_th": "ผ่านวัฏจักรดอกเบี้ยขาขึ้นและแรงกดดันเงินเฟ้อช่วงปี 2022–2025 มาได้จนยังยืนหยัดในกลุ่มบริษัทขนาดใหญ่ (แนะนำเช็กประวัติการผ่านวิกฤตและหนี้สินย้อนหลัง 5 ปีเพิ่มเติมในรายงาน 10-K)",
-        "current_challenge_th": "ราคาหุ้นกำลังถูกตลาดเทขายลงมาจากจุดสูงสุด 52 สัปดาห์แล้ว -63.5% · ยังไม่พบธงแดงรุนแรงในงบย้อนหลัง — แรงกดดันหลักมาจากภาวะตลาด/กลุ่มอุตสาหกรรม",
-        "health_th": "สุขภาพการเงินแข็งแรงมาก (ไฟเขียว · คะแนน 94/100) — ทำกำไรและเงินสดเข้าจริง หนี้อยู่ในเกณฑ์ปลอดภัย",
-        "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 102%",
-        "team_th": "นำโดย Mr. Jerry Kent Masters Jr. (CEO มืออาชีพ) · คนในถือหุ้นเอง 0.2% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (2% ของ FCF)"
-      }
+      ]
     },
     {
       "ticker": "STLD",
@@ -19470,10 +19591,10 @@
       "valuation_anchors": {
         "market_cap_usd": 29363644416.0,
         "forward_pe": 8.65,
-        "trailing_pe": 15.25,
+        "trailing_pe": 15.43,
         "forward_eps": 23.87,
-        "trailing_eps": 13.54,
-        "implied_forward_eps_growth_pct": 76.29,
+        "trailing_eps": 13.38,
+        "implied_forward_eps_growth_pct": 78.4,
         "revenue_growth_yoy_pct": 34.8,
         "earnings_growth_yoy_pct": 92.0,
         "gross_margin_pct": 15.9,
@@ -19492,7 +19613,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 12445466.0,
         "next_earnings_date": "2027-01-25",
-        "days_to_earnings": 42,
+        "days_to_earnings": 41,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 4.39,
         "inventory_usd": 4249059000,
@@ -19512,7 +19633,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 0.84x)",
           "สร้าง True FCF หลังหัก SBC ได้จริง ($964.6M)",
-          "Forward P/E อยู่ที่ 8.7x พร้อมคาดการณ์กำไรปีหน้าโต +76.3% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 8.7x พร้อมคาดการณ์กำไรปีหน้าโต +78.4% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "มีสต็อกสินค้าคงคลังสูง ($4.25B) — ต้องเช็กใน 10-Q ว่าของขายช้าลงหรือเป็นการตุนรับออเดอร์",
@@ -19686,7 +19807,24 @@
         "health_th": "สุขภาพการเงินแข็งแรงมาก (ไฟเขียว · คะแนน 80/100) — ทำกำไรและเงินสดเข้าจริง หนี้อยู่ในเกณฑ์ปลอดภัย",
         "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 86% · ได้ประโยชน์จากนโยบายผลิตในสหรัฐฯ (Reshoring) และโครงสร้างพื้นฐานอุตสาหกรรมอเมริกาเหนือ",
         "team_th": "นำโดย Mr. Mark D. Millett (ผู้ก่อตั้งนำทัพเอง (Founder-Led)) · คนในถือหุ้นเอง 6.6% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (5% ของ FCF)"
-      }
+      },
+      "auto_10q_findings": [
+        {
+          "topic": "demand_revenue",
+          "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
+          "excerpt_en": "Steel Fabrication Operations Segment. Steel fabrication operations include the company’s New Millennium Building Systems joist and deck plants located throughout the US, and in Northern Mexico. Revenues from these plants are generated from the fabrication of steel joists, joist girders and steel deck systems used within the non-residential construction industry."
+        },
+        {
+          "topic": "inventory_wc",
+          "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
+          "excerpt_en": "Inventories are stated at lower of cost or net realizable value. Cost is determined using a weighted average cost method for raw materials (including scrap, purchased steel substrate and aluminum slabs) and supplies, and on a first-in, first-out basis for other inventory. Inventory consisted of the following (in thousands):"
+        },
+        {
+          "topic": "liquidity_capalloc",
+          "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
+          "excerpt_en": "Other. Other operations consist of subsidiary operations that are below the company’s quantitative thresholds required for reportable segments and primarily consists of a joint venture and the company’s idled Minnesota ironmaking operations. Also included in “Other” are certain unallocated corporate accounts, such as the company’s senior unsecured credit facility, senior not..."
+        }
+      ]
     },
     {
       "ticker": "CRM",
@@ -19701,7 +19839,7 @@
       "five_day_return_pct": -8.72,
       "twenty_day_return_pct": -24.49,
       "rel_return_5d_vs_spy_pct": -5.43,
-      "vol_ratio_20d": 0.79,
+      "vol_ratio_20d": 0.81,
       "pct_from_52w_high": -37.79,
       "triggers": [
         "52W drawdown -37.79% (<= -25%)",
@@ -19988,7 +20126,7 @@
         "form4_buy_value_usd": 999451.0,
         "form4_sell_value_usd": 26550005.0,
         "next_earnings_date": "2027-02-24",
-        "days_to_earnings": 72,
+        "days_to_earnings": 71,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 6.5,
         "inventory_usd": null,
@@ -20198,7 +20336,7 @@
       "five_day_return_pct": -7.56,
       "twenty_day_return_pct": -10.9,
       "rel_return_5d_vs_spy_pct": -4.27,
-      "vol_ratio_20d": 1.42,
+      "vol_ratio_20d": 1.43,
       "pct_from_52w_high": -60.13,
       "triggers": [
         "52W drawdown -60.13% (<= -25%)",
@@ -20492,7 +20630,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 27736886.0,
         "next_earnings_date": "2027-03-11",
-        "days_to_earnings": 87,
+        "days_to_earnings": 86,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 1.29,
         "inventory_usd": 835552000,
@@ -20961,7 +21099,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-01-15",
-        "days_to_earnings": 32,
+        "days_to_earnings": 31,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 4.37,
         "inventory_usd": 42209000,
@@ -21440,7 +21578,7 @@
         "form4_buy_value_usd": 138136.0,
         "form4_sell_value_usd": 1371952.0,
         "next_earnings_date": "2027-02-25",
-        "days_to_earnings": 73,
+        "days_to_earnings": 72,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 1.99,
         "inventory_usd": 775000000,
@@ -21484,7 +21622,7 @@
         "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
         "rsi_14": 39.8,
         "atr_14": 6.05,
-        "atr_pct": 5.88,
+        "atr_pct": 5.89,
         "support_20d": 102.13,
         "resistance_20d": 122.69,
         "macd_hist": -0.992,
@@ -21924,7 +22062,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 3485642.0,
         "next_earnings_date": "2027-01-26",
-        "days_to_earnings": 43,
+        "days_to_earnings": 42,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 3646000000,
@@ -22134,7 +22272,7 @@
       "five_day_return_pct": -8.75,
       "twenty_day_return_pct": -18.9,
       "rel_return_5d_vs_spy_pct": -5.46,
-      "vol_ratio_20d": 2.42,
+      "vol_ratio_20d": 2.43,
       "pct_from_52w_high": -31.46,
       "triggers": [
         "52W drawdown -31.46% (<= -25%)"
@@ -22367,7 +22505,7 @@
         "form4_buy_value_usd": 199834.0,
         "form4_sell_value_usd": 1009698.0,
         "next_earnings_date": "2027-01-21",
-        "days_to_earnings": 38,
+        "days_to_earnings": 37,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 10.14,
         "inventory_usd": null,
@@ -22409,7 +22547,7 @@
         "ta_signal_label_th": "Oversold เริ่มแผ่ว (จ้องไม้ 1 กันตกรถ)",
         "rsi_14": 22.7,
         "atr_14": 0.45,
-        "atr_pct": 3.49,
+        "atr_pct": 3.5,
         "support_20d": 12.59,
         "resistance_20d": 15.87,
         "macd_hist": -0.178,
@@ -22851,7 +22989,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 22979434.0,
         "next_earnings_date": "2027-02-04",
-        "days_to_earnings": 52,
+        "days_to_earnings": 51,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 927670000,
@@ -22894,13 +23032,13 @@
         "ta_signal_key": "wait_stop_falling",
         "ta_signal_label_th": "กำลังทิ้งตัว (รอหยุดไหลก่อนเปิดไม้ 1)",
         "rsi_14": 44.3,
-        "atr_14": 18.75,
+        "atr_14": 18.76,
         "atr_pct": 10.62,
         "support_20d": 136.88,
         "resistance_20d": 234.15,
         "macd_hist": -0.004,
         "macd_turning_up": false,
-        "stop_price": 108.75,
+        "stop_price": 108.74,
         "stop_pct_from_price": -38.4,
         "mm_tranches": [
           {
@@ -22941,7 +23079,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $108.75 (-38.4%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $108.74 (-38.4%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -23311,10 +23449,10 @@
       "valuation_anchors": {
         "market_cap_usd": 7614571008.0,
         "forward_pe": 20.97,
-        "trailing_pe": 53.44,
+        "trailing_pe": 55.09,
         "forward_eps": 7.7,
-        "trailing_eps": 3.02,
-        "implied_forward_eps_growth_pct": 154.97,
+        "trailing_eps": 2.93,
+        "implied_forward_eps_growth_pct": 162.8,
         "revenue_growth_yoy_pct": 13.7,
         "earnings_growth_yoy_pct": -90.9,
         "gross_margin_pct": 72.8,
@@ -23333,7 +23471,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 20260605.0,
         "next_earnings_date": "2027-02-25",
-        "days_to_earnings": 73,
+        "days_to_earnings": 72,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 3.34,
         "inventory_usd": null,
@@ -23352,7 +23490,7 @@
         "capital_allocation_why_th": "งบดุลยังคุมได้ แต่กำลังลงทุนหนักหรือมีประเด็น SBC/ลูกหนี้ที่ต้องติดตามว่าเม็ดเงินที่ลงทุนไปจะสร้างผลตอบแทน (ROIC) คุ้มค่าไหม",
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 3.17x)",
-          "Forward P/E อยู่ที่ 21.0x พร้อมคาดการณ์กำไรปีหน้าโต +155.0% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 21.0x พร้อมคาดการณ์กำไรปีหน้าโต +162.8% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "SBC ค่อนข้างสูง (38.8% ของ FCF)",
@@ -23809,7 +23947,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 140488498.0,
         "next_earnings_date": "2027-02-11",
-        "days_to_earnings": 59,
+        "days_to_earnings": 58,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -24275,10 +24413,10 @@
       "valuation_anchors": {
         "market_cap_usd": 10075419648.0,
         "forward_pe": 11.63,
-        "trailing_pe": 20.84,
+        "trailing_pe": 21.53,
         "forward_eps": 12.29,
-        "trailing_eps": 6.86,
-        "implied_forward_eps_growth_pct": 79.15,
+        "trailing_eps": 6.64,
+        "implied_forward_eps_growth_pct": 85.09,
         "revenue_growth_yoy_pct": 1.9,
         "earnings_growth_yoy_pct": 143.6,
         "gross_margin_pct": 71.5,
@@ -24297,7 +24435,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-03",
-        "days_to_earnings": 51,
+        "days_to_earnings": 50,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 3.84,
         "inventory_usd": 224654000,
@@ -24317,7 +24455,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.48x)",
           "Operating Margin แข็งแรง (14.9%)",
-          "Forward P/E อยู่ที่ 11.6x พร้อมคาดการณ์กำไรปีหน้าโต +79.2% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 11.6x พร้อมคาดการณ์กำไรปีหน้าโต +85.1% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "SBC ค่อนข้างสูง (30.2% ของ FCF)",
@@ -24339,21 +24477,21 @@
         "ta_signal_key": "wait_stop_falling",
         "ta_signal_label_th": "กำลังทิ้งตัว (รอหยุดไหลก่อนเปิดไม้ 1)",
         "rsi_14": 33.2,
-        "atr_14": 5.43,
-        "atr_pct": 3.8,
-        "support_20d": 142.85,
+        "atr_14": 5.45,
+        "atr_pct": 3.81,
+        "support_20d": 142.83,
         "resistance_20d": 168.99,
         "macd_hist": -2.212,
         "macd_turning_up": false,
-        "stop_price": 134.7,
+        "stop_price": 134.66,
         "stop_pct_from_price": -5.8,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 142.85,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $142.85"
+            "trigger_price": 142.83,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $142.83"
           },
           {
             "tranche": 2,
@@ -24386,7 +24524,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $134.70 (-5.8%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $134.66 (-5.8%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -24742,7 +24880,7 @@
         "form4_buy_value_usd": 54721.0,
         "form4_sell_value_usd": 12066284.0,
         "next_earnings_date": "2027-01-28",
-        "days_to_earnings": 45,
+        "days_to_earnings": 44,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 3.46,
         "inventory_usd": null,
@@ -24951,7 +25089,7 @@
       "five_day_return_pct": -7.05,
       "twenty_day_return_pct": -16.76,
       "rel_return_5d_vs_spy_pct": -3.76,
-      "vol_ratio_20d": 1.12,
+      "vol_ratio_20d": 1.15,
       "pct_from_52w_high": -28.82,
       "triggers": [
         "52W drawdown -28.82% (<= -25%)"
@@ -25188,10 +25326,10 @@
       "valuation_anchors": {
         "market_cap_usd": 93719560192.0,
         "forward_pe": 6.34,
-        "trailing_pe": 6.82,
+        "trailing_pe": 6.89,
         "forward_eps": 54.3,
-        "trailing_eps": 50.47,
-        "implied_forward_eps_growth_pct": 7.59,
+        "trailing_eps": 49.96,
+        "implied_forward_eps_growth_pct": 8.69,
         "revenue_growth_yoy_pct": 60.9,
         "earnings_growth_yoy_pct": 489.6,
         "gross_margin_pct": 16.2,
@@ -25210,7 +25348,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 10771527.0,
         "next_earnings_date": "2027-02-02",
-        "days_to_earnings": 50,
+        "days_to_earnings": 49,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 10196000000,
@@ -25252,13 +25390,13 @@
         "ta_signal_key": "wait_ma20_break",
         "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
         "rsi_14": 33.0,
-        "atr_14": 14.33,
-        "atr_pct": 4.16,
+        "atr_14": 14.35,
+        "atr_pct": 4.17,
         "support_20d": 337.98,
         "resistance_20d": 409.93,
         "macd_hist": -0.519,
         "macd_turning_up": false,
-        "stop_price": 316.49,
+        "stop_price": 316.46,
         "stop_pct_from_price": -8.1,
         "mm_tranches": [
           {
@@ -25299,7 +25437,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $316.49 (-8.1%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $316.46 (-8.1%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -25647,10 +25785,10 @@
       "valuation_anchors": {
         "market_cap_usd": 69996175360.0,
         "forward_pe": 11.84,
-        "trailing_pe": 20.5,
+        "trailing_pe": 21.49,
         "forward_eps": 4.12,
-        "trailing_eps": 2.38,
-        "implied_forward_eps_growth_pct": 73.11,
+        "trailing_eps": 2.27,
+        "implied_forward_eps_growth_pct": 81.5,
         "revenue_growth_yoy_pct": 8.2,
         "earnings_growth_yoy_pct": 76.1,
         "gross_margin_pct": 38.9,
@@ -25669,7 +25807,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 8386947.0,
         "next_earnings_date": "2027-01-21",
-        "days_to_earnings": 38,
+        "days_to_earnings": 37,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -25689,7 +25827,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.82x)",
           "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 0.46x)",
-          "Forward P/E อยู่ที่ 11.8x พร้อมคาดการณ์กำไรปีหน้าโต +73.1% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 11.8x พร้อมคาดการณ์กำไรปีหน้าโต +81.5% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "ราคาลงลึก -38.8% จาก 52W High อาจสะท้อนความกังวลตลาดเรื่องการเติบโตชะลอหรือคู่แข่งใหม่",
@@ -25711,13 +25849,13 @@
         "ta_signal_key": "wait_ma20_break",
         "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
         "rsi_14": 35.4,
-        "atr_14": 2.48,
+        "atr_14": 2.49,
         "atr_pct": 5.09,
         "support_20d": 45.39,
         "resistance_20d": 57.62,
         "macd_hist": 0.398,
         "macd_turning_up": false,
-        "stop_price": 41.67,
+        "stop_price": 41.66,
         "stop_pct_from_price": -14.6,
         "mm_tranches": [
           {
@@ -25758,7 +25896,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $41.67 (-14.6%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $41.66 (-14.6%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -26147,7 +26285,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-01-28",
-        "days_to_earnings": 45,
+        "days_to_earnings": 44,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 7024000000,
@@ -26552,10 +26690,10 @@
       "valuation_anchors": {
         "market_cap_usd": 22540118016.0,
         "forward_pe": 8.27,
-        "trailing_pe": 10.86,
+        "trailing_pe": 11.06,
         "forward_eps": 6.5,
-        "trailing_eps": 4.95,
-        "implied_forward_eps_growth_pct": 31.31,
+        "trailing_eps": 4.86,
+        "implied_forward_eps_growth_pct": 33.74,
         "revenue_growth_yoy_pct": 11.9,
         "earnings_growth_yoy_pct": 34.3,
         "gross_margin_pct": 0.0,
@@ -26574,7 +26712,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 9323624.0,
         "next_earnings_date": "2027-01-15",
-        "days_to_earnings": 32,
+        "days_to_earnings": 31,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -26594,7 +26732,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 0.81x)",
           "ภาระหนี้อยู่ในระดับปลอดภัย (Net Debt/CFO 2.14x)",
-          "Forward P/E อยู่ที่ 8.3x พร้อมคาดการณ์กำไรปีหน้าโต +31.3% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 8.3x พร้อมคาดการณ์กำไรปีหน้าโต +33.7% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "สถานะยังเป็น valuation_status = not_ready — ห้ามสรุปว่าถูกจนกว่าจะทำ Fair Value และเผื่อ Margin of Safety ครบ"
@@ -26982,7 +27120,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 422535.0,
         "next_earnings_date": "2027-02-08",
-        "days_to_earnings": 56,
+        "days_to_earnings": 55,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -27190,7 +27328,7 @@
       "five_day_return_pct": -6.59,
       "twenty_day_return_pct": -23.73,
       "rel_return_5d_vs_spy_pct": -3.3,
-      "vol_ratio_20d": 1.24,
+      "vol_ratio_20d": 1.25,
       "pct_from_52w_high": -54.92,
       "triggers": [
         "52W drawdown -54.92% (<= -25%)"
@@ -27473,7 +27611,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 2363136.0,
         "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 44,
+        "days_to_earnings": 43,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 1.52,
         "inventory_usd": null,
@@ -27679,14 +27817,14 @@
       "status": "C",
       "price_usd": 659.14,
       "price_asof": "2026-12-14",
-      "one_day_return_pct": -4.1,
-      "five_day_return_pct": 1.31,
-      "twenty_day_return_pct": 2.72,
-      "rel_return_5d_vs_spy_pct": 4.6,
+      "one_day_return_pct": -4.03,
+      "five_day_return_pct": 1.39,
+      "twenty_day_return_pct": 2.8,
+      "rel_return_5d_vs_spy_pct": 4.68,
       "vol_ratio_20d": 1.07,
-      "pct_from_52w_high": -15.23,
+      "pct_from_52w_high": -15.17,
       "triggers": [
-        "Exponential pullback -15.23% from 52W high (-10% to -25%)",
+        "Exponential pullback -15.17% from 52W high (-10% to -25%)",
         "Recent SEC filing (8-K; latest 2026-12-08)"
       ],
       "discovery_lanes": [
@@ -27959,7 +28097,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 141356115.0,
         "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 44,
+        "days_to_earnings": 43,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -0.57,
         "inventory_usd": null,
@@ -28000,44 +28138,44 @@
         "position_sizing_th": "แบ่งแผนเป็น 3 ไม้ (30% / 30% / 40%) เพื่อลดความเสี่ยงจับจังหวะผิด",
         "ta_signal_key": "tranche_1_2_ready",
         "ta_signal_label_th": "รถเริ่มออก (โซนไม้ 1–2)",
-        "rsi_14": 54.5,
-        "atr_14": 26.59,
+        "rsi_14": 54.6,
+        "atr_14": 26.57,
         "atr_pct": 4.03,
-        "support_20d": 558.68,
+        "support_20d": 558.25,
         "resistance_20d": 692.65,
-        "macd_hist": 6.83,
+        "macd_hist": 6.857,
         "macd_turning_up": false,
-        "stop_price": 518.79,
-        "stop_pct_from_price": -21.3,
+        "stop_price": 518.39,
+        "stop_pct_from_price": -21.4,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
             "trigger_price": 659.14,
-            "condition_th": "ราคายืนเหนือ $629.21 แล้ว — เปิดไม้ 1 ได้เมื่อเช็ก Fair Value ส่วนตัวผ่าน"
+            "condition_th": "ราคายืนเหนือ $628.75 แล้ว — เปิดไม้ 1 ได้เมื่อเช็ก Fair Value ส่วนตัวผ่าน"
           },
           {
             "tranche": 2,
             "alloc_pct": 35,
             "name_th": "ไม้ 2 · ยืนยันรถออก (35%)",
-            "trigger_price": 629.21,
-            "condition_th": "ราคาปิดยืนเหนือ MA20 ($629.21) ได้ 2 วันติดพร้อมวอลุ่มรับซื้อ (ยืนยันการกลับตัว)"
+            "trigger_price": 628.75,
+            "condition_th": "ราคาปิดยืนเหนือ MA20 ($628.75) ได้ 2 วันติดพร้อมวอลุ่มรับซื้อ (ยืนยันการกลับตัว)"
           },
           {
             "tranche": 3,
             "alloc_pct": 40,
             "name_th": "ไม้ 3 · เต็มสัดส่วน (40%)",
-            "trigger_price": 653.12,
-            "condition_th": "ยืนเหนือ MA50 ($653.12) หรือย่อทดสอบ $629.21 แล้วไม่หลุด (Higher Low)"
+            "trigger_price": 652.63,
+            "condition_th": "ยืนเหนือ MA50 ($652.63) หรือย่อทดสอบ $628.75 แล้วไม่หลุด (Higher Low)"
           }
         ],
-        "ma_20d": 629.21,
-        "ma_50d": 653.12,
-        "ma_200d": 626.92,
-        "pct_vs_ma20": 4.76,
-        "pct_vs_ma50": 0.92,
-        "pct_vs_ma200": 5.14,
+        "ma_20d": 628.75,
+        "ma_50d": 652.63,
+        "ma_200d": 626.44,
+        "pct_vs_ma20": 4.83,
+        "pct_vs_ma50": 1.0,
+        "pct_vs_ma200": 5.22,
         "below_ma200": false,
         "exit_rules_th": [
           {
@@ -28048,12 +28186,12 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $518.79 (-21.3%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $518.39 (-21.4%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
             "label_th": "จุดแบ่งขายทำกำไร (Trim / Lock Profit)",
-            "trigger_th": "เมื่อราคาวิ่งเกิน Fair Value ส่วนตัว +20–30% หรือพุ่งห่าง $626.92 เกิน +35% → ทยอยรินขาย 25–50%"
+            "trigger_th": "เมื่อราคาวิ่งเกิน Fair Value ส่วนตัว +20–30% หรือพุ่งห่าง $626.44 เกิน +35% → ทยอยรินขาย 25–50%"
           }
         ],
         "governance_note_th": "สัญญาณจังหวะเข้า–ออกช่วยคุมความเสี่ยงเท่านั้น ไม่ใช่คำสั่งซื้อทันที (ต้องกรอก Fair Value ส่วนตัวใน Watchlist ก่อนเสมอ)"
@@ -28451,7 +28589,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 430028228.0,
         "next_earnings_date": "2027-03-02",
-        "days_to_earnings": 78,
+        "days_to_earnings": 77,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 0.22,
         "inventory_usd": null,
@@ -28657,14 +28795,14 @@
       "status": "C",
       "price_usd": 23.0,
       "price_asof": "2026-12-14",
-      "one_day_return_pct": 0.39,
-      "five_day_return_pct": -10.78,
-      "twenty_day_return_pct": -22.14,
-      "rel_return_5d_vs_spy_pct": -7.5,
+      "one_day_return_pct": 2.36,
+      "five_day_return_pct": -9.04,
+      "twenty_day_return_pct": -20.61,
+      "rel_return_5d_vs_spy_pct": -5.75,
       "vol_ratio_20d": 1.51,
-      "pct_from_52w_high": -64.86,
+      "pct_from_52w_high": -64.17,
       "triggers": [
-        "52W drawdown -64.86% (<= -25%)"
+        "52W drawdown -64.17% (<= -25%)"
       ],
       "discovery_lanes": [
         "1. Valuation Compression"
@@ -28943,7 +29081,7 @@
         "form4_buy_value_usd": 109567.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-23",
-        "days_to_earnings": 71,
+        "days_to_earnings": 70,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 21.37,
         "inventory_usd": null,
@@ -28956,7 +29094,7 @@
         "uncertainty": "Very High",
         "uncertainty_label_th": "🔥 สูงมาก (Very High)",
         "recommended_mos_pct": "40–50%",
-        "uncertainty_why_th": "ราคาแกว่งแรงมาก (จาก 52W High -64.9%) — ตามกรอบ Morningstar ควรเผื่อส่วนลดความปลอดภัย (Margin of Safety) 40–50% จาก Fair Value ส่วนตัว",
+        "uncertainty_why_th": "ราคาแกว่งแรงมาก (จาก 52W High -64.2%) — ตามกรอบ Morningstar ควรเผื่อส่วนลดความปลอดภัย (Margin of Safety) 40–50% จาก Fair Value ส่วนตัว",
         "capital_allocation": "Poor",
         "capital_allocation_label_th": "🚩 Poor / Caution (ต้องระวังการจัดสรรทุน)",
         "capital_allocation_why_th": "หนี้สินสูงเทียบกระแสเงินสด, FCF ติดลบ หรือ SBC กินเงินสดหนัก — ควรระวังความเสี่ยงด้านงบดุลและการเจือจางผู้ถือหุ้น",
@@ -28967,7 +29105,7 @@
         ],
         "bears_say_th": [
           "ภาระหนี้สูงมาก (Net Debt/CFO 4.93x)",
-          "ราคาลงลึก -64.9% จาก 52W High อาจสะท้อนความกังวลตลาดเรื่องการเติบโตชะลอหรือคู่แข่งใหม่",
+          "ราคาลงลึก -64.2% จาก 52W High อาจสะท้อนความกังวลตลาดเรื่องการเติบโตชะลอหรือคู่แข่งใหม่",
           "สถานะยังเป็น valuation_status = not_ready — ห้ามสรุปว่าถูกจนกว่าจะทำ Fair Value และเผื่อ Margin of Safety ครบ"
         ],
         "methodology_note_th": "กรอบวิเคราะห์แบบ Morningstar 4 เสาหลัก (คำนวณจากงบ SEC + ราคาตลาดจริงเพื่อช่วยศึกษา ไม่ใช่บทวิเคราะห์ลิขสิทธิ์ของ Morningstar)"
@@ -28981,48 +29119,48 @@
       "timing_signals": {
         "entry_state": "avoid_knife",
         "entry_label_th": "อย่ารับมีด (กำลังทิ้งตัว)",
-        "entry_reason_th": "ราคาหลุด MA20 (-12.0%) และแรงขายยังหนัก (1D +0.4% / 5D -10.8%) — ห้ามรีบช้อนทันที รอราคาหยุดทำ Low ใหม่หรือยืนเหนือ MA20 ก่อน",
+        "entry_reason_th": "ราคาหลุด MA20 (-10.3%) และแรงขายยังหนัก (1D +2.4% / 5D -9.0%) — ห้ามรีบช้อนทันที รอราคาหยุดทำ Low ใหม่หรือยืนเหนือ MA20 ก่อน",
         "position_sizing_th": "ยังไม่เปิดไม้แรก (0%) — เฝ้าดูจนแรงขายซาและราคาเริ่มทรงตัว 3–5 วัน",
         "ta_signal_key": "tranche_1_watch",
         "ta_signal_label_th": "Oversold เริ่มแผ่ว (จ้องไม้ 1 กันตกรถ)",
-        "rsi_14": 27.2,
-        "atr_14": 1.17,
-        "atr_pct": 5.09,
-        "support_20d": 22.64,
-        "resistance_20d": 29.89,
-        "macd_hist": -0.133,
-        "macd_turning_up": false,
-        "stop_price": 20.89,
-        "stop_pct_from_price": -9.2,
+        "rsi_14": 30.2,
+        "atr_14": 1.16,
+        "atr_pct": 5.05,
+        "support_20d": 22.46,
+        "resistance_20d": 29.32,
+        "macd_hist": -0.102,
+        "macd_turning_up": true,
+        "stop_price": 20.72,
+        "stop_pct_from_price": -9.9,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 22.64,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $22.64"
+            "trigger_price": 22.46,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $22.46"
           },
           {
             "tranche": 2,
             "alloc_pct": 35,
             "name_th": "ไม้ 2 · ยืนยันรถออก (35%)",
-            "trigger_price": 26.13,
-            "condition_th": "ราคาปิดยืนเหนือ MA20 ($26.13) ได้ 2 วันติดพร้อมวอลุ่มรับซื้อ (ยืนยันการกลับตัว)"
+            "trigger_price": 25.65,
+            "condition_th": "ราคาปิดยืนเหนือ MA20 ($25.65) ได้ 2 วันติดพร้อมวอลุ่มรับซื้อ (ยืนยันการกลับตัว)"
           },
           {
             "tranche": 3,
             "alloc_pct": 40,
             "name_th": "ไม้ 3 · เต็มสัดส่วน (40%)",
-            "trigger_price": 31.0,
-            "condition_th": "ยืนเหนือ MA50 ($31.00) หรือย่อทดสอบ $26.13 แล้วไม่หลุด (Higher Low)"
+            "trigger_price": 30.42,
+            "condition_th": "ยืนเหนือ MA50 ($30.42) หรือย่อทดสอบ $25.65 แล้วไม่หลุด (Higher Low)"
           }
         ],
-        "ma_20d": 26.13,
-        "ma_50d": 31.0,
-        "ma_200d": 39.37,
-        "pct_vs_ma20": -11.98,
-        "pct_vs_ma50": -25.81,
-        "pct_vs_ma200": -41.58,
+        "ma_20d": 25.65,
+        "ma_50d": 30.42,
+        "ma_200d": 38.62,
+        "pct_vs_ma20": -10.33,
+        "pct_vs_ma50": -24.39,
+        "pct_vs_ma200": -40.45,
         "below_ma200": true,
         "exit_rules_th": [
           {
@@ -29033,12 +29171,12 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $20.89 (-9.2%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $20.72 (-9.9%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
             "label_th": "จุดแบ่งขายทำกำไร (Trim / Lock Profit)",
-            "trigger_th": "เมื่อราคาวิ่งเกิน Fair Value ส่วนตัว +20–30% หรือพุ่งห่าง $39.37 เกิน +35% → ทยอยรินขาย 25–50%"
+            "trigger_th": "เมื่อราคาวิ่งเกิน Fair Value ส่วนตัว +20–30% หรือพุ่งห่าง $38.62 เกิน +35% → ทยอยรินขาย 25–50%"
           }
         ],
         "governance_note_th": "สัญญาณจังหวะเข้า–ออกช่วยคุมความเสี่ยงเท่านั้น ไม่ใช่คำสั่งซื้อทันที (ต้องกรอก Fair Value ส่วนตัวใน Watchlist ก่อนเสมอ)"
@@ -29134,7 +29272,7 @@
       "life_story": {
         "origin_growth_th": "Fidelity National Information Services เป็นบริษัทจดทะเบียนในตลาดสหรัฐฯ กลุ่ม Financials (Transaction & Payment Processing Services) ที่เติบโตจนผ่านเกณฑ์เข้าสู่จักรวาลบริษัทชั้นนำและสร้างฐานรายได้ในอุตสาหกรรมเฉพาะทางของตัวเอง",
         "hardships_th": "ผ่านวัฏจักรดอกเบี้ยขาขึ้นและแรงกดดันเงินเฟ้อช่วงปี 2022–2025 มาได้จนยังยืนหยัดในกลุ่มบริษัทขนาดใหญ่ (แนะนำเช็กประวัติการผ่านวิกฤตและหนี้สินย้อนหลัง 5 ปีเพิ่มเติมในรายงาน 10-K)",
-        "current_challenge_th": "ราคาหุ้นกำลังถูกตลาดเทขายลงมาจากจุดสูงสุด 52 สัปดาห์แล้ว -64.9% · จุดที่ต้องระวังในงบ: ภาระหนี้สูงมาก (Net Debt/CFO 4.93x)",
+        "current_challenge_th": "ราคาหุ้นกำลังถูกตลาดเทขายลงมาจากจุดสูงสุด 52 สัปดาห์แล้ว -64.2% · จุดที่ต้องระวังในงบ: ภาระหนี้สูงมาก (Net Debt/CFO 4.93x)",
         "health_th": "สุขภาพงบยังไม่ผ่านเกณฑ์ปลอดภัย หรือข้อมูลงบ US-GAAP ยังไม่ครบ (เช่น หุ้นต่างชาติยื่นงบ 20-F) — ต้องเปิดอ่านงบฉบับเต็มก่อนตัดสินใจทุกครั้ง",
         "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 100%",
         "team_th": "นำโดย Ms. Stephanie L. Ferris (CEO มืออาชีพ) · คนในถือหุ้นเอง 0.1% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (7% ของ FCF)"
@@ -29153,7 +29291,7 @@
       "five_day_return_pct": -6.79,
       "twenty_day_return_pct": -13.07,
       "rel_return_5d_vs_spy_pct": -3.51,
-      "vol_ratio_20d": 0.8,
+      "vol_ratio_20d": 0.81,
       "pct_from_52w_high": -63.2,
       "triggers": [
         "52W drawdown -63.20% (<= -25%)"
@@ -29444,7 +29582,7 @@
         "form4_buy_value_usd": 19709665.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-01-28",
-        "days_to_earnings": 45,
+        "days_to_earnings": 44,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 0.52,
         "inventory_usd": 13068000000,
@@ -29653,7 +29791,7 @@
       "five_day_return_pct": -0.94,
       "twenty_day_return_pct": 4.7,
       "rel_return_5d_vs_spy_pct": 2.35,
-      "vol_ratio_20d": 0.82,
+      "vol_ratio_20d": 0.84,
       "pct_from_52w_high": -15.86,
       "triggers": [
         "Exponential pullback -15.86% from 52W high (-10% to -25%)"
@@ -29932,7 +30070,7 @@
         "form4_buy_value_usd": 122253519.0,
         "form4_sell_value_usd": 367834913.0,
         "next_earnings_date": "2027-02-01",
-        "days_to_earnings": 49,
+        "days_to_earnings": 48,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 0.79,
         "inventory_usd": null,
@@ -30141,7 +30279,7 @@
       "five_day_return_pct": -0.78,
       "twenty_day_return_pct": -5.02,
       "rel_return_5d_vs_spy_pct": 2.51,
-      "vol_ratio_20d": 0.88,
+      "vol_ratio_20d": 0.89,
       "pct_from_52w_high": -10.82,
       "triggers": [
         "Exponential pullback -10.82% from 52W high (-10% to -25%)",
@@ -30424,7 +30562,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 383551934.0,
         "next_earnings_date": "2027-02-04",
-        "days_to_earnings": 52,
+        "days_to_earnings": 51,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -3.77,
         "inventory_usd": 42632000000,
@@ -30633,7 +30771,7 @@
       "five_day_return_pct": -1.03,
       "twenty_day_return_pct": -4.09,
       "rel_return_5d_vs_spy_pct": 2.26,
-      "vol_ratio_20d": 0.82,
+      "vol_ratio_20d": 0.83,
       "pct_from_52w_high": -12.69,
       "triggers": [
         "Exponential pullback -12.69% from 52W high (-10% to -25%)"
@@ -30919,7 +31057,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 1536127839.0,
         "next_earnings_date": "2027-02-09",
-        "days_to_earnings": 57,
+        "days_to_earnings": 56,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 1.91,
         "inventory_usd": 3209800000,
@@ -31348,10 +31486,10 @@
       "valuation_anchors": {
         "market_cap_usd": 18574684160.0,
         "forward_pe": 8.08,
-        "trailing_pe": 9.66,
+        "trailing_pe": 9.83,
         "forward_eps": 2.18,
-        "trailing_eps": 1.82,
-        "implied_forward_eps_growth_pct": 19.78,
+        "trailing_eps": 1.79,
+        "implied_forward_eps_growth_pct": 21.79,
         "revenue_growth_yoy_pct": 11.5,
         "earnings_growth_yoy_pct": 24.4,
         "gross_margin_pct": 0.0,
@@ -31370,7 +31508,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 1398056.0,
         "next_earnings_date": "2027-01-20",
-        "days_to_earnings": 37,
+        "days_to_earnings": 36,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 5.35,
         "inventory_usd": null,
@@ -31389,7 +31527,7 @@
         "capital_allocation_why_th": "หนี้สินสูงเทียบกระแสเงินสด, FCF ติดลบ หรือ SBC กินเงินสดหนัก — ควรระวังความเสี่ยงด้านงบดุลและการเจือจางผู้ถือหุ้น",
         "bulls_say_th": [
           "สร้าง True FCF หลังหัก SBC ได้จริง ($743.0M)",
-          "Forward P/E อยู่ที่ 8.1x พร้อมคาดการณ์กำไรปีหน้าโต +19.8% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 8.1x พร้อมคาดการณ์กำไรปีหน้าโต +21.8% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "อัตราแปลงกำไรเป็นเงินสดค่อนข้างต่ำ (0.57x)",
@@ -31801,10 +31939,10 @@
       "valuation_anchors": {
         "market_cap_usd": 175981346816.0,
         "forward_pe": 8.08,
-        "trailing_pe": 10.36,
+        "trailing_pe": 10.5,
         "forward_eps": 13.16,
-        "trailing_eps": 10.26,
-        "implied_forward_eps_growth_pct": 28.27,
+        "trailing_eps": 10.13,
+        "implied_forward_eps_growth_pct": 29.91,
         "revenue_growth_yoy_pct": 8.0,
         "earnings_growth_yoy_pct": 53.4,
         "gross_margin_pct": 0.0,
@@ -31823,7 +31961,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 200252.0,
         "next_earnings_date": "2027-01-14",
-        "days_to_earnings": 31,
+        "days_to_earnings": 30,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -31842,7 +31980,7 @@
         "capital_allocation_why_th": "หนี้สินสูงเทียบกระแสเงินสด, FCF ติดลบ หรือ SBC กินเงินสดหนัก — ควรระวังความเสี่ยงด้านงบดุลและการเจือจางผู้ถือหุ้น",
         "bulls_say_th": [
           "งบดุลแกร่ง มีเงินสดสุทธิ ($33.75B)",
-          "Forward P/E อยู่ที่ 8.1x พร้อมคาดการณ์กำไรปีหน้าโต +28.3% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 8.1x พร้อมคาดการณ์กำไรปีหน้าโต +29.9% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "เสี่ยงกำไรกระดาษ: CFO/Net Income ต่ำเพียง -4.73x",
@@ -31865,21 +32003,21 @@
         "ta_signal_key": "tranche_1_watch",
         "ta_signal_label_th": "Oversold เริ่มแผ่ว (จ้องไม้ 1 กันตกรถ)",
         "rsi_14": 28.0,
-        "atr_14": 3.31,
+        "atr_14": 3.32,
         "atr_pct": 3.12,
-        "support_20d": 106.15,
+        "support_20d": 106.1,
         "resistance_20d": 123.87,
         "macd_hist": -0.786,
         "macd_turning_up": false,
-        "stop_price": 101.19,
-        "stop_pct_from_price": -4.8,
+        "stop_price": 101.12,
+        "stop_pct_from_price": -4.9,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 106.15,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $106.15"
+            "trigger_price": 106.1,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $106.10"
           },
           {
             "tranche": 2,
@@ -31912,7 +32050,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $101.19 (-4.8%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $101.12 (-4.9%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -32032,7 +32170,7 @@
       "five_day_return_pct": -11.44,
       "twenty_day_return_pct": -24.04,
       "rel_return_5d_vs_spy_pct": -8.15,
-      "vol_ratio_20d": 1.56,
+      "vol_ratio_20d": 1.57,
       "pct_from_52w_high": -30.64,
       "triggers": [
         "52W drawdown -30.64% (<= -25%)"
@@ -32296,7 +32434,7 @@
         "form4_buy_value_usd": 519500.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-10",
-        "days_to_earnings": 58,
+        "days_to_earnings": 57,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 6.8,
         "inventory_usd": null,
@@ -32340,19 +32478,19 @@
         "rsi_14": 31.9,
         "atr_14": 2.31,
         "atr_pct": 4.78,
-        "support_20d": 47.83,
+        "support_20d": 47.84,
         "resistance_20d": 65.27,
         "macd_hist": -1.388,
         "macd_turning_up": true,
-        "stop_price": 44.36,
+        "stop_price": 44.38,
         "stop_pct_from_price": -8.4,
         "mm_tranches": [
           {
             "tranche": 1,
             "alloc_pct": 25,
             "name_th": "ไม้ 1 · ลองเชิงกันตกรถ (25%)",
-            "trigger_price": 47.83,
-            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $47.83"
+            "trigger_price": 47.84,
+            "condition_th": "เข้าได้เมื่อ RSI≤32 + แท่งเทียนไม่ทำ Low ใหม่ (หรือ MACD หักหัวขึ้น) ใกล้แนวรับ $47.84"
           },
           {
             "tranche": 2,
@@ -32385,7 +32523,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $44.36 (-8.4%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $44.38 (-8.4%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -32801,7 +32939,7 @@
         "form4_buy_value_usd": 531000.0,
         "form4_sell_value_usd": 14590673.0,
         "next_earnings_date": "2027-01-25",
-        "days_to_earnings": 42,
+        "days_to_earnings": 41,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 5.38,
         "inventory_usd": 5975000000,
@@ -33285,7 +33423,7 @@
         "form4_buy_value_usd": 49941.0,
         "form4_sell_value_usd": 15437168.0,
         "next_earnings_date": "2027-02-02",
-        "days_to_earnings": 50,
+        "days_to_earnings": 49,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -16.35,
         "inventory_usd": 15053640000,
@@ -33327,7 +33465,7 @@
         "ta_signal_label_th": "กำลังทิ้งตัว (รอหยุดไหลก่อนเปิดไม้ 1)",
         "rsi_14": 35.7,
         "atr_14": 2.0,
-        "atr_pct": 9.44,
+        "atr_pct": 9.45,
         "support_20d": 20.76,
         "resistance_20d": 26.74,
         "macd_hist": 0.097,
@@ -33721,7 +33859,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-24",
-        "days_to_earnings": 72,
+        "days_to_earnings": 71,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 344000000,
@@ -34206,7 +34344,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 8436772.0,
         "next_earnings_date": "2027-01-22",
-        "days_to_earnings": 39,
+        "days_to_earnings": 38,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 3.86,
         "inventory_usd": 5517000000,
@@ -34620,10 +34758,10 @@
       "valuation_anchors": {
         "market_cap_usd": 13762702336.0,
         "forward_pe": 15.02,
-        "trailing_pe": 14.38,
+        "trailing_pe": 14.7,
         "forward_eps": 346.37,
-        "trailing_eps": 361.76,
-        "implied_forward_eps_growth_pct": -4.25,
+        "trailing_eps": 353.8,
+        "implied_forward_eps_growth_pct": -2.1,
         "revenue_growth_yoy_pct": -8.2,
         "earnings_growth_yoy_pct": -20.4,
         "gross_margin_pct": 21.1,
@@ -34642,7 +34780,7 @@
         "form4_buy_value_usd": 405185.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 44,
+        "days_to_earnings": 43,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 3.18,
         "inventory_usd": null,
@@ -34684,13 +34822,13 @@
         "ta_signal_key": "wait_ma20_break",
         "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
         "rsi_14": 33.1,
-        "atr_14": 196.27,
-        "atr_pct": 3.77,
+        "atr_14": 196.6,
+        "atr_pct": 3.78,
         "support_20d": 5175.0,
         "resistance_20d": 6069.99,
         "macd_hist": -45.298,
         "macd_turning_up": false,
-        "stop_price": 4880.6,
+        "stop_price": 4880.1,
         "stop_pct_from_price": -6.2,
         "mm_tranches": [
           {
@@ -34731,7 +34869,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $4,880.60 (-6.2%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $4,880.10 (-6.2%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -34851,7 +34989,7 @@
       "five_day_return_pct": -7.24,
       "twenty_day_return_pct": -12.83,
       "rel_return_5d_vs_spy_pct": -3.95,
-      "vol_ratio_20d": 1.49,
+      "vol_ratio_20d": 1.5,
       "pct_from_52w_high": -39.58,
       "triggers": [
         "52W drawdown -39.58% (<= -25%)"
@@ -35103,7 +35241,7 @@
         "form4_buy_value_usd": 451708084.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2026-12-16",
-        "days_to_earnings": 2,
+        "days_to_earnings": 1,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -7.54,
         "inventory_usd": null,
