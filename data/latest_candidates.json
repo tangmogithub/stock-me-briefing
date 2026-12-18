@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "run_id": "2026-12-17-001",
+  "run_id": "2026-12-18-001",
   "market_asof_date": "2026-12-17",
   "candidates": [
     {
@@ -16,7 +16,7 @@
       "five_day_return_pct": 0.82,
       "twenty_day_return_pct": 1.1,
       "rel_return_5d_vs_spy_pct": -1.41,
-      "vol_ratio_20d": 1.05,
+      "vol_ratio_20d": 1.06,
       "pct_from_52w_high": -43.89,
       "triggers": [
         "52W drawdown -43.89% (<= -25%)"
@@ -281,7 +281,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 18865766.0,
         "next_earnings_date": "2027-01-21",
-        "days_to_earnings": 35,
+        "days_to_earnings": 34,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 4.9,
         "inventory_usd": null,
@@ -480,25 +480,25 @@
         {
           "topic": "demand_revenue",
           "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
-          "excerpt_th": "",
+          "excerpt_th": "รายได้รับล่วงหน้าประกอบด้วยค่าบริการสตรีมมิงแบบสมัครสมาชิกที่ชำระล่วงหน้าซึ่งได้เรียกเก็บเงินแล้วแต่ยังไม่รับรู้เป็นรายได้เป็นหลัก รวมถึงบัตรของขวัญที่ยังไม่ได้ใช้สิทธิครบถ้วน ณ วันที่ 30 กันยายน 2026 รายได้รับล่วงหน้ารวมอยู่ที่ $1,780 million โดยส่วนใหญ่เกี่ยวข้องกับค่าบริการสมาชิกแบบชำระล่วงหน้าที่เรียกเก็บแล้วและคาดว่าจะรับรู้เป็นรายได้...",
           "excerpt_en": "Deferred revenue consists primarily of prepaid subscription fees for streaming plans that have been billed and not yet recognized as revenue, as well as gift cards that have not been fully redeemed. As of September 30, 2026, total deferred revenue was $ 1,780 million, the vast majority of which was related to prepaid subscription fees billed that are expected to be recognize..."
         },
         {
           "topic": "margins_rd",
           "label_th": "มาร์จิ้น & งบวิจัย R&D",
-          "excerpt_th": "",
+          "excerpt_th": "อัตรากำไรจากการดำเนินงานสำหรับงวดสามเดือนสิ้นสุดวันที่ 30 กันยายน 2026 เพิ่มขึ้นมากกว่า 6 percentage points เมื่อเทียบกับงวดเดียวกันของปีก่อน โดยมีปัจจัยหนุนจากการลดลงของต้นทุนรายได้และการเติบโตของรายได้ที่แซงหน้าการเติบโตของค่าใช้จ่ายด้านการขายและการตลาด รวมถึงค่าใช้จ่ายทั่วไปและบริหาร แม้จะถูกหักล้างบางส่วนด้วยค่าใช้จ่ายด้านเทคโนโลยีและการพัฒนา...",
           "excerpt_en": "Operating margin for the three months ended September 30, 2026 increased by over six percentage points as compared to the prior comparative period. The increase in operating margin was driven by a decrease in cost of revenues and revenue growth outpacing the growth in sales and marketing and general and administrative expenses, partially offset by technology and development..."
         },
         {
           "topic": "inventory_wc",
           "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
-          "excerpt_th": "",
+          "excerpt_th": "กระแสเงินสดสุทธิจากการดำเนินงานสำหรับงวดสามเดือนสิ้นสุดวันที่ 30 กันยายน 2026 เพิ่มขึ้น $337 million เมื่อเทียบกับงวดเดียวกันของปี 2025 โดยมีปัจจัยหลักจากกำไรสุทธิที่เพิ่มขึ้น $1,117 million และการปรับปรุงรายการค่าใช้จ่ายที่ไม่ใช่เงินสดที่เพิ่มขึ้น $437 million แต่ถูกหักล้างบางส่วนด้วยการเปลี่ยนแปลงในทางลบของเงินทุนหมุนเวียนจำนวน $780 million และจำนวน $437 million...",
           "excerpt_en": "Net cash provided by operating activities for the three months ended September 30, 2026 increased $337 million as compared to the corresponding period in 2025, primarily driven by a $1,117 million increase in net income and a $437 million increase in adjustments for non-cash expenses, partially offset by $780 million in unfavorable changes in working capital and a $437 milli..."
         },
         {
           "topic": "liquidity_capalloc",
           "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
-          "excerpt_th": "",
+          "excerpt_th": "การใช้เงินสดหลักของเราประกอบด้วยการซื้อ การขออนุญาตใช้สิทธิ และการผลิตคอนเทนต์ โครงการด้านการตลาด การให้บริการสตรีมมิง และค่าใช้จ่ายที่เกี่ยวข้องกับบุคลากร ในอดีตเงื่อนไขการจ่ายเงินสดสำหรับคอนเทนต์ที่ไม่ได้ผลิตเองมักสอดคล้องกับระยะเวลาการตัดจำหน่าย ส่วนการลงทุนในคอนเทนต์ออริจินัล โดยเฉพาะคอนเทนต์ที่เราผลิตและเป็นเจ้าของเอง ต้องใช้เงินสดจ่ายล่วงหน้ามากกว่าเมื่อเทียบกับ...",
           "excerpt_en": "Our primary uses of cash include the acquisition, licensing and production of content, marketing programs, streaming delivery, and personnel-related costs. Cash payment terms for non-original content have historically been in line with the amortization period. Investments in original content, and in particular content that we produce and own, require more cash upfront relati..."
         }
       ]
@@ -516,7 +516,7 @@
       "five_day_return_pct": -0.77,
       "twenty_day_return_pct": -10.5,
       "rel_return_5d_vs_spy_pct": -2.99,
-      "vol_ratio_20d": 0.86,
+      "vol_ratio_20d": 0.87,
       "pct_from_52w_high": -43.38,
       "triggers": [
         "52W drawdown -43.38% (<= -25%)",
@@ -789,7 +789,7 @@
         "form4_buy_value_usd": 1945130.0,
         "form4_sell_value_usd": 109961.0,
         "next_earnings_date": "2027-03-11",
-        "days_to_earnings": 84,
+        "days_to_earnings": 83,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 9.98,
         "inventory_usd": null,
@@ -988,31 +988,31 @@
         {
           "topic": "demand_revenue",
           "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
-          "excerpt_th": "",
+          "excerpt_th": "รายได้รับล่วงหน้าประกอบด้วยยอดเรียกเก็บเงินหรือเงินที่ได้รับล่วงหน้าก่อนการรับรู้รายได้จากบริการแบบสมัครสมาชิกเป็นหลัก ซึ่งรวมถึงเงินผูกพันที่ไม่สามารถยกเลิกและไม่สามารถขอคืนได้ รวมถึงเงินมัดจำจากลูกค้าที่ขอคืนได้ ทั้งนี้ รายได้รับล่วงหน้าจะถูกบันทึกเป็นรายได้เมื่อมีการโอนอำนาจการควบคุมไปยังลูกค้าแล้ว ณ วันที่ 28 สิงหาคม 2026 ยอดคงเหลือของรายได้รับล่วงหน้าอยู่ที่...",
           "excerpt_en": "Deferred revenue primarily consists of billings or payments received in advance of revenue recognition from subscription services, including non-cancellable and non-refundable committed funds and refundable customer deposits. Deferred revenue is recognized as revenue when transfer of control to customers has occurred. As of August 28, 2026, the balance of deferred revenue wa..."
         },
         {
           "topic": "margins_rd",
           "label_th": "มาร์จิ้น & งบวิจัย R&D",
-          "excerpt_th": "",
+          "excerpt_th": "ค่าใช้จ่ายด้านการวิจัยและพัฒนาประกอบด้วยค่าตอบแทนพนักงานและค่าจ้างเหมาที่เกี่ยวข้องกับการพัฒนาซอฟต์แวร์ ค่าบริการโฮสติ้งจากบุคคลที่สามและต้นทุนศูนย์ข้อมูลซึ่งรวมถึงต้นทุนการฝึกโมเดล AI ตลอดจนค่าใช้จ่ายด้านอาคารสถานที่และอุปกรณ์คอมพิวเตอร์กับซอฟต์แวร์ที่ใช้ในการพัฒนาเป็นหลัก",
           "excerpt_en": "Research and development expenses consist primarily of compensation and contracted costs associated with software development, third-party hosting services and data center costs including AI training costs, related facilities costs and expenses associated with computer equipment and software used in development activities."
         },
         {
           "topic": "inventory_wc",
           "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
-          "excerpt_th": "",
+          "excerpt_th": "กระแสเงินสดสุทธิจากการดำเนินงานจำนวน $7.65 billion สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 28 สิงหาคม 2026 มาจากกำไรสุทธิที่ปรับปรุงด้วยผลกระทบสุทธิของรายการที่ไม่ใช่เงินสดเป็นหลัก โดยแหล่งที่มาของเงินสดจากเงินทุนหมุนเวียนมาจากการลดลงของลูกหนี้การค้าจากการเก็บเงินสดได้อย่างแข็งแกร่ง ส่วนการใช้เงินสดหลักในเงินทุนหมุนเวียนมาจากการเพิ่มขึ้นของค่าใช้จ่ายจ่ายล่วงหน้าและ...",
           "excerpt_en": "Net cash provided by operating activities of $7.65 billion for the nine months ended August 28, 2026 was primarily comprised of net income adjusted for the net effect of non-cash items. Working capital sources of cash included decreases in trade receivables driven by strong cash collections. The primary working capital uses of cash included increases in prepaid expenses and..."
         },
         {
           "topic": "china_geo_risk",
           "label_th": "ความเสี่ยงจีน / ส่งออก / ภาษีศุลกากร",
-          "excerpt_th": "",
+          "excerpt_th": "• ต้นทุน ความรับผิดที่อาจเกิดขึ้น ความล่าช้า หรือการสูญเสียยอดขายอันเนื่องมาจากมาตรการจำกัดทางการค้าที่บังคับใช้โดยสหรัฐอเมริกาและประเทศอื่น ๆ ตลอดจนกฎหมายการค้า ซึ่งรวมถึงแต่ไม่จำกัดเพียงมาตรการคว่ำบาตรทางเศรษฐกิจ ภาษีศุลกากร และการควบคุมการส่งออก",
           "excerpt_en": "• costs, potential liability, delays or loss of sales resulting from trade restrictions imposed by the United States and other countries, as well as trade laws, including but not limited to economic sanctions, tariffs and export controls;"
         },
         {
           "topic": "liquidity_capalloc",
           "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
-          "excerpt_th": "",
+          "excerpt_th": "กระแสเงินสดสุทธิใช้ไปในกิจกรรมลงทุนจำนวน $1.91 billion สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 28 สิงหาคม 2026 มีสาเหตุหลักมาจากการเข้าซื้อกิจการ Semrush ในไตรมาสที่สองของปีงบประมาณ 2026 รายจ่ายฝ่ายทุนอย่างต่อเนื่อง และการซื้อเงินลงทุนระยะสั้นสุทธิจากเงินที่ได้รับจากการครบกำหนดไถ่ถอนของเงินลงทุนระยะสั้น โปรดดูหมายเหตุประกอบงบการเงินข้อ 3 สำหรับรายละเอียดเพิ่มเติมเกี่ยวกับการเข้าซื้อกิจการดังกล่าว",
           "excerpt_en": "Net cash used for investing activities of $1.91 billion for the nine months ended August 28, 2026 was primarily due to our acquisition of Semrush in the second quarter of fiscal 2026, ongoing capital expenditures and purchases of short-term investments, net of proceeds from maturities of short-term investments. See Note 3 for further details regarding this acquisition."
         }
       ]
@@ -1283,11 +1283,11 @@
       },
       "valuation_anchors": {
         "market_cap_usd": 73288548352.0,
-        "forward_pe": 19.2,
+        "forward_pe": 19.17,
         "trailing_pe": 35.58,
-        "forward_eps": 9.91,
+        "forward_eps": 9.93,
         "trailing_eps": 5.35,
-        "implied_forward_eps_growth_pct": 85.23,
+        "implied_forward_eps_growth_pct": 85.61,
         "revenue_growth_yoy_pct": 61.2,
         "earnings_growth_yoy_pct": 91.2,
         "gross_margin_pct": 38.1,
@@ -1306,7 +1306,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 3880209.0,
         "next_earnings_date": "2027-02-10",
-        "days_to_earnings": 55,
+        "days_to_earnings": 54,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 3.99,
         "inventory_usd": 3288400000,
@@ -1326,7 +1326,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.61x)",
           "สร้าง True FCF หลังหัก SBC ได้จริง ($2.19B)",
-          "Forward P/E อยู่ที่ 19.2x พร้อมคาดการณ์กำไรปีหน้าโต +85.2% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 19.2x พร้อมคาดการณ์กำไรปีหน้าโต +85.6% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "มีสต็อกสินค้าคงคลังสูง ($3.29B) — ต้องเช็กใน 10-Q ว่าของขายช้าลงหรือเป็นการตุนรับออเดอร์",
@@ -1506,31 +1506,31 @@
         {
           "topic": "demand_revenue",
           "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
-          "excerpt_th": "",
+          "excerpt_th": "กระแสเงินสดสุทธิจากการดำเนินงานอยู่ที่ $2,660.6 ในช่วงเก้าเดือนแรกของปี 2026 ซึ่งเพิ่มขึ้น $1,551.7 เมื่อเทียบกับช่วงเก้าเดือนแรกของปี 2025 โดยกำไรสุทธิจากการดำเนินงานจำนวน $1,652.4 ได้รวมรายการค่าใช้จ่ายที่ไม่ใช่เงินสดสุทธิจำนวน $471.8 ซึ่งประกอบด้วยค่าเสื่อมราคาและค่าตัดจำหน่าย $331.4 การเปลี่ยนแปลงมูลค่ายุติธรรมของสิ่งตอบแทนที่อาจเกิดขึ้นในอนาคต $96.1 และค่าใช้จ่ายที่จ่ายโดยใช้หุ้นเป็นเกณฑ์...",
           "excerpt_en": "Net cash provided by operating activities was $2,660.6 in the first nine months of 2026, a $1,551.7 increase in cash generation compared to the first nine months of 2025. Net income from operations of $1,652.4 included $471.8 of net non-cash expense items, consisting of depreciation and amortization of $331.4, change in fair value of contingent consideration of $96.1, stock-..."
         },
         {
           "topic": "margins_rd",
           "label_th": "มาร์จิ้น & งบวิจัย R&D",
-          "excerpt_th": "",
+          "excerpt_th": "• การขยายตัวด้านเทคโนโลยีและกลุ่มผลิตภัณฑ์: ความต้องการของลูกค้ากำลังเปลี่ยนแปลงไปสู่โครงสร้างพื้นฐานที่มีความหนาแน่นสูงขึ้นและซับซ้อนมากขึ้น ซึ่งรวมถึงแต่ไม่จำกัดเพียงสถาปัตยกรรมการระบายความร้อนด้วยอากาศและของเหลวแบบไฮบริด ระบบโครงสร้างพื้นฐานทางกายภาพแบบรวมศูนย์ และสถาปัตยกรรมพลังงานไฟฟ้ากระแสตรงแรงดันสูง เมื่อนวัตกรรมพัฒนาอย่างรวดเร็วขึ้น เรายังคง...",
           "excerpt_en": "• Technology and Portfolio Expansion : Customer requirements are evolving toward higher-density, more complex infrastructure environments, including, but not limited to, hybrid air and liquid cooling architectures, converged physical infrastructure systems, and high voltage direct current power architectures. As the pace of innovation continues to accelerate, we continue to..."
         },
         {
           "topic": "inventory_wc",
           "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
-          "excerpt_th": "",
+          "excerpt_th": "เมื่อวันที่ 17 กรกฎาคม 2025 บริษัทได้เข้าทำสัญญาซื้อขายเพื่อเข้าซื้อกลุ่มบริษัท Great Lakes Data Racks & Cabinets (\"Great Lakes\") โดยธุรกรรมเสร็จสิ้นเมื่อวันที่ 20 สิงหาคม 2025 ด้วยมูลค่าสิ่งตอบแทนรวมที่โอนให้ $203.5 การประเมินมูลค่าเบื้องต้นของสินทรัพย์สุทธิที่ได้มารวมถึงสินทรัพย์ไม่มีตัวตนที่ระบุได้และมีอายุการใช้งานจำกัดจำนวน $107.6 และสินทรัพย์สุทธิอื่น ๆ ทั้งหมดจำนวน $30.7...",
           "excerpt_en": "On July 17, 2025, the Company entered into a purchase agreement to acquire Great Lakes Data Racks & Cabinets family of companies (\"Great Lakes\"). The transaction closed on August 20, 2025. Total consideration transferred was $ 203.5 . The preliminary valuation of the net assets acquired include $ 107.6 of finite-lived identifiable intangible assets, $ 30.7 of all other net a..."
         },
         {
           "topic": "china_geo_risk",
           "label_th": "ความเสี่ยงจีน / ส่งออก / ภาษีศุลกากร",
-          "excerpt_th": "",
+          "excerpt_th": "• สภาพแวดล้อมทางการค้า เศรษฐกิจมหภาค และภูมิรัฐศาสตร์: สภาพแวดล้อมทางการค้าและเศรษฐกิจมหภาคทั่วโลกยังคงมีความผันผวน ซึ่งรวมถึงผลกระทบจากภาษีศุลกากรของสหรัฐฯ และมาตรการตอบโต้จากต่างประเทศ ผลกระทบจากสงครามระหว่างสหรัฐฯ-อิสราเอลกับอิหร่าน รวมถึงพัฒนาการด้านภูมิรัฐศาสตร์และนโยบายต่างประเทศในวงกว้าง ปัจจัยเหล่านี้ได้ส่งผลกระทบและมีแนวโน้มที่จะส่งผลกระทบต่อห่วงโซ่อุปทาน...",
           "excerpt_en": "• Trade, Macroeconomic and Geopolitical Environment : The global trade and macroeconomic environment remains dynamic, including the impact of U.S. tariffs and foreign retaliatory measures, the impact of the US-Israel and Iran war, as well as broader geopolitical and foreign policy developments. These factors have affected, and are likely to continue to impact, supply chains,..."
         },
         {
           "topic": "liquidity_capalloc",
           "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
-          "excerpt_th": "",
+          "excerpt_th": "ณ วันที่ 30 กันยายน 2026 เรามีเงินสดและรายการเทียบเท่าเงินสดจำนวน $3,512.9 และเงินลงทุนระยะสั้นจำนวน $198.8 ซึ่งรวมถึงเงินที่ถือครองอยู่นอกสหรัฐฯ โดยส่วนใหญ่อยู่ในยุโรปและเอเชีย เงินสดนอกสหรัฐฯ โดยทั่วไปสามารถโอนกลับประเทศได้โดยไม่มีข้อจำกัดทางกฎหมาย แต่ต้องเสียภาษีบางประเภทซึ่งส่วนใหญ่เป็นภาษีหัก ณ ที่จ่าย ทั้งนี้ เราไม่ได้ระบุเจตนาที่จะนำเงินสดหรือเงินทุนภายนอกกลับมาลงทุนใหม่อย่างไม่มีกำหนด...",
           "excerpt_en": "At September 30, 2026, we had $3,512.9 in cash and cash equivalents and $198.8 in short-term investments, which include amounts held outside of the U.S., primarily in Europe and Asia. Non-U.S. cash is generally available for repatriation without legal restrictions, subject to certain taxes, mainly withholding taxes. We are not asserting indefinite reinvestment of cash or out..."
         }
       ]
@@ -1548,7 +1548,7 @@
       "five_day_return_pct": -0.54,
       "twenty_day_return_pct": -13.43,
       "rel_return_5d_vs_spy_pct": -2.77,
-      "vol_ratio_20d": 1.26,
+      "vol_ratio_20d": 1.28,
       "pct_from_52w_high": -20.83,
       "triggers": [
         "Exponential pullback -20.83% from 52W high (-10% to -25%)",
@@ -1838,7 +1838,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 82036487.0,
         "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 41,
+        "days_to_earnings": 40,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 1.89,
         "inventory_usd": 1835000000,
@@ -2037,13 +2037,13 @@
         {
           "topic": "demand_revenue",
           "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
-          "excerpt_th": "",
+          "excerpt_th": "การจัดทำงบการเงินกำหนดให้ฝ่ายบริหารต้องจัดทำประมาณการและตั้งข้อสมมติฐานซึ่งส่งผลต่อมูลค่าของสินทรัพย์ หนี้สิน รายได้ และค่าใช้จ่ายที่รายงาน ตัวอย่างของประมาณการและข้อสมมติฐาน ได้แก่ ในด้านการรับรู้รายได้ คือการกำหนดลักษณะและช่วงเวลาของการปฏิบัติตามภาระผูกพันที่ต้องดำเนินการ รวมถึงการกำหนดราคาขายแบบเอกเทศของภาระผูกพัน...",
           "excerpt_en": "Preparing financial statements requires management to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenue, and expenses. Examples of estimates and assumptions include: for revenue recognition, determining the nature and timing of satisfaction of performance obligations, and determining the standalone selling price of performance ob..."
         },
         {
           "topic": "inventory_wc",
           "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
-          "excerpt_th": "",
+          "excerpt_th": "ณ วันที่ 30 กันยายน 2026 และ 30 มิถุนายน 2026 ลูกหนี้การค้าระยะยาวสุทธิจากค่าเผื่อหนี้สงสัยจะสูญมีมูลค่า $5.6 billion และ $5.5 billion ตามลำดับ โดยแสดงรวมอยู่ในสินทรัพย์ระยะยาวอื่นในงบดุลรวมของเรา",
           "excerpt_en": "As of September 30, 2026 and June 30, 2026, long-term accounts receivable, net of allowance for doubtful accounts, was $ 5.6 billion and $ 5.5 billion, respectively, and is included in other long-term assets in our consolidated balance sheets."
         }
       ]
@@ -2061,7 +2061,7 @@
       "five_day_return_pct": -2.51,
       "twenty_day_return_pct": -4.88,
       "rel_return_5d_vs_spy_pct": -4.73,
-      "vol_ratio_20d": 0.79,
+      "vol_ratio_20d": 0.86,
       "pct_from_52w_high": -6.21,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-12-14)"
@@ -2339,7 +2339,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 102532674.0,
         "next_earnings_date": "2027-02-09",
-        "days_to_earnings": 54,
+        "days_to_earnings": 53,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 3.73,
         "inventory_usd": 4410000000,
@@ -2537,13 +2537,13 @@
         {
           "topic": "demand_revenue",
           "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
-          "excerpt_th": "",
+          "excerpt_th": "บริษัทยังใช้ตราสารอนุพันธ์บางประเภทเพื่อป้องกันความเสี่ยงเชิงเศรษฐกิจในการลดความเสี่ยงด้านราคาที่เกี่ยวข้องกับการจัดซื้อวัตถุดิบที่ใช้ในกระบวนการผลิตและน้ำมันเชื้อเพลิงสำหรับยานพาหนะ โดยการเปลี่ยนแปลงมูลค่ายุติธรรมของตราสารป้องกันความเสี่ยงเชิงเศรษฐกิจเหล่านี้จะถูกรับรู้ในกำไรขาดทุนทันทีในรายการรายได้จากการดำเนินงานสุทธิ ต้นทุนขาย หรือค่าใช้จ่ายในการขาย ทั่วไป และบริหาร...",
           "excerpt_en": "The Company also uses certain derivatives as economic hedges to mitigate the price risk associated with the purchase of materials used in the manufacturing process and vehicle fuel. The changes in the fair values of these economic hedges are immediately recognized in earnings in the line items net operating revenues, cost of goods sold, or selling, general and administrative..."
         },
         {
           "topic": "inventory_wc",
           "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
-          "excerpt_th": "",
+          "excerpt_th": "มูลค่าตามบัญชีของเงินสดและรายการเทียบเท่าเงินสด เงินลงทุนระยะสั้น ลูกหนี้การค้า เจ้าหนี้การค้าและค่าใช้จ่ายค้างจ่าย รวมถึงเงินกู้และตั๋วเงินจ่ายมีมูลค่าใกล้เคียงกับมูลค่ายุติธรรม เนื่องจากตราสารทางการเงินเหล่านี้มีระยะเวลาครบกำหนดไถ่ถอนค่อนข้างสั้น ส่วนมูลค่ายุติธรรมของหนี้สินระยะยาวประมาณการโดยใช้ข้อมูลนำเข้าระดับ 2 (Level 2 inputs) ซึ่งอ้างอิงจากราคาเสนอซื้อขายสำหรับ...",
           "excerpt_en": "The carrying values of cash and cash equivalents, short-term investments, trade accounts receivable, accounts payable and accrued expenses, and loans and notes payable approximate their fair values because of the relatively short-term maturities of these financial instruments. The fair value of our long-term debt is estimated using Level 2 inputs based on quoted prices for t..."
         }
       ]
@@ -2561,7 +2561,7 @@
       "five_day_return_pct": 9.72,
       "twenty_day_return_pct": -8.59,
       "rel_return_5d_vs_spy_pct": 7.49,
-      "vol_ratio_20d": 1.16,
+      "vol_ratio_20d": 1.18,
       "pct_from_52w_high": -42.32,
       "triggers": [
         "52W drawdown -42.32% (<= -25%)",
@@ -2855,7 +2855,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 968465784.0,
         "next_earnings_date": "2027-02-24",
-        "days_to_earnings": 69,
+        "days_to_earnings": 68,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 4.36,
         "inventory_usd": 39724000000,
@@ -3065,7 +3065,7 @@
       "five_day_return_pct": 3.69,
       "twenty_day_return_pct": -2.55,
       "rel_return_5d_vs_spy_pct": 1.46,
-      "vol_ratio_20d": 1.09,
+      "vol_ratio_20d": 1.11,
       "pct_from_52w_high": -30.81,
       "triggers": [
         "52W drawdown -30.81% (<= -25%)"
@@ -3340,7 +3340,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 27159276.0,
         "next_earnings_date": "2027-01-21",
-        "days_to_earnings": 35,
+        "days_to_earnings": 34,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 2.1,
         "inventory_usd": 2128200000,
@@ -3549,7 +3549,7 @@
       "five_day_return_pct": 2.92,
       "twenty_day_return_pct": -0.82,
       "rel_return_5d_vs_spy_pct": 0.7,
-      "vol_ratio_20d": 0.94,
+      "vol_ratio_20d": 0.97,
       "pct_from_52w_high": -30.34,
       "triggers": [
         "52W drawdown -30.34% (<= -25%)"
@@ -3825,7 +3825,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-03",
-        "days_to_earnings": 48,
+        "days_to_earnings": 47,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -1.09,
         "inventory_usd": 13308000000,
@@ -4034,7 +4034,7 @@
       "five_day_return_pct": -3.07,
       "twenty_day_return_pct": -3.93,
       "rel_return_5d_vs_spy_pct": -5.29,
-      "vol_ratio_20d": 0.98,
+      "vol_ratio_20d": 0.99,
       "pct_from_52w_high": -28.08,
       "triggers": [
         "52W drawdown -28.08% (<= -25%)",
@@ -4300,7 +4300,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 155093.0,
         "next_earnings_date": "2027-01-28",
-        "days_to_earnings": 42,
+        "days_to_earnings": 41,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 11.17,
         "inventory_usd": 3085000000,
@@ -4759,9 +4759,9 @@
         "market_cap_usd": 312855265280.0,
         "forward_pe": 14.77,
         "trailing_pe": 19.93,
-        "forward_eps": 23.64,
+        "forward_eps": 23.65,
         "trailing_eps": 17.52,
-        "implied_forward_eps_growth_pct": 34.93,
+        "implied_forward_eps_growth_pct": 34.99,
         "revenue_growth_yoy_pct": -0.4,
         "earnings_growth_yoy_pct": 76.1,
         "gross_margin_pct": 20.0,
@@ -4780,7 +4780,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 660910.0,
         "next_earnings_date": "2027-01-12",
-        "days_to_earnings": 26,
+        "days_to_earnings": 25,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 9.33,
         "inventory_usd": 3300000000,
@@ -5240,7 +5240,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 8386947.0,
         "next_earnings_date": "2027-01-21",
-        "days_to_earnings": 35,
+        "days_to_earnings": 34,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -5449,7 +5449,7 @@
       "five_day_return_pct": -4.37,
       "twenty_day_return_pct": -4.4,
       "rel_return_5d_vs_spy_pct": -6.6,
-      "vol_ratio_20d": 0.77,
+      "vol_ratio_20d": 0.81,
       "pct_from_52w_high": -7.72,
       "triggers": [
         "Recent SEC filing (10-Q, 8-K; latest 2026-12-16)"
@@ -5724,7 +5724,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 12899269.0,
         "next_earnings_date": "2027-03-04",
-        "days_to_earnings": 77,
+        "days_to_earnings": 76,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 2.65,
         "inventory_usd": 22735000000,
@@ -5933,7 +5933,7 @@
       "five_day_return_pct": -3.28,
       "twenty_day_return_pct": -4.18,
       "rel_return_5d_vs_spy_pct": -5.51,
-      "vol_ratio_20d": 0.93,
+      "vol_ratio_20d": 0.98,
       "pct_from_52w_high": -8.21,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-12-07)"
@@ -6186,7 +6186,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 22970770.0,
         "next_earnings_date": "2027-02-03",
-        "days_to_earnings": 48,
+        "days_to_earnings": 47,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 18194000000,
@@ -6228,13 +6228,13 @@
         "ta_signal_key": "wait_ma20_break",
         "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
         "rsi_14": 39.8,
-        "atr_14": 34.99,
+        "atr_14": 35.0,
         "atr_pct": 2.64,
         "support_20d": 1315.25,
         "resistance_20d": 1451.26,
         "macd_hist": -12.931,
         "macd_turning_up": false,
-        "stop_price": 1262.77,
+        "stop_price": 1262.75,
         "stop_pct_from_price": -4.7,
         "mm_tranches": [
           {
@@ -6275,7 +6275,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $1,262.77 (-4.7%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $1,262.75 (-4.7%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -6395,7 +6395,7 @@
       "five_day_return_pct": 8.47,
       "twenty_day_return_pct": 14.27,
       "rel_return_5d_vs_spy_pct": 6.25,
-      "vol_ratio_20d": 1.1,
+      "vol_ratio_20d": 1.11,
       "pct_from_52w_high": -9.42,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-12-08)"
@@ -6669,7 +6669,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 142362993.0,
         "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 41,
+        "days_to_earnings": 40,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -0.54,
         "inventory_usd": null,
@@ -6878,7 +6878,7 @@
       "five_day_return_pct": 4.31,
       "twenty_day_return_pct": 6.12,
       "rel_return_5d_vs_spy_pct": 2.09,
-      "vol_ratio_20d": 1.11,
+      "vol_ratio_20d": 1.12,
       "pct_from_52w_high": 0.0,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-12-04)"
@@ -7142,7 +7142,7 @@
         "form4_buy_value_usd": 500733.0,
         "form4_sell_value_usd": 1316352.0,
         "next_earnings_date": "2027-02-23",
-        "days_to_earnings": 68,
+        "days_to_earnings": 67,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 4.39,
         "inventory_usd": null,
@@ -7631,7 +7631,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 383551934.0,
         "next_earnings_date": "2027-02-04",
-        "days_to_earnings": 49,
+        "days_to_earnings": 48,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": -3.68,
         "inventory_usd": 42632000000,
@@ -7840,7 +7840,7 @@
       "five_day_return_pct": 7.27,
       "twenty_day_return_pct": 1.26,
       "rel_return_5d_vs_spy_pct": 5.05,
-      "vol_ratio_20d": 0.9,
+      "vol_ratio_20d": 0.92,
       "pct_from_52w_high": -5.03,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-12-14)"
@@ -8098,7 +8098,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 5463168.0,
         "next_earnings_date": "2027-02-10",
-        "days_to_earnings": 55,
+        "days_to_earnings": 54,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -8542,11 +8542,11 @@
       },
       "valuation_anchors": {
         "market_cap_usd": 94241628160.0,
-        "forward_pe": 20.03,
+        "forward_pe": 20.04,
         "trailing_pe": 21.55,
-        "forward_eps": 13.38,
+        "forward_eps": 13.37,
         "trailing_eps": 12.44,
-        "implied_forward_eps_growth_pct": 7.56,
+        "implied_forward_eps_growth_pct": 7.48,
         "revenue_growth_yoy_pct": 45.4,
         "earnings_growth_yoy_pct": 74.5,
         "gross_margin_pct": 25.2,
@@ -8565,7 +8565,7 @@
         "form4_buy_value_usd": 417931.0,
         "form4_sell_value_usd": 0.0,
         "next_earnings_date": "2027-02-24",
-        "days_to_earnings": 69,
+        "days_to_earnings": 68,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 3368000000,
@@ -9029,7 +9029,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 585480.0,
         "next_earnings_date": "2027-01-27",
-        "days_to_earnings": 41,
+        "days_to_earnings": 40,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 2577000000,
@@ -9071,13 +9071,13 @@
         "ta_signal_key": "wait_ma20_break",
         "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
         "rsi_14": 42.2,
-        "atr_14": 1.62,
+        "atr_14": 1.63,
         "atr_pct": 2.0,
         "support_20d": 78.51,
         "resistance_20d": 88.58,
         "macd_hist": -0.745,
         "macd_turning_up": true,
-        "stop_price": 76.08,
+        "stop_price": 76.07,
         "stop_pct_from_price": -6.5,
         "mm_tranches": [
           {
@@ -9118,7 +9118,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $76.08 (-6.5%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $76.07 (-6.5%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -9238,7 +9238,7 @@
       "five_day_return_pct": 3.67,
       "twenty_day_return_pct": -1.97,
       "rel_return_5d_vs_spy_pct": 1.45,
-      "vol_ratio_20d": 1.18,
+      "vol_ratio_20d": 1.2,
       "pct_from_52w_high": -27.67,
       "triggers": [
         "52W drawdown -27.67% (<= -25%)"
@@ -9490,11 +9490,11 @@
       },
       "valuation_anchors": {
         "market_cap_usd": 128857677824.0,
-        "forward_pe": 20.35,
+        "forward_pe": 20.24,
         "trailing_pe": 33.13,
-        "forward_eps": 16.3,
+        "forward_eps": 16.39,
         "trailing_eps": 10.01,
-        "implied_forward_eps_growth_pct": 62.84,
+        "implied_forward_eps_growth_pct": 63.74,
         "revenue_growth_yoy_pct": 28.0,
         "earnings_growth_yoy_pct": 7.0,
         "gross_margin_pct": 35.2,
@@ -9513,7 +9513,7 @@
         "form4_buy_value_usd": 912641.0,
         "form4_sell_value_usd": 8492509.0,
         "next_earnings_date": "2027-02-02",
-        "days_to_earnings": 47,
+        "days_to_earnings": 46,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": 5941000000,
@@ -9533,7 +9533,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.06x)",
           "กระแสเงินสดอิสระ (FCF) เป็นบวก ($2.22B)",
-          "Forward P/E อยู่ที่ 20.4x พร้อมคาดการณ์กำไรปีหน้าโต +62.8% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 20.2x พร้อมคาดการณ์กำไรปีหน้าโต +63.7% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "หนี้สินค่อนข้างสูง (Net Debt/CFO 4.39x)",
@@ -9980,11 +9980,11 @@
       },
       "valuation_anchors": {
         "market_cap_usd": 64074444800.0,
-        "forward_pe": 14.16,
+        "forward_pe": 14.18,
         "trailing_pe": 21.07,
-        "forward_eps": 3.07,
+        "forward_eps": 3.06,
         "trailing_eps": 2.06,
-        "implied_forward_eps_growth_pct": 49.03,
+        "implied_forward_eps_growth_pct": 48.54,
         "revenue_growth_yoy_pct": 5.8,
         "earnings_growth_yoy_pct": -2.0,
         "gross_margin_pct": 16.6,
@@ -10003,7 +10003,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 8436772.0,
         "next_earnings_date": "2027-01-22",
-        "days_to_earnings": 36,
+        "days_to_earnings": 35,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 3.79,
         "inventory_usd": 5517000000,
@@ -10023,7 +10023,7 @@
         "bulls_say_th": [
           "กำไรแปลงเป็นเงินสดจริงดี (CFO/NI 1.48x)",
           "สร้าง True FCF หลังหัก SBC ได้จริง ($1.82B)",
-          "Forward P/E อยู่ที่ 14.2x พร้อมคาดการณ์กำไรปีหน้าโต +49.0% (Yahoo Consensus)"
+          "Forward P/E อยู่ที่ 14.2x พร้อมคาดการณ์กำไรปีหน้าโต +48.5% (Yahoo Consensus)"
         ],
         "bears_say_th": [
           "ข้อมูลงบ SEC หลักเก่าเกินเกณฑ์ (กำไรจากการดำเนินงาน, เงินสดในมือ)",
@@ -10487,7 +10487,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 25537253.0,
         "next_earnings_date": "2027-02-24",
-        "days_to_earnings": 69,
+        "days_to_earnings": 68,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": 8.97,
         "inventory_usd": null,
@@ -10529,13 +10529,13 @@
         "ta_signal_key": "wait_ma20_break",
         "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
         "rsi_14": 45.2,
-        "atr_14": 5.59,
-        "atr_pct": 3.77,
+        "atr_14": 5.63,
+        "atr_pct": 3.8,
         "support_20d": 143.15,
         "resistance_20d": 158.92,
         "macd_hist": 0.079,
         "macd_turning_up": false,
-        "stop_price": 134.77,
+        "stop_price": 134.71,
         "stop_pct_from_price": -9.1,
         "mm_tranches": [
           {
@@ -10576,7 +10576,7 @@
           {
             "type": "stop_risk",
             "label_th": "จุดตัดขาดทุนเชิงเทคนิค (ATR Stop-Loss)",
-            "trigger_th": "หลุด $134.77 (-9.1%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
+            "trigger_th": "หลุด $134.71 (-9.1%) พร้อมวอลุ่ม >2x → หยุดถัวและลดขนาดไม้ทันที (จำกัดความเสี่ยง ≤ 1–2% ของพอร์ตรวม)"
           },
           {
             "type": "take_profit",
@@ -10907,7 +10907,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 434459.0,
         "next_earnings_date": "2027-02-23",
-        "days_to_earnings": 68,
+        "days_to_earnings": 67,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
@@ -10948,7 +10948,7 @@
         "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
         "rsi_14": 49.8,
         "atr_14": 0.91,
-        "atr_pct": 1.54,
+        "atr_pct": 1.55,
         "support_20d": 56.97,
         "resistance_20d": 60.83,
         "macd_hist": -0.216,
@@ -11114,7 +11114,7 @@
       "five_day_return_pct": -0.75,
       "twenty_day_return_pct": -7.16,
       "rel_return_5d_vs_spy_pct": -2.98,
-      "vol_ratio_20d": 1.1,
+      "vol_ratio_20d": 1.12,
       "pct_from_52w_high": -17.19,
       "triggers": [
         "Recent SEC filing (8-K; latest 2026-12-15)"
@@ -11323,7 +11323,7 @@
         "form4_buy_value_usd": 0.0,
         "form4_sell_value_usd": 3593665.0,
         "next_earnings_date": "2027-01-14",
-        "days_to_earnings": 28,
+        "days_to_earnings": 27,
         "source": "yfinance_consensus",
         "true_fcf_yield_pct": null,
         "inventory_usd": null,
