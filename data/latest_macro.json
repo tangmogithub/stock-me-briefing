@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "fetched_at_utc": "2026-12-18T08:20:14Z",
+  "fetched_at_utc": "2026-12-18T08:27:32Z",
   "market_asof_date": "2026-12-18",
   "coverage": {
     "symbols_ok": 13,
@@ -36,11 +36,11 @@
     },
     "yield_curve_10y_3m_pct": 0.69,
     "dxy": {
-      "value": 106.08,
+      "value": 106.07,
       "asof_date": "2026-12-18",
-      "chg_1d": 0.03,
-      "chg_5d": 0.54,
-      "chg_20d": 2.1,
+      "chg_1d": 0.02,
+      "chg_5d": 0.53,
+      "chg_20d": 2.09,
       "unit": "pct",
       "status": "ok"
     }
@@ -66,7 +66,7 @@
       "chg_unit": "bp",
       "watch_signal_th": "จับตาบอนด์ยีลด์ 10 ปี (^TNX) และ 3 เดือน (^IRX) เพราะเป็นต้นทุนเงินของทั้งโลก",
       "how_it_affects_stocks_th": "ถ้ายีลด์พุ่งแรง = ต้นทุนกู้ยืมแพงขึ้น หุ้น Tech/Growth ที่หวังกำไรในอนาคตจะถูกกด P/E ลงทันที กลับกันถ้ายีลด์นิ่งหรือค่อยๆ ลง หุ้นคุณภาพดีที่มีกระแสเงินสดจริงจะฟื้นตัวได้ไว",
-      "current_reading_th": "ดอกเบี้ยระยะสั้น 3M อยู่ที่ 4.28% และ 10Y อยู่ที่ 4.97% (DXY 5 วัน +0.54%) — ตลาดอยู่ในโหมดรอดูท่าที Fed"
+      "current_reading_th": "ดอกเบี้ยระยะสั้น 3M อยู่ที่ 4.28% และ 10Y อยู่ที่ 4.97% (DXY 5 วัน +0.53%) — ตลาดอยู่ในโหมดรอดูท่าที Fed"
     },
     {
       "code": "ECB",
@@ -75,46 +75,46 @@
       "proxy_label": "อัตราแลกเปลี่ยน EUR/USD (Market-Implied)",
       "primary_value": 1.072,
       "primary_unit": "USD",
-      "secondary_value": 106.08,
+      "secondary_value": 106.07,
       "secondary_label": "Dollar Index (DXY)",
-      "chg_5d": -0.38,
-      "chg_20d": -2.26,
+      "chg_5d": -0.36,
+      "chg_20d": -2.25,
       "chg_unit": "pct",
       "watch_signal_th": "ดูค่าเงินยูโรเทียบดอลลาร์ (EUR/USD) เพื่อวัดส่วนต่างดอกเบี้ยสหรัฐฯ–ยุโรป",
       "how_it_affects_stocks_th": "บริษัทยักษ์ใหญ่ใน S&P 500 ขายของในยุโรปเยอะ หากยูโรอ่อนหนักเมื่อเทียบกับดอลลาร์ รายได้จากยุโรปเมื่อแปลงกลับเป็นดอลลาร์จะหดตัว (FX Headwind)",
-      "current_reading_th": "EUR/USD เคลื่อนไหวทรงตัวที่ 1.072 (5 วัน -0.38%, 20 วัน -2.26%) ยังไม่เกิดความต่างด้านดอกเบี้ยรุนแรง"
+      "current_reading_th": "EUR/USD เคลื่อนไหวทรงตัวที่ 1.072 (5 วัน -0.36%, 20 วัน -2.25%) ยังไม่เกิดความต่างด้านดอกเบี้ยรุนแรง"
     },
     {
       "code": "BOJ",
       "name_th": "ธนาคารกลางญี่ปุ่น (BOJ)",
       "proxy_symbol": "USDJPY=X",
       "proxy_label": "อัตราแลกเปลี่ยน USD/JPY (Yen Carry Proxy)",
-      "primary_value": 161.28,
+      "primary_value": 161.29,
       "primary_unit": "JPY",
       "secondary_value": null,
       "secondary_label": null,
-      "chg_5d": -0.17,
-      "chg_20d": 0.98,
+      "chg_5d": -0.16,
+      "chg_20d": 0.99,
       "chg_unit": "pct",
       "watch_signal_th": "จับตา USD/JPY — ตัววัดความเสี่ยง 'Yen Carry Trade' ที่เขย่าตลาดหุ้นโลกได้ในข้ามคืน",
       "how_it_affects_stocks_th": "กองทุนโลกชอบกู้เงินเยนดอกเบี้ยต่ำมาซื้อหุ้นสหรัฐฯ หาก BOJ ส่งสัญญาณขึ้นดอกเบี้ยจนเงินเยนแข็งค่าเร็ว (USD/JPY ร่วงแรง) กองทุนจะถูกบังคับขายหุ้นสหรัฐฯ เพื่อนำเงินไปคืนหนี้เยน",
-      "current_reading_th": "USD/JPY อยู่ที่ 161.28 (5 วัน -0.17%, 20 วัน +0.98%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
+      "current_reading_th": "USD/JPY อยู่ที่ 161.29 (5 วัน -0.16%, 20 วัน +0.99%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
     },
     {
       "code": "PBOC",
       "name_th": "ธนาคารกลางจีน (PBOC)",
       "proxy_symbol": "USDCNY=X",
       "proxy_label": "อัตราแลกเปลี่ยน USD/CNY (China Liquidity Proxy)",
-      "primary_value": 6.702,
+      "primary_value": 6.703,
       "primary_unit": "CNY",
       "secondary_value": null,
       "secondary_label": null,
-      "chg_5d": 0.36,
-      "chg_20d": 0.54,
+      "chg_5d": 0.37,
+      "chg_20d": 0.55,
       "chg_unit": "pct",
       "watch_signal_th": "ดูทิศทางเงินหยวน (USD/CNY) เพื่อประเมินแรงกระตุ้นเศรษฐกิจและกำลังซื้อของจีน",
       "how_it_affects_stocks_th": "นโยบายอัดฉีดสภาพคล่องของจีนส่งผลตรงต่อหุ้นสินค้าโภคภัณฑ์ (เช่น ทองแดง FCX), ชิป/ฮาร์ดแวร์ และแบรนด์สินค้าฟุ่มเฟือยสหรัฐฯ ที่มีฐานลูกค้าในเอเชีย",
-      "current_reading_th": "USD/CNY นิ่งอยู่ที่ 6.702 (5 วัน +0.36%, 20 วัน +0.54%) — PBOC คุมเสถียรภาพค่าเงินต่อเนื่อง"
+      "current_reading_th": "USD/CNY นิ่งอยู่ที่ 6.703 (5 วัน +0.37%, 20 วัน +0.55%) — PBOC คุมเสถียรภาพค่าเงินต่อเนื่อง"
     }
   ],
   "investor_trends": [
