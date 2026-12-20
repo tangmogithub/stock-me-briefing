@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "fetched_at_utc": "2026-12-19T23:01:25Z",
-  "market_asof_date": "2026-12-19",
+  "fetched_at_utc": "2026-12-20T23:01:24Z",
+  "market_asof_date": "2026-12-20",
   "coverage": {
     "symbols_ok": 13,
     "symbols_total": 13
@@ -36,11 +36,11 @@
     },
     "yield_curve_10y_3m_pct": 0.69,
     "dxy": {
-      "value": 106.29,
-      "asof_date": "2026-12-18",
-      "chg_1d": 0.23,
-      "chg_5d": 0.74,
-      "chg_20d": 2.3,
+      "value": 106.44,
+      "asof_date": "2026-12-20",
+      "chg_1d": 0.14,
+      "chg_5d": 0.49,
+      "chg_20d": 2.53,
       "unit": "pct",
       "status": "ok"
     }
@@ -66,7 +66,7 @@
       "chg_unit": "bp",
       "watch_signal_th": "จับตาบอนด์ยีลด์ 10 ปี (^TNX) และ 3 เดือน (^IRX) เพราะเป็นต้นทุนเงินของทั้งโลก",
       "how_it_affects_stocks_th": "ถ้ายีลด์พุ่งแรง = ต้นทุนกู้ยืมแพงขึ้น หุ้น Tech/Growth ที่หวังกำไรในอนาคตจะถูกกด P/E ลงทันที กลับกันถ้ายีลด์นิ่งหรือค่อยๆ ลง หุ้นคุณภาพดีที่มีกระแสเงินสดจริงจะฟื้นตัวได้ไว",
-      "current_reading_th": "ดอกเบี้ยระยะสั้น 3M อยู่ที่ 4.29% และ 10Y อยู่ที่ 4.98% (DXY 5 วัน +0.74%) — ตลาดอยู่ในโหมดรอดูท่าที Fed"
+      "current_reading_th": "ดอกเบี้ยระยะสั้น 3M อยู่ที่ 4.29% และ 10Y อยู่ที่ 4.98% (DXY 5 วัน +0.49%) — ตลาดอยู่ในโหมดรอดูท่าที Fed"
     },
     {
       "code": "ECB",
@@ -75,30 +75,30 @@
       "proxy_label": "อัตราแลกเปลี่ยน EUR/USD (Market-Implied)",
       "primary_value": 1.067,
       "primary_unit": "USD",
-      "secondary_value": 106.29,
+      "secondary_value": 106.44,
       "secondary_label": "Dollar Index (DXY)",
-      "chg_5d": -1.08,
-      "chg_20d": -2.76,
+      "chg_5d": -1.02,
+      "chg_20d": -2.71,
       "chg_unit": "pct",
       "watch_signal_th": "ดูค่าเงินยูโรเทียบดอลลาร์ (EUR/USD) เพื่อวัดส่วนต่างดอกเบี้ยสหรัฐฯ–ยุโรป",
       "how_it_affects_stocks_th": "บริษัทยักษ์ใหญ่ใน S&P 500 ขายของในยุโรปเยอะ หากยูโรอ่อนหนักเมื่อเทียบกับดอลลาร์ รายได้จากยุโรปเมื่อแปลงกลับเป็นดอลลาร์จะหดตัว (FX Headwind)",
-      "current_reading_th": "เงินยูโรอ่อนค่าลง -1.08% ใน 5 วัน (อยู่ที่ 1.067) สะท้อนตลาดมอง ECB มีแนวโน้มผ่อนคลายกว่าหรือเศรษฐกิจยุโรปยังเปราะบางกว่าสหรัฐฯ"
+      "current_reading_th": "เงินยูโรอ่อนค่าลง -1.02% ใน 5 วัน (อยู่ที่ 1.067) สะท้อนตลาดมอง ECB มีแนวโน้มผ่อนคลายกว่าหรือเศรษฐกิจยุโรปยังเปราะบางกว่าสหรัฐฯ"
     },
     {
       "code": "BOJ",
       "name_th": "ธนาคารกลางญี่ปุ่น (BOJ)",
       "proxy_symbol": "USDJPY=X",
       "proxy_label": "อัตราแลกเปลี่ยน USD/JPY (Yen Carry Proxy)",
-      "primary_value": 161.5,
+      "primary_value": 161.66,
       "primary_unit": "JPY",
       "secondary_value": null,
       "secondary_label": null,
-      "chg_5d": -0.04,
-      "chg_20d": 1.12,
+      "chg_5d": 0.16,
+      "chg_20d": 1.72,
       "chg_unit": "pct",
       "watch_signal_th": "จับตา USD/JPY — ตัววัดความเสี่ยง 'Yen Carry Trade' ที่เขย่าตลาดหุ้นโลกได้ในข้ามคืน",
       "how_it_affects_stocks_th": "กองทุนโลกชอบกู้เงินเยนดอกเบี้ยต่ำมาซื้อหุ้นสหรัฐฯ หาก BOJ ส่งสัญญาณขึ้นดอกเบี้ยจนเงินเยนแข็งค่าเร็ว (USD/JPY ร่วงแรง) กองทุนจะถูกบังคับขายหุ้นสหรัฐฯ เพื่อนำเงินไปคืนหนี้เยน",
-      "current_reading_th": "USD/JPY อยู่ที่ 161.50 (5 วัน -0.04%, 20 วัน +1.12%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
+      "current_reading_th": "USD/JPY อยู่ที่ 161.66 (5 วัน +0.16%, 20 วัน +1.72%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
     },
     {
       "code": "PBOC",
