@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "run_id": "2026-12-20-001",
-  "generated_at_utc": "2026-12-20T23:01:27Z",
-  "market_asof_date": "2026-12-18",
+  "run_id": "2026-12-21-001",
+  "generated_at_utc": "2026-12-21T23:01:37Z",
+  "market_asof_date": "2026-12-21",
   "stocks_analyzed": 6,
   "governance_note_th": "รายงานเจาะงบ 10-Q/10-K อัตโนมัตินี้ดึงจากเอกสาร SEC EDGAR จริงเพื่อประกอบการศึกษาต่อเท่านั้น (valuation_status = not_ready, ไม่ใช่คำแนะนำซื้อขาย)",
   "reports": [
@@ -11,15 +11,15 @@
       "company": "Adobe Inc.",
       "sector": "Information Technology",
       "industry": "Application Software",
-      "price_usd": 205.09,
-      "pct_from_52w_high": -42.64,
+      "price_usd": 202.61,
+      "pct_from_52w_high": -43.33,
       "filing_form": "10-Q",
       "filing_date": "2026-09-22",
       "filing_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm",
       "fetch_status": "ok",
       "sec_score": 93,
-      "conviction_score": 76,
-      "total_score": 86,
+      "conviction_score": 73,
+      "total_score": 85,
       "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า",
       "metrics": {
         "revenue_usd": 19776000000.0,
@@ -33,8 +33,8 @@
         "inventory_usd": null,
         "rd_usd": null,
         "operating_margin_pct": 35.45,
-        "true_fcf_yield_pct": 9.86,
-        "forward_pe": 6.66,
+        "true_fcf_yield_pct": 9.98,
+        "forward_pe": 6.58,
         "roe_pct": 61.3
       },
       "business_summary_th": "ซอฟต์แวร์สร้างสรรค์งานดิจิทัล (Photoshop, Premiere, Acrobat) และระบบการตลาดองค์กร",
@@ -51,7 +51,7 @@
           "key": "form4",
           "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
           "status": "neutral",
-          "answer_th": "คนในซื้อ 1 ครั้ง ($2M) · ขาย 2 ครั้ง ($20M) ใน 6 เดือน (ระดับขายทำกำไรปกติ)"
+          "answer_th": "คนในซื้อ 0 ครั้ง ($0) · ขาย 2 ครั้ง ($20M) ใน 6 เดือน (ระดับขายทำกำไรปกติ)"
         },
         {
           "key": "capital_efficiency",
@@ -69,45 +69,463 @@
       "life_story": {
         "origin_growth_th": "ก่อตั้งปี 1982 ที่แคลิฟอร์เนีย โดย John Warnock และ Charles Geschke สร้างมาตรฐาน PostScript, PDF และชุดซอฟต์แวร์ Photoshop/Premiere ที่นักออกแบบทั่วโลกใช้",
         "hardships_th": "เคยกล้าเปลี่ยนโมเดลจากขายกล่องซอฟต์แวร์เป็นรายเดือน (Cloud Subscription) ในปี 2012 จนรายได้ตกชั่วคราวแต่โตยาว 10 ปี ปัจจุบันกำลังสู้ศึกดิสรัปต์จาก AI สร้างภาพ/วิดีโอ",
-        "current_challenge_th": "ราคาหุ้นกำลังถูกตลาดเทขายลงมาจากจุดสูงสุด 52 สัปดาห์แล้ว -42.6% · ยังไม่พบธงแดงรุนแรงในงบย้อนหลัง — แรงกดดันหลักมาจากภาวะตลาด/กลุ่มอุตสาหกรรม",
+        "current_challenge_th": "ราคาหุ้นกำลังถูกตลาดเทขายลงมาจากจุดสูงสุด 52 สัปดาห์แล้ว -43.3% · ยังไม่พบธงแดงรุนแรงในงบย้อนหลัง — แรงกดดันหลักมาจากภาวะตลาด/กลุ่มอุตสาหกรรม",
         "health_th": "สุขภาพการเงินแข็งแรงมาก (ไฟเขียว · คะแนน 93/100) — ทำกำไรและเงินสดเข้าจริง หนี้อยู่ในเกณฑ์ปลอดภัย",
         "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 88% · มีชุมชนครีเอเตอร์และองค์กรการตลาดทั่วโลกที่ผูกงานไว้กับไฟล์มาตรฐาน .PSD/.PDF",
         "team_th": "นำโดย Dr. Anil S. Chakravarthy (CEO มืออาชีพ) · คนในถือหุ้นเอง 0.3% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (21% ของ FCF)"
       },
       "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
       "support_20d": 194.89,
-      "ma_20d": 215.88,
-      "stop_price": 182.53,
+      "ma_20d": 215.12,
+      "stop_price": 182.69,
       "findings": [
         {
           "topic": "demand_revenue",
           "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
-          "excerpt_th": "รายได้รอการรับรู้ประกอบด้วยเงินที่เรียกเก็บหรือรับชำระล่วงหน้าก่อนการรับรู้รายได้จากบริการสมาชิก (Subscription) รวมถึงเงินผูกมัดที่ยกเลิกและขอคืนไม่ได้ และเงินมัดจำลูกค้าที่ขอคืนได้ โดยจะรับรู้เป็นรายได้เมื่อมีการโอนอำนาจควบคุมให้แก่ลูกค้าแล้ว ณ วันที่ 28 สิงหาคม 2026 ยอดคงเหลือของรายได้รอการรับรู้มีมูลค่า...",
+          "excerpt_th": "รายได้รับล่วงหน้าส่วนใหญ่ประกอบด้วยยอดเรียกเก็บเงินหรือการชำระเงินที่ได้รับก่อนการรับรู้รายได้จากบริการสมัครสมาชิก (Subscription) รวมถึงเงินที่ผูกพันไว้แบบไม่สามารถยกเลิกและไม่สามารถขอคืนได้ และเงินมัดจำจากลูกค้าที่ขอคืนได้ ทั้งนี้ รายได้รับล่วงหน้าจะถูกรับรู้เป็นรายได้เมื่อมีการโอนอำนาจการควบคุมไปยังลูกค้าแล้ว โดย ณ วันที่ 28 สิงหาคม 2026 ยอดคงเหลือของรายได้รับล่วงหน้าอยู่ที่...",
           "excerpt_en": "Deferred revenue primarily consists of billings or payments received in advance of revenue recognition from subscription services, including non-cancellable and non-refundable committed funds and refundable customer deposits. Deferred revenue is recognized as revenue when transfer of control to customers has occurred. As of August 28, 2026, the balance of deferred revenue wa..."
         },
         {
           "topic": "margins_rd",
           "label_th": "มาร์จิ้น & งบวิจัย R&D",
-          "excerpt_th": "ค่าใช้จ่ายด้านการวิจัยและพัฒนาประกอบด้วยค่าตอบแทนพนักงานและค่าจ้างภายนอกที่เกี่ยวข้องกับการพัฒนาซอฟต์แวร์ ค่าบริการโฮสติ้งจากบุคคลภายนอก และต้นทุนศูนย์ข้อมูลรวมถึงต้นทุนการฝึกอบรม AI ตลอดจนค่าใช้จ่ายด้านสถานที่ อุปกรณ์คอมพิวเตอร์ และซอฟต์แวร์ที่ใช้ในกิจกรรมการพัฒนาเป็นหลัก",
+          "excerpt_th": "ค่าใช้จ่ายในการวิจัยและพัฒนาส่วนใหญ่ประกอบด้วยค่าตอบแทนพนักงานและค่าจ้างผู้รับเหมาที่เกี่ยวข้องกับการพัฒนาซอฟต์แวร์ ค่าบริการโฮสติ้งจากบุคคลที่สามและต้นทุนศูนย์ข้อมูล (Data Center) รวมถึงต้นทุนการฝึกโมเดล AI ตลอดจนค่าใช้จ่ายด้านอาคารสถานที่ที่เกี่ยวข้อง และค่าใช้จ่ายเกี่ยวกับอุปกรณ์คอมพิวเตอร์และซอฟต์แวร์ที่ใช้ในกิจกรรมการพัฒนา",
           "excerpt_en": "Research and development expenses consist primarily of compensation and contracted costs associated with software development, third-party hosting services and data center costs including AI training costs, related facilities costs and expenses associated with computer equipment and software used in development activities."
         },
         {
           "topic": "inventory_wc",
           "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
-          "excerpt_th": "กระแสเงินสดสุทธิจากกิจกรรมดำเนินงานจำนวน $7.65 billion สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 28 สิงหาคม 2026 มาจากกำไรสุทธิที่ปรับปรุงด้วยรายการที่ไม่ใช่เงินสดเป็นหลัก โดยแหล่งที่มาของเงินทุนหมุนเวียนรวมถึงลูกหนี้การค้าที่ลดลงจากการเก็บเงินสดที่แข็งแกร่ง ส่วนการใช้ไปหลักของเงินทุนหมุนเวียนรวมถึงค่าใช้จ่ายจ่ายล่วงหน้าที่เพิ่มขึ้นและ...",
+          "excerpt_th": "กระแสเงินสดสุทธิจากการดำเนินงานจำนวน $7.65 billion สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 28 สิงหาคม 2026 ส่วนใหญ่มาจากกำไรสุทธิที่ปรับปรุงด้วยผลกระทบสุทธิของรายการที่ไม่ใช่เงินสด แหล่งที่มาของเงินสดจากเงินทุนหมุนเวียนรวมถึงการลดลงของลูกหนี้การค้าจากการจัดเก็บหนี้ที่แข็งแกร่ง ส่วนการใช้ไปของเงินสดจากเงินทุนหมุนเวียนหลักๆ ได้แก่ การเพิ่มขึ้นของค่าใช้จ่ายจ่ายล่วงหน้าและ...",
           "excerpt_en": "Net cash provided by operating activities of $7.65 billion for the nine months ended August 28, 2026 was primarily comprised of net income adjusted for the net effect of non-cash items. Working capital sources of cash included decreases in trade receivables driven by strong cash collections. The primary working capital uses of cash included increases in prepaid expenses and..."
         },
         {
           "topic": "china_geo_risk",
           "label_th": "ความเสี่ยงจีน / ส่งออก / ภาษีศุลกากร",
-          "excerpt_th": "• ต้นทุน ความรับผิดที่อาจเกิดขึ้น ความล่าช้า หรือการสูญเสียยอดขายอันเป็นผลมาจากข้อจำกัดทางการค้าที่บังคับใช้โดยสหรัฐอเมริกาและประเทศอื่น ๆ ตลอดจนกฎหมายการค้า ซึ่งรวมถึงแต่ไม่จำกัดเพียงมาตรการคว่ำบาตรทางเศรษฐกิจ ภาษีศุลกากร และการควบคุมการส่งออก",
+          "excerpt_th": "• ต้นทุน ความรับผิดที่อาจเกิดขึ้น ความล่าช้า หรือการสูญเสียยอดขายอันเป็นผลมาจากข้อจำกัดทางการค้าที่กำหนดโดยสหรัฐอเมริกาและประเทศอื่นๆ รวมถึงกฎหมายการค้า ซึ่งรวมถึงแต่ไม่จำกัดเพียงมาตรการคว่ำบาตรทางเศรษฐกิจ ภาษีศุลกากร และมาตรการควบคุมการส่งออก;",
           "excerpt_en": "• costs, potential liability, delays or loss of sales resulting from trade restrictions imposed by the United States and other countries, as well as trade laws, including but not limited to economic sanctions, tariffs and export controls;"
         },
         {
           "topic": "liquidity_capalloc",
           "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
-          "excerpt_th": "กระแสเงินสดสุทธิที่ใช้ไปในกิจกรรมลงทุนจำนวน $1.91 billion สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 28 สิงหาคม 2026 มีสาเหตุหลักมาจากการเข้าซื้อกิจการ Semrush ในไตรมาสที่สองของปีงบประมาณ 2026 รายจ่ายฝ่ายทุนที่เกิดขึ้นอย่างต่อเนื่อง และการซื้อเงินลงทุนระยะสั้นสุทธิจากเงินสดรับจากการครบกำหนดของเงินลงทุนระยะสั้น ดูรายละเอียดเพิ่มเติมเกี่ยวกับการเข้าซื้อกิจการนี้ในหมายเหตุประกอบงบการเงินข้อ 3",
+          "excerpt_th": "กระแสเงินสดสุทธิที่ใช้ไปในกิจกรรมลงทุนจำนวน $1.91 billion สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 28 สิงหาคม 2026 ส่วนใหญ่เกิดจากการเข้าซื้อกิจการ Semrush ในไตรมาสที่ 2 ของปีงบประมาณ 2026 รายจ่ายฝ่ายทุนที่เกิดขึ้นอย่างต่อเนื่อง และการซื้อเงินลงทุนระยะสั้นสุทธิจากเงินสดที่ได้รับจากการครบกำหนดไถ่ถอนของเงินลงทุนระยะสั้น โปรดดูหมายเหตุประกอบงบการเงินข้อ 3 สำหรับรายละเอียดเพิ่มเติมเกี่ยวกับการเข้าซื้อกิจการนี้",
           "excerpt_en": "Net cash used for investing activities of $1.91 billion for the nine months ended August 28, 2026 was primarily due to our acquisition of Semrush in the second quarter of fiscal 2026, ongoing capital expenditures and purchases of short-term investments, net of proceeds from maturities of short-term investments. See Note 3 for further details regarding this acquisition."
+        }
+      ],
+      "valuation_status": "not_ready"
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom",
+      "sector": "Information Technology",
+      "industry": "Semiconductors",
+      "price_usd": 399.79,
+      "pct_from_52w_high": -16.7,
+      "filing_form": "10-K",
+      "filing_date": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+      "fetch_status": "ok",
+      "sec_score": 90,
+      "conviction_score": 78,
+      "total_score": 85,
+      "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า",
+      "metrics": {
+        "revenue_usd": 106531000000.0,
+        "operating_income_usd": 54742000000.0,
+        "cfo_usd": 47239000000.0,
+        "capex_usd": 1958000000.0,
+        "sbc_usd": 8328000000.0,
+        "true_fcf_usd": 36953000000.0,
+        "cash_usd": 28624000000.0,
+        "long_term_debt_usd": 57223000000.0,
+        "inventory_usd": 5733000000.0,
+        "rd_usd": 11826000000.0,
+        "operating_margin_pct": 51.39,
+        "true_fcf_yield_pct": 1.94,
+        "forward_pe": 13.03,
+        "roe_pct": 46.9
+      },
+      "business_summary_th": "ชิปเครือข่ายความเร็วสูง (Switch/Router) + ชิป AI แบบสั่งทำพิเศษ (Custom ASIC/XPU) + ซอฟต์แวร์องค์กร VMware",
+      "ip_moat_th": "ถือสิทธิบัตรชิปเชื่อมต่อความเร็วสูง (SerDes/Tomahawk) และร่วมออกแบบชิป AI (TPU/ASIC) ให้ยักษ์ใหญ่ — ลูกค้าเปลี่ยนเจ้าไม่ได้เพราะเสี่ยงระบบล่ม",
+      "leadership_summary_th": "Hock Tan เดินตามตำรา Capital Allocator ระดับตำนาน — ซื้อกิจการที่มีปราการแข็งแกร่ง (เช่น VMware) แล้วตัดไขมันจนสร้างกระแสเงินสดอิสระมหาศาล พร้อมปั้นธุรกิจ Custom AI Silicon โตแรง",
+      "diligence_results": [
+        {
+          "key": "say_do",
+          "label_th": "Say-Do Ratio (4 ไตรมาสล่าสุด)",
+          "status": "pass",
+          "answer_th": "ทำได้ตาม/เกินเป้า 4/4 ไตรมาสล่าสุด (เฉลี่ย +4.3%) — ผู้บริหารส่งมอบผลงานตรงตามที่สัญญา"
+        },
+        {
+          "key": "form4",
+          "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
+          "status": "warn",
+          "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 6 ครั้ง ($271M) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
+        },
+        {
+          "key": "capital_efficiency",
+          "label_th": "ประสิทธิภาพเงินทุน (ROE / ROA)",
+          "status": "pass",
+          "answer_th": "ROE 46.9% · ROA 18.4% — ใช้เงินทุนได้คุ้มค่ามากระดับบริษัทคุณภาพสูง"
+        },
+        {
+          "key": "crisis_test",
+          "label_th": "บททดสอบวิกฤต & จุดจับตา CEO",
+          "status": "pass",
+          "answer_th": "ผ่านการพิสูจน์แล้ว — จุดจับตาปัจจุบัน: เช็กการสืบทอดตำแหน่ง CEO ในอนาคตและวินัยการลดหนี้หลังดีลซื้อกิจการขนาดใหญ่"
+        }
+      ],
+      "life_story": {
+        "origin_growth_th": "มีรากจากแผนกเซมิคอนดักเตอร์ของ HP (ก่อตั้งปี 1961) ก่อน Hock Tan เข้ามาบริหารและรวมกิจการกับ Broadcom และซื้อ VMware จนกลายเป็นยักษ์ใหญ่ชิปเครือข่าย AI และซอฟต์แวร์องค์กร",
+        "hardships_th": "เคยถูกสหรัฐฯ สั่งห้ามดีลซื้อ Qualcomm ปี 2018 ด้วยเหตุผลความมั่นคง แต่พลิกกลยุทธ์มาซื้อซอฟต์แวร์องค์กรและออกแบบชิป Custom AI (TPU/ASIC) จนเติบโตมหาศาล",
+        "current_challenge_th": "ราคาหุ้นกำลังพักฐานย่อตัว -16.7% จากจุดสูงสุด 52 สัปดาห์ · ยังไม่พบธงแดงรุนแรงในงบย้อนหลัง — แรงกดดันหลักมาจากภาวะตลาด/กลุ่มอุตสาหกรรม",
+        "health_th": "สุขภาพการเงินแข็งแรงมาก (ไฟเขียว · คะแนน 90/100) — ทำกำไรและเงินสดเข้าจริง หนี้อยู่ในเกณฑ์ปลอดภัย",
+        "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 80% · เป็นพันธมิตรออกแบบชิป AI ร่วมกับ Google, Meta และยักษ์ใหญ่คลาวด์ พร้อมฐานลูกค้าองค์กร VMware ทั่วโลก",
+        "team_th": "นำโดย Mr. Hock Eng Tan (CEO มืออาชีพ) · คนในถือหุ้นเอง 2.0% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (18% ของ FCF)"
+      },
+      "ta_signal_label_th": "ตึงตัว (ไม่ไล่ราคา / รอแบ่งขาย)",
+      "support_20d": 278.0,
+      "ma_20d": 337.32,
+      "stop_price": 250.26,
+      "findings": [
+        {
+          "topic": "demand_revenue",
+          "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
+          "excerpt_th": "นอกจากนี้ ลูกค้าบางรายของเราอาจและได้เรียกร้องเงื่อนไขด้านราคาและสัญญามากขึ้น เช่น การขอเช่าแทนการซื้อชิปเร่งความเร็ว AI แบบสั่งทำพิเศษ (Custom AI Accelerators) หรือ XPUs หรือชุดแร็คและระบบ AI แบบครบวงจรที่ใช้ XPUs ของเรา รวมถึงการขอรูปแบบการจัดหาเงินทุนทางเลือกสำหรับการเช่าดังกล่าวหรือรูปแบบการเลื่อนชำระเงินอื่นๆ ส่งผลให้เราอาจไม่...",
+          "excerpt_en": "In addition, certain of our customers may make and have made greater demands on us regarding pricing and contractual terms, such as seeking to lease rather than purchase our custom AI accelerators or XPUs or full AI racks or systems based on our XPUs, as well as seeking alternative financing arrangements for such leases or other deferred payment models. As a result, we may n..."
+        },
+        {
+          "topic": "margins_rd",
+          "label_th": "มาร์จิ้น & งบวิจัย R&D",
+          "excerpt_th": "อัตรากำไรขั้นต้นของเราขึ้นอยู่กับหลายปัจจัย ได้แก่ สัดส่วนผลิตภัณฑ์ (Product Mix) ลำดับความสำคัญของการใช้จ่าย ข้อจำกัดด้านอุปทาน และโมเดลธุรกิจ",
+          "excerpt_en": "Our gross margin is dependent on several factors, including our product mix, spending priorities, supply constraints and business model."
+        },
+        {
+          "topic": "inventory_wc",
+          "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
+          "excerpt_th": "สินค้าคงเหลือ เราตีมูลค่าสินค้าคงเหลือด้วยราคาทุนจริงหรือมูลค่าสุทธิที่จะได้รับแล้วแต่อย่างใดจะต่ำกว่า โดยกำหนดราคาทุนตามวิธีเข้าก่อน-ออกก่อน (FIFO) ต้นทุนสินค้าคงเหลือประกอบด้วยเวเฟอร์เซมิคอนดักเตอร์และวัตถุดิบอื่นๆ รวมถึงต้นทุนการประกอบและการทดสอบผลิตภัณฑ์และวัตถุดิบเหล่านั้น ตลอดจนค่าแรงและโสหุ้ยการผลิตที่เกี่ยวข้องกับการผลิตของเรา...",
+          "excerpt_en": "Inventory. We value our inventory at the lower of actual cost or net realizable value of the inventory, with cost being determined under the first-in, first-out method. Inventory costs consist of semiconductor wafers and other materials, as well as the costs of assembling and testing those products and materials, including personnel and overhead related to our manufacturing..."
+        },
+        {
+          "topic": "china_geo_risk",
+          "label_th": "ความเสี่ยงจีน / ส่งออก / ภาษีศุลกากร",
+          "excerpt_th": "ความไม่แน่นอนที่ต่อเนื่องหรือภาวะเศรษฐกิจโลกที่ถดถอยลง การขึ้นภาษีศุลกากรเพิ่มเติมและความตึงเครียดทางการค้าที่ทวีความรุนแรงขึ้นระหว่างสหรัฐฯ และคู่ค้าอย่างจีน ความผันผวนทางภูมิรัฐศาสตร์และความขัดแย้งที่เพิ่มขึ้นเช่นในตะวันออกกลาง รวมถึงการแยกตัวออกจากกันของเศรษฐกิจโลก (Decoupling) อาจส่งผลให้เกิดการชะลอตัวทางเศรษฐกิจโลกและการเปลี่ยนแปลงในระยะยาวต่อการค้าโลก เช่น...",
+          "excerpt_en": "Continued uncertainty or worsening of global economic conditions, additional tariffs and escalations of trade tensions between the U.S. and its trading partners such as China, increased geopolitical volatility and conflicts such as in the Middle East and the decoupling of global economies could result in a global economic slowdown and long-term changes to global trade such a..."
+        },
+        {
+          "topic": "liquidity_capalloc",
+          "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
+          "excerpt_th": "ความต้องการสภาพคล่องระยะสั้นและระยะยาวของเราส่วนใหญ่เกิดจาก: (i) ความต้องการเงินทุนหมุนเวียน (ii) ความต้องการด้านการวิจัยและพัฒนาและรายจ่ายฝ่ายทุน (iii) การจ่ายเงินปันผลเป็นเงินสด (หากและเมื่อคณะกรรมการบริษัทประกาศจ่าย) (iv) การชำระดอกเบี้ยและเงินต้นที่เกี่ยวข้องกับหนี้สินคงค้างจำนวน $58,827 million (v) การจ่ายภาษีเงินได้ (vi...",
+          "excerpt_en": "Our short-term and long-term liquidity requirements primarily arise from: (i) working capital requirements, (ii) research and development and capital expenditure needs, (iii) cash dividend payments (if and when declared by our Board of Directors), (iv) interest and principal payments related to our $58,827 million of outstanding indebtedness, (v) payment of income taxes, (vi..."
+        }
+      ],
+      "valuation_status": "not_ready"
+    },
+    {
+      "ticker": "NXPI",
+      "company": "NXP Semiconductors",
+      "sector": "Information Technology",
+      "industry": "Semiconductors",
+      "price_usd": 272.35,
+      "pct_from_52w_high": -17.16,
+      "filing_form": "10-Q",
+      "filing_date": "2026-10-27",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000059/nxpi-20260927.htm",
+      "fetch_status": "ok",
+      "sec_score": 87,
+      "conviction_score": 83,
+      "total_score": 85,
+      "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า",
+      "metrics": {
+        "revenue_usd": 10463000000.0,
+        "operating_income_usd": 3804000000.0,
+        "cfo_usd": 2909000000.0,
+        "capex_usd": 199000000.0,
+        "sbc_usd": 328000000.0,
+        "true_fcf_usd": 2382000000.0,
+        "cash_usd": 3943000000.0,
+        "long_term_debt_usd": 9979000000.0,
+        "inventory_usd": 2596000000.0,
+        "rd_usd": 1807000000.0,
+        "operating_margin_pct": 36.36,
+        "true_fcf_yield_pct": 4.69,
+        "forward_pe": 14.86,
+        "roe_pct": 28.7
+      },
+      "business_summary_th": "ชิปควบคุมในรถยนต์ (Automotive MCU/Radar), ชิป NFC แตะจ่ายเงิน และชิป Edge AI อุตสาหกรรม",
+      "ip_moat_th": "สิทธิบัตรชิปเรดาร์รถยนต์, NFC และระบบความปลอดภัยฝังตัวที่ค่ายรถทั่วโลกใช้เป็นมาตรฐาน",
+      "leadership_summary_th": "Rafael Sotomayor (ขึ้นเป็น CEO ต่อจาก Kurt Sievers) สานต่อวินัยการเงินระดับสูงของ NXP ที่คุม Gross Margin >55% และสร้างเงินสดคืนผู้ถือหุ้นสม่ำเสมอแม้ในวัฏจักรชิปรถยนต์ชะลอ",
+      "diligence_results": [
+        {
+          "key": "say_do",
+          "label_th": "Say-Do Ratio (4 ไตรมาสล่าสุด)",
+          "status": "pass",
+          "answer_th": "ทำได้ตาม/เกินเป้า 4/4 ไตรมาสล่าสุด (เฉลี่ย +1.9%) — ผู้บริหารส่งมอบผลงานตรงตามที่สัญญา"
+        },
+        {
+          "key": "form4",
+          "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
+          "status": "neutral",
+          "answer_th": "คนในซื้อ 0 ครั้ง ($0) · ขาย 3 ครั้ง ($1M) ใน 6 เดือน (ระดับขายทำกำไรปกติ)"
+        },
+        {
+          "key": "capital_efficiency",
+          "label_th": "ประสิทธิภาพเงินทุน (ROE / ROA)",
+          "status": "pass",
+          "answer_th": "ROE 28.7% · ROA 10.8% — ใช้เงินทุนได้คุ้มค่ามากระดับบริษัทคุณภาพสูง"
+        },
+        {
+          "key": "crisis_test",
+          "label_th": "บททดสอบวิกฤต & จุดจับตา CEO",
+          "status": "pass",
+          "answer_th": "ผ่านการพิสูจน์แล้ว — จุดจับตาปัจจุบัน: เช็กการฟื้นตัวของคำสั่งซื้อกลุ่ม Automotive/Industrial และการขยายแพลตฟอร์ม Software-Defined Vehicle"
+        }
+      ],
+      "life_story": {
+        "origin_growth_th": "แยกตัวจาก Philips Semiconductors ในเนเธอร์แลนด์ปี 2006 และควบรวม Freescale ปี 2015 เติบโตเป็นผู้นำชิปควบคุมรถยนต์ เรดาร์ และชิป NFC แตะจ่ายเงินทั่วโลก",
+        "hardships_th": "เคยผ่านดีลควบรวมกับ Qualcomm ที่ล่มเพราะจีนไม่อนุมัติปี 2018 และวัฏจักรสต็อกชิปรถยนต์ล้นตลาดหลายรอบ แต่ยังรักษามาร์จิ้นและกระแสเงินสดได้แข็งแกร่ง",
+        "current_challenge_th": "ราคาหุ้นกำลังพักฐานย่อตัว -17.2% จากจุดสูงสุด 52 สัปดาห์ · ยังไม่พบธงแดงรุนแรงในงบย้อนหลัง — แรงกดดันหลักมาจากภาวะตลาด/กลุ่มอุตสาหกรรม",
+        "health_th": "สุขภาพการเงินแข็งแรงมาก (ไฟเขียว · คะแนน 87/100) — ทำกำไรและเงินสดเข้าจริง หนี้อยู่ในเกณฑ์ปลอดภัย แถมยังอัดงบวิจัย R&D 17.3% เพื่อสร้างอนาคตต่อด้วย",
+        "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 101% · ได้รับความไว้วางใจจากค่ายรถยนต์ชั้นนำทั่วโลก (Tier-1 Auto) และผู้ผลิตสมาร์ทโฟนรายใหญ่",
+        "team_th": "นำโดย Mr. Rafael  Sotomayor (CEO มืออาชีพ) · คนในถือหุ้นเอง 0.4% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (12% ของ FCF)"
+      },
+      "ta_signal_label_th": "รถเริ่มออก (โซนไม้ 1–2)",
+      "support_20d": 226.19,
+      "ma_20d": 257.97,
+      "stop_price": 206.75,
+      "findings": [
+        {
+          "topic": "demand_revenue",
+          "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
+          "excerpt_th": "รายได้สำหรับงวดสามเดือนสิ้นสุดวันที่ 27 กันยายน 2026 อยู่ที่ $3,786 million เทียบกับ $3,496 million สำหรับงวดสามเดือนสิ้นสุดวันที่ 28 มิถุนายน 2026 เพิ่มขึ้น $290 million หรือ 8.3% เมื่อเทียบกับไตรมาสก่อนหน้า (QoQ) ซึ่งสูงกว่าที่ฝ่ายบริหารคาดการณ์ไว้เล็กน้อย หากแยกตามตลาดปลายทาง ตลาดยานยนต์ (Automotive) เพิ่มขึ้น $132 million หรือ 6.8% และตลาดอุตสาหกรรมและ IoT (Industrial & IoT) เพิ่มขึ้น $47 million...",
+          "excerpt_en": "Revenue for the three months ended September 27, 2026, was $3,786 million compared to $3,496 million for the three months ended June 28, 2026, an increase of $290 million or 8.3% quarter-on-quarter, slightly ahead of management's expectations. Within our end markets, the Automotive end market increased $132 million or 6.8%, the Industrial & IoT end market increased $47 milli..."
+        },
+        {
+          "topic": "margins_rd",
+          "label_th": "มาร์จิ้น & งบวิจัย R&D",
+          "excerpt_th": "บริษัทมีสัญญาเช่าดำเนินงานและสัญญาเช่าเงินทุนที่เกี่ยวข้องกับอาคาร (สำนักงานใหญ่ ศูนย์วิจัยและพัฒนา โรงงานผลิต และศูนย์ข้อมูล) ที่ดิน เครื่องจักรและงานติดตั้ง รวมถึงอุปกรณ์อื่นๆ (ยานพาหนะและอุปกรณ์สำนักงานบางประเภท) ณ วันที่ 27 กันยายน 2026 จำนวนเงินที่เกี่ยวข้องกับการจ่ายค่าเช่าในอนาคตสำหรับภาระผูกพันตามสัญญาเช่าดำเนินงานรวมทั้งสิ้น $ 700...",
+          "excerpt_en": "The Company has operating and finance lease arrangements related to buildings (corporate offices, research and development and manufacturing facilities and datacenters), land, machinery and installations and other equipment (vehicles and certain office equipment). As of September 27, 2026, amounts related to future lease payments for operating lease obligations totaled $ 700..."
+        },
+        {
+          "topic": "inventory_wc",
+          "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
+          "excerpt_th": "- สินค้าคงเหลือเพิ่มขึ้น $180 million เพื่อให้สอดคล้องกับความต้องการที่คาดการณ์ไว้,",
+          "excerpt_en": "- Increase in inventories of $180 million to align inventory on hand with expected demand,"
+        },
+        {
+          "topic": "china_geo_risk",
+          "label_th": "ความเสี่ยงจีน / ส่งออก / ภาษีศุลกากร",
+          "excerpt_th": "• การเปลี่ยนแปลงนโยบายการค้าโลกล่าสุด รวมถึงภาษีศุลกากรและมาตรการทางการค้าที่เกี่ยวข้องซึ่งประกาศโดยสหรัฐฯ จีน และประเทศอื่นๆ ตลอดจนโอกาสที่จะเกิดอุปสรรคต่อการค้าระหว่างประเทศที่เพิ่มขึ้น ซึ่งรวมถึงการกำหนดภาษีศุลกากรใหม่หรือการขึ้นภาษี และผลกระทบที่ตามมาต่อห่วงโซ่อุปทานเดิมของเรา;",
+          "excerpt_en": "• recent changes in global trade policy including tariffs and related trade actions announced by the U.S., China and other countries, potential increase of barriers to international trade, including the imposition of new or increased tariffs, and resulting disruptions to our established supply chains;"
+        },
+        {
+          "topic": "liquidity_capalloc",
+          "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
+          "excerpt_th": "เราจัดหาสภาพคล่องและแหล่งเงินทุนหลักจากกระแสเงินสดจากการดำเนินงาน เรายังคงสร้างกระแสเงินสดจากการดำเนินงานที่เป็นบวกอย่างแข็งแกร่ง ณ สิ้นไตรมาสที่ 3 ของปี 2026 ยอดเงินสดคงเหลือของเราอยู่ที่ $3,943 million เพิ่มขึ้น $676 million เมื่อเทียบกับวันที่ 31 ธันวาคม 2025 เมื่อนำวงเงินสินเชื่อหมุนเวียนแบบไม่มีหลักประกันที่ยังไม่ได้เบิกใช้มาคำนวณร่วมด้วย...",
+          "excerpt_en": "We derive our liquidity and capital resources primarily from our cash flows from operations. We continue to generate strong positive operating cash flows. At the end of the third quarter of 2026, our cash balance was $3,943 million, an increase of $676 million compared to December 31, 2025. Taking into account the available amount of the unsecured revolving credit facility o..."
+        }
+      ],
+      "valuation_status": "not_ready"
+    },
+    {
+      "ticker": "HAS",
+      "company": "Hasbro",
+      "sector": "Consumer Discretionary",
+      "industry": "Leisure Products",
+      "price_usd": 105.07,
+      "pct_from_52w_high": -14.78,
+      "filing_form": "10-Q",
+      "filing_date": "2026-10-29",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/46080/000004608026000065/has-20260927.htm",
+      "fetch_status": "ok",
+      "sec_score": 97,
+      "conviction_score": 51,
+      "total_score": 79,
+      "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า",
+      "metrics": {
+        "revenue_usd": 3735100000.0,
+        "operating_income_usd": 1040100000.0,
+        "cfo_usd": 907300000.0,
+        "capex_usd": 70700000.0,
+        "sbc_usd": 68500000.0,
+        "true_fcf_usd": 768100000.0,
+        "cash_usd": 850700000.0,
+        "long_term_debt_usd": 2616400000.0,
+        "inventory_usd": 358900000.0,
+        "rd_usd": 275000000.0,
+        "operating_margin_pct": 27.85,
+        "true_fcf_yield_pct": 6.99,
+        "forward_pe": 14.99,
+        "roe_pct": 139.8
+      },
+      "business_summary_th": "ดำเนินธุรกิจขายสินค้าและบริการในกลุ่ม Leisure Products",
+      "ip_moat_th": "จุดแข็งอยู่ที่แบรนด์, ช่องทางจัดจำหน่าย, ทำเล หรือความประหยัดต่อขนาด (Scale)",
+      "leadership_summary_th": "นำโดย Mr. Christian P. Cocks — แนะนำตรวจประวัติการทำได้ตามเป้า (Say-Do Ratio) ใน Earnings Call 4 ไตรมาสล่าสุด",
+      "diligence_results": [
+        {
+          "key": "say_do",
+          "label_th": "Say-Do Ratio (4 ไตรมาสล่าสุด)",
+          "status": "pass",
+          "answer_th": "ทำได้ตาม/เกินเป้า 4/4 ไตรมาสล่าสุด (เฉลี่ย +39.6%) — ผู้บริหารส่งมอบผลงานตรงตามที่สัญญา"
+        },
+        {
+          "key": "form4",
+          "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
+          "status": "warn",
+          "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 12 ครั้ง ($9M) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
+        },
+        {
+          "key": "capital_efficiency",
+          "label_th": "ประสิทธิภาพเงินทุน (ROE / ROA)",
+          "status": "pass",
+          "answer_th": "ROE 139.8% · ROA 14.9% — ใช้เงินทุนได้คุ้มค่ามากระดับบริษัทคุณภาพสูง"
+        },
+        {
+          "key": "crisis_test",
+          "label_th": "บททดสอบวิกฤต & จุดจับตา CEO",
+          "status": "warn",
+          "answer_th": "ต้องจับตาการรับมือช่วงเศรษฐกิจชะลอ — เช็กการซื้อ/ขายหุ้นของคนใน (Form 4) และทิศทาง ROIC ว่าดีขึ้นหรือแย่ลง"
+        }
+      ],
+      "life_story": {
+        "origin_growth_th": "Hasbro เป็นบริษัทจดทะเบียนในตลาดสหรัฐฯ กลุ่ม Consumer Discretionary (Leisure Products) ที่เติบโตจนผ่านเกณฑ์เข้าสู่จักรวาลบริษัทชั้นนำและสร้างฐานรายได้ในอุตสาหกรรมเฉพาะทางของตัวเอง",
+        "hardships_th": "ผ่านวัฏจักรดอกเบี้ยขาขึ้นและแรงกดดันเงินเฟ้อช่วงปี 2022–2025 มาได้จนยังยืนหยัดในกลุ่มบริษัทขนาดใหญ่ (แนะนำเช็กประวัติการผ่านวิกฤตและหนี้สินย้อนหลัง 5 ปีเพิ่มเติมในรายงาน 10-K)",
+        "current_challenge_th": "ราคาหุ้นกำลังพักฐานย่อตัว -14.8% จากจุดสูงสุด 52 สัปดาห์ · ยังไม่พบธงแดงรุนแรงในงบย้อนหลัง — แรงกดดันหลักมาจากภาวะตลาด/กลุ่มอุตสาหกรรม",
+        "health_th": "สุขภาพการเงินแข็งแรงมาก (ไฟเขียว · คะแนน 97/100) — ทำกำไรและเงินสดเข้าจริง หนี้อยู่ในเกณฑ์ปลอดภัย",
+        "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 100%",
+        "team_th": "นำโดย Mr. Christian P. Cocks (CEO มืออาชีพ) · คนในถือหุ้นเอง 0.6% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (8% ของ FCF)"
+      },
+      "ta_signal_label_th": "กำลังทิ้งตัว (รอหยุดไหลก่อนเปิดไม้ 1)",
+      "support_20d": 103.93,
+      "ma_20d": 113.88,
+      "stop_price": 97.81,
+      "findings": [
+        {
+          "topic": "demand_revenue",
+          "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
+          "excerpt_th": "กลุ่มแบรนด์เติบโต (GROW BRANDS): รายได้สุทธิในพอร์ตโฟลิโอ Grow Brands เพิ่มขึ้น $222.9 million หรือ 23.0% ในไตรมาสที่ 3 ของปี 2026 เทียบกับไตรมาสที่ 3 ของปี 2025 การเพิ่มขึ้นของรายได้สุทธิส่วนใหญ่สะท้อนถึงรายได้สุทธิที่สูงขึ้นจาก Magic: The Gathering ซึ่งเติบโตขึ้น $156.7 million หรือ 34.1% โดยได้รับแรงหนุนจากผลการดำเนินงานที่แข็งแกร่งของชุด Universes Beyond The Hobbit ที่วางจำหน่ายในช่วง...",
+          "excerpt_en": "GROW BRANDS: Net revenues in the Grow Brands portfolio increased $222.9 million, or 23.0%, in the third quarter of 2026 compared to the third quarter of 2025. The net revenue increase primarily reflects higher net revenues from Magic: The Gathering , which grew by $156.7 million, or 34.1%, driven by strong performance of the Universes Beyond The Hobbit set released during th..."
+        },
+        {
+          "topic": "inventory_wc",
+          "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
+          "excerpt_th": "ณ วันที่ 27 กันยายน 2026 บริษัทมีผลขาดทุนรอตัดบัญชีสุทธิคงเหลือจากสัญญาซื้อขายเงินตราต่างประเทศล่วงหน้า (หลังหักภาษี) จำนวน $ 0.4 million ในองค์ประกอบอื่นของกำไรขาดทุนเบ็ดเสร็จสะสม (AOCL) ตราสารเหล่านี้ใช้ป้องกันความเสี่ยงจากการชำระเงินที่เกี่ยวข้องกับสินค้าคงเหลือที่ซื้อในงวดเก้าเดือนสิ้นสุดวันที่ 27 กันยายน 2026 หรือที่คาดว่าจะซื้อไปจนถึงปี 2028 ค่าใช้จ่ายระหว่างบริษัทที่คาดว่าจะจ่ายหรือได้รับในปี 2026 และ 2027 และ...",
+          "excerpt_en": "As of September 27, 2026, the Company had remaining net deferred losses on foreign currency forward contracts, net of tax, of $ 0.4 million in AOCL. These instruments hedge payments related to inventory purchased in the nine months ended September 27, 2026 or forecasted to be purchased through 2028, intercompany expenses expected to be paid or received during 2026 and 2027 a..."
+        },
+        {
+          "topic": "china_geo_risk",
+          "label_th": "ความเสี่ยงจีน / ส่งออก / ภาษีศุลกากร",
+          "excerpt_th": "• ความเสี่ยงที่เกี่ยวข้องกับการกระจุกตัวของการผลิตสินค้าส่วนใหญ่ของเราในสาธารณรัฐประชาชนจีน ซึ่งรวมถึงความเสี่ยงจากอัตราภาษีศุลกากรที่เพิ่มขึ้นสำหรับการค้าระหว่างจีนและสหรัฐฯ และความสามารถของเราในการกระจายแหล่งผลิตสินค้าให้หลากหลายเพื่อลดการพึ่งพาซัพพลายเออร์ในจีน;",
+          "excerpt_en": "• risks relating to the concentration of manufacturing for many of our products in the People’s Republic of China, which include the risks associated with increased tariffs imposed on trade between China and the U.S., and our ability to successfully diversify sourcing of our products to reduce reliance on sources of supply in China;"
+        },
+        {
+          "topic": "liquidity_capalloc",
+          "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
+          "excerpt_th": "ในช่วงงวดสามเดือนและเก้าเดือนสิ้นสุดวันที่ 27 กันยายน 2026 บริษัทได้ซื้อคืนหุ้นกู้ครบกำหนดปี 2027, 2040 และ 2044 เป็นจำนวน $ 29.1 million และ $ 154.1 million ตามลำดับ และบันทึกขาดทุนจากการไถ่ถอนหนี้ $ 0.1 million และกำไรจากการไถ่ถอนหนี้ $ 1.6 million ตามลำดับ ในรายการค่าใช้จ่าย (รายได้) อื่น สุทธิ ในงบกำไรขาดทุนรวม สำหรับงวดสามเดือนและ...",
+          "excerpt_en": "During the three and nine months ended September 27, 2026, the Company repurchased $ 29.1 million and $ 154.1 million, respectively, of its 2027, 2040, and 2044 Notes and recorded a loss on extinguishment of $ 0.1 million and a gain on extinguishment of $ 1.6 million, respectively, in Other expense (income), net in the Consolidated Statements of Operations. For the three and..."
+        }
+      ],
+      "valuation_status": "not_ready"
+    },
+    {
+      "ticker": "UBER",
+      "company": "Uber",
+      "sector": "Industrials",
+      "industry": "Passenger Ground Transportation",
+      "price_usd": 60.42,
+      "pct_from_52w_high": -31.02,
+      "filing_form": "10-Q",
+      "filing_date": "2026-11-04",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm",
+      "fetch_status": "ok",
+      "sec_score": 87,
+      "conviction_score": 66,
+      "total_score": 79,
+      "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า",
+      "metrics": {
+        "revenue_usd": 42160000000.0,
+        "operating_income_usd": 5260000000.0,
+        "cfo_usd": 7852000000.0,
+        "capex_usd": 239000000.0,
+        "sbc_usd": 1614000000.0,
+        "true_fcf_usd": 5999000000.0,
+        "cash_usd": 9558000000.0,
+        "long_term_debt_usd": 15664000000.0,
+        "inventory_usd": null,
+        "rd_usd": 3267000000.0,
+        "operating_margin_pct": 12.48,
+        "true_fcf_yield_pct": 6.5,
+        "forward_pe": 13.76,
+        "roe_pct": 12.3
+      },
+      "business_summary_th": "ผลิตอุปกรณ์โครงสร้างพื้นฐาน พลังงาน วัตถุดิบ หรือบริการวิศวกรรมในกลุ่ม Passenger Ground Transportation",
+      "ip_moat_th": "จุดแข็งอยู่ที่โรงงาน/โครงข่ายที่สร้างใหม่ได้ยาก (Tangible Assets) + มาตรฐานวิศวกรรมและขนาดเศรษฐกิจ",
+      "leadership_summary_th": "นำโดย Mr. Dara  Khosrowshahi — แนะนำตรวจประวัติการทำได้ตามเป้า (Say-Do Ratio) ใน Earnings Call 4 ไตรมาสล่าสุด",
+      "diligence_results": [
+        {
+          "key": "say_do",
+          "label_th": "Say-Do Ratio (4 ไตรมาสล่าสุด)",
+          "status": "warn",
+          "answer_th": "ทำได้เกินเป้าแค่ 1/4 ไตรมาสล่าสุด (เฉลี่ย -49.0%) — ระวังผู้บริหารตั้งเป้าสูงเกินจริง"
+        },
+        {
+          "key": "form4",
+          "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
+          "status": "pass",
+          "answer_th": "คนในซื้อจริง 2 ครั้ง ($15M) vs ขาย 2 ครั้ง ($4M) ใน 6 เดือน — สัญญาณความมั่นใจบวก"
+        },
+        {
+          "key": "capital_efficiency",
+          "label_th": "ประสิทธิภาพเงินทุน (ROE / ROA)",
+          "status": "neutral",
+          "answer_th": "ROE 12.3% · ROA 6.5% — ประสิทธิภาพเงินทุนระดับปานกลาง"
+        },
+        {
+          "key": "crisis_test",
+          "label_th": "บททดสอบวิกฤต & จุดจับตา CEO",
+          "status": "pass",
+          "answer_th": "งบดุลแกร่ง (เงินสดรับมือหนี้ได้ดี) ช่วยให้ผู้บริหารมีเกราะกันกระแทกยามตลาดผันผวน"
+        }
+      ],
+      "life_story": {
+        "origin_growth_th": "Uber เป็นบริษัทจดทะเบียนในตลาดสหรัฐฯ กลุ่ม Industrials (Passenger Ground Transportation) ที่เติบโตจนผ่านเกณฑ์เข้าสู่จักรวาลบริษัทชั้นนำและสร้างฐานรายได้ในอุตสาหกรรมเฉพาะทางของตัวเอง",
+        "hardships_th": "ผ่านวัฏจักรดอกเบี้ยขาขึ้นและแรงกดดันเงินเฟ้อช่วงปี 2022–2025 มาได้จนยังยืนหยัดในกลุ่มบริษัทขนาดใหญ่ (แนะนำเช็กประวัติการผ่านวิกฤตและหนี้สินย้อนหลัง 5 ปีเพิ่มเติมในรายงาน 10-K)",
+        "current_challenge_th": "ราคาหุ้นกำลังถูกตลาดเทขายลงมาจากจุดสูงสุด 52 สัปดาห์แล้ว -31.0% · ยังไม่พบธงแดงรุนแรงในงบย้อนหลัง — แรงกดดันหลักมาจากภาวะตลาด/กลุ่มอุตสาหกรรม",
+        "health_th": "สุขภาพการเงินแข็งแรงมาก (ไฟเขียว · คะแนน 87/100) — ทำกำไรและเงินสดเข้าจริง หนี้อยู่ในเกณฑ์ปลอดภัย",
+        "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 85%",
+        "team_th": "นำโดย Mr. Dara  Khosrowshahi (ผู้ก่อตั้งนำทัพเอง (Founder-Led)) · คนในถือหุ้นเอง 0.2% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (21% ของ FCF)"
+      },
+      "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
+      "support_20d": 56.13,
+      "ma_20d": 62.68,
+      "stop_price": 53.1,
+      "findings": [
+        {
+          "topic": "demand_revenue",
+          "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
+          "excerpt_th": "ณ วันที่ 30 กันยายน 2026 เราได้รับหนังสือประเมินภาษีหลายฉบับจากกรมสรรพากรและศุลกากรแห่งสหราชอาณาจักร (“HMRC”) ซึ่งโต้แย้งการตีความคำสั่งภาษีมูลค่าเพิ่มปี 1987 (VAT Order 1987) ของเราสำหรับช่วงเดือนมีนาคม 2022 ถึงธันวาคม 2025 คิดเป็นภาษีมูลค่าเพิ่มที่ยังไม่ได้ชำระรวมประมาณ $ 3.4 billion (£ 2.6 billion) ทั้งนี้ Uber ได้ชำระไปแล้ว $ 1.9 billion (£ 1.4 billion) และคาดว่าจะชำระส่วนที่เหลืออีก $ 1.5 billion (£ 1.2...",
+          "excerpt_en": "As of September 30, 2026, we have received multiple assessments from His Majesty's Revenue & Customs (“HMRC”) disputing our application of VAT Order 1987 for the period of March 2022 to December 2025, totaling approximately $ 3.4 billion (£ 2.6 billion) for unpaid VAT. Uber paid $ 1.9 billion (£ 1.4 billion) and expects to pay the outstanding balance of $ 1.5 billion (£ 1.2..."
+        },
+        {
+          "topic": "margins_rd",
+          "label_th": "มาร์จิ้น & งบวิจัย R&D",
+          "excerpt_th": "ค่าใช้จ่ายในการวิจัยและพัฒนาส่วนใหญ่ประกอบด้วยค่าตอบแทนพนักงาน รวมถึงค่าตอบแทนโดยใช้หุ้นเป็นเกณฑ์ (Stock-based Compensation) สำหรับพนักงานด้านวิศวกรรม การออกแบบ และการพัฒนาผลิตภัณฑ์ นอกจากนี้ยังรวมถึงค่าใช้จ่ายในการปรับปรุงและบำรุงรักษาผลิตภัณฑ์และบริการที่มีอยู่ ค่าจ้างผู้รับเหมาและค่าบริการวิชาชีพ ตลอดจนการปันส่วนค่าใช้จ่ายส่วนกลางบางส่วน เราบันทึกค่าใช้จ่ายเกือบทั้งหมด...",
+          "excerpt_en": "Research and development expenses primarily consist of compensation costs, including stock-based compensation, for employees in engineering, design and product development. Expenses also include ongoing improvements to, and maintenance of, existing products and services, contractor and professional service costs, and allocation of certain corporate costs. We expense substant..."
+        },
+        {
+          "topic": "inventory_wc",
+          "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
+          "excerpt_th": "ค่าเผื่อผลขาดทุนด้านเครดิตสำหรับลูกหนี้การค้าอยู่ที่ $ 91 million และ $ 118 million ณ วันที่ 31 ธันวาคม 2025 และวันที่ 30 กันยายน 2026 ตามลำดับ",
+          "excerpt_en": "The allowance for credit losses on accounts receivable was $ 91 million and $ 118 million as of December 31, 2025 and September 30, 2026, respectively."
+        },
+        {
+          "topic": "china_geo_risk",
+          "label_th": "ความเสี่ยงจีน / ส่งออก / ภาษีศุลกากร",
+          "excerpt_th": "เทคโนโลยีของเราถูกนำไปใช้งานทั่วโลก โดยหลักอยู่ในสหรัฐอเมริกา (“U.S.”) และแคนาดา ละตินอเมริกา ยุโรป (ไม่รวมรัสเซีย) ตะวันออกกลาง แอฟริกา และเอเชียแปซิฟิก (“APAC” ไม่รวมจีนและเอเชียตะวันออกเฉียงใต้)",
+          "excerpt_en": "Our technology is used around the world, principally in the United States (“U.S.”) and Canada, Latin America, Europe (excluding Russia), the Middle East, Africa, and Asia Pacific (“APAC”, excluding China and Southeast Asia)."
+        },
+        {
+          "topic": "liquidity_capalloc",
+          "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
+          "excerpt_th": "ในเดือนกรกฎาคม 2025 คณะกรรมการบริษัทของเราได้อนุมัติวงเงินเพิ่มเติมจำนวน $ 20.0 billion สำหรับการซื้อหุ้นสามัญคืน (“Share Repurchase Program”) ทั้งนี้ จังหวะเวลา วิธีการ ราคา และจำนวนหุ้นที่จะซื้อคืนขึ้นอยู่กับดุลยพินิจของฝ่ายบริหาร โดยพิจารณาจากสภาวะตลาดและปัจจัยอื่นๆ การซื้อคืนอาจดำเนินการผ่านการซื้อในตลาดเปิดและสัญญาซื้อหุ้นคืนแบบเร่งรัด...",
+          "excerpt_en": "In July 2025, our board of directors authorized an additional $ 20.0 billion for the repurchase of common stock (“Share Repurchase Program”). The timing, manner, price and amount of any repurchases are determined by the discretion of management, depending on market conditions and other factors. Repurchases may be made through open market purchases and accelerated share repur..."
         }
       ],
       "valuation_status": "not_ready"
@@ -117,8 +535,8 @@
       "company": "Expedia Group",
       "sector": "Consumer Discretionary",
       "industry": "Hotels, Resorts & Cruise Lines",
-      "price_usd": 234.95,
-      "pct_from_52w_high": -30.48,
+      "price_usd": 236.78,
+      "pct_from_52w_high": -29.94,
       "filing_form": "10-Q",
       "filing_date": "2026-11-05",
       "filing_url": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000062/expe-20260930.htm",
@@ -139,8 +557,8 @@
         "inventory_usd": null,
         "rd_usd": null,
         "operating_margin_pct": 18.75,
-        "true_fcf_yield_pct": 15.79,
-        "forward_pe": 9.44,
+        "true_fcf_yield_pct": 15.67,
+        "forward_pe": 9.51,
         "roe_pct": 76.7
       },
       "business_summary_th": "ดำเนินธุรกิจขายสินค้าและบริการในกลุ่ม Hotels, Resorts & Cruise Lines",
@@ -175,463 +593,45 @@
       "life_story": {
         "origin_growth_th": "Expedia Group เป็นบริษัทจดทะเบียนในตลาดสหรัฐฯ กลุ่ม Consumer Discretionary (Hotels, Resorts & Cruise Lines) ที่เติบโตจนผ่านเกณฑ์เข้าสู่จักรวาลบริษัทชั้นนำและสร้างฐานรายได้ในอุตสาหกรรมเฉพาะทางของตัวเอง",
         "hardships_th": "ผ่านวัฏจักรดอกเบี้ยขาขึ้นและแรงกดดันเงินเฟ้อช่วงปี 2022–2025 มาได้จนยังยืนหยัดในกลุ่มบริษัทขนาดใหญ่ (แนะนำเช็กประวัติการผ่านวิกฤตและหนี้สินย้อนหลัง 5 ปีเพิ่มเติมในรายงาน 10-K)",
-        "current_challenge_th": "ราคาหุ้นกำลังถูกตลาดเทขายลงมาจากจุดสูงสุด 52 สัปดาห์แล้ว -30.5% · ยังไม่พบธงแดงรุนแรงในงบย้อนหลัง — แรงกดดันหลักมาจากภาวะตลาด/กลุ่มอุตสาหกรรม",
+        "current_challenge_th": "ราคาหุ้นกำลังถูกตลาดเทขายลงมาจากจุดสูงสุด 52 สัปดาห์แล้ว -29.9% · ยังไม่พบธงแดงรุนแรงในงบย้อนหลัง — แรงกดดันหลักมาจากภาวะตลาด/กลุ่มอุตสาหกรรม",
         "health_th": "สุขภาพการเงินแข็งแรงมาก (ไฟเขียว · คะแนน 97/100) — ทำกำไรและเงินสดเข้าจริง หนี้อยู่ในเกณฑ์ปลอดภัย",
         "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 108%",
         "team_th": "นำโดย Ms. Ariane  Gorin (CEO มืออาชีพ) · คนในถือหุ้นเอง 0.7% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (9% ของ FCF)"
       },
-      "ta_signal_label_th": "กำลังทิ้งตัว (รอหยุดไหลก่อนเปิดไม้ 1)",
+      "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
       "support_20d": 226.1,
-      "ma_20d": 245.15,
-      "stop_price": 209.63,
+      "ma_20d": 245.24,
+      "stop_price": 209.66,
       "findings": [
         {
           "topic": "demand_revenue",
           "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
-          "excerpt_th": "รายได้รอการรับรู้ ณ วันที่ 31 ธันวาคม 2025 มีการบันทึกเป็นรายได้รอการรับรู้จำนวน $163 million ซึ่งในจำนวนนี้ $111 million ได้รับรู้เป็นรายได้ในระหว่างงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2026 และ ณ วันที่ 30 กันยายน 2026 ยอดคงเหลือที่เกี่ยวข้องอยู่ที่ $166 million",
+          "excerpt_th": "รายได้รับล่วงหน้า ณ วันที่ 31 ธันวาคม 2025 มีการบันทึกรายได้รับล่วงหน้าจำนวน $ 163 million ซึ่งในจำนวนนี้ $ 111 million ถูกรับรู้เป็นรายได้ในช่วงเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2026 โดย ณ วันที่ 30 กันยายน 2026 ยอดคงเหลือที่เกี่ยวข้องอยู่ที่ $ 166 million",
           "excerpt_en": "Deferred Revenue. At December 31, 2025, $ 163 million was recorded as deferred revenue, $ 111 million of which was recognized as revenue during the nine months ended September 30, 2026. At September 30, 2026, the related balance was $ 166 million."
         },
         {
           "topic": "margins_rd",
           "label_th": "มาร์จิ้น & งบวิจัย R&D",
-          "excerpt_th": "การเติบโตในกลุ่มธุรกิจ B2B การดำเนินงานในต่างประเทศ ธุรกิจโฆษณา หรือการเปลี่ยนแปลงสัดส่วนผลิตภัณฑ์ รวมถึงปัจจัยอื่น ๆ อาจส่งผลกระทบต่อแนวโน้มตามฤดูกาลในอนาคตได้เช่นกัน",
+          "excerpt_th": "การเติบโตในกลุ่มธุรกิจ B2B การดำเนินงานในต่างประเทศ ธุรกิจโฆษณา หรือการเปลี่ยนแปลงสัดส่วนผลิตภัณฑ์ รวมถึงปัจจัยอื่นๆ อาจส่งผลต่อแนวโน้มตามฤดูกาล (Seasonality) ที่เกิดขึ้นตามปกติในอนาคตได้เช่นกัน",
           "excerpt_en": "The growth in our B2B segment, international operations, advertising business or a change in our product mix, among others, may also influence the typical trend of seasonality in the future."
         },
         {
           "topic": "inventory_wc",
           "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
-          "excerpt_th": "รูปแบบการเก็บเงินผ่านบัตรเทียบกับการเก็บเงินที่โรงแรม เงื่อนไขการเก็บเงิน และรูปแบบผลขาดทุนด้านเครดิตในอดีตหรือที่คาดว่าจะเกิดขึ้น สำหรับแต่ละกลุ่ม บริษัทประมาณการผลขาดทุนด้านเครดิตที่คาดว่าจะเกิดขึ้นเพื่อตั้งค่าเผื่อหนี้สงสัยจะสูญ โดยพิจารณาจากปัจจัยหลายประการ ได้แก่ ระยะเวลาที่ลูกหนี้การค้าค้างชำระ ประวัติผลขาดทุนที่ผ่านมาซึ่งปรับปรุงอย่างต่อเนื่องด้วยข้อมูลการเก็บเงินใหม่ คุณภาพเครดิตของลูกค้า...",
+          "excerpt_th": "การชำระผ่านบัตรเทียบกับการเรียกเก็บที่โรงแรม) เงื่อนไขการจัดเก็บหนี้ และรูปแบบผลขาดทุนด้านเครดิตในอดีตหรือที่คาดการณ์ไว้ สำหรับแต่ละกลุ่มลูกหนี้ เราประมาณการผลขาดทุนด้านเครดิตที่คาดว่าจะเกิดขึ้นเพื่อตั้งค่าเผื่อหนี้สงสัยจะสูญ โดยพิจารณาปัจจัยหลายประการ ได้แก่ ระยะเวลาที่ลูกหนี้การค้าค้างชำระ ประวัติผลขาดทุนในอดีตซึ่งปรับปรุงอย่างต่อเนื่องตามข้อมูลการจัดเก็บหนี้ใหม่ๆ คุณภาพเครดิตของลูกค้า...",
           "excerpt_en": "card vs hotel collect), collection terms and historical or expected credit loss patterns. For each pool, we make estimates of expected credit losses for our allowance by considering a number of factors, including the length of time trade accounts receivable are past due, previous loss history continually updated for new collections data, the credit quality of our customers,..."
         },
         {
           "topic": "china_geo_risk",
           "label_th": "ความเสี่ยงจีน / ส่งออก / ภาษีศุลกากร",
-          "excerpt_th": "บริษัทยังคงดำเนินธุรกิจท่ามกลางสภาพแวดล้อมที่ซับซ้อนมากขึ้น และแรงกดดันทางเศรษฐกิจมหภาคและภูมิรัฐศาสตร์โลก รวมถึงภาวะหยุดชะงักทางการค้า ความผันผวนของค่าเงิน และความผันผวนของราคาพลังงาน ล้วนส่งผลกระทบต่ออุตสาหกรรมท่องเที่ยว ตัวอย่างเช่น เหตุการณ์ในตะวันออกกลางและเม็กซิโกในช่วงปลายไตรมาสที่ 1 ของปี 2026 ส่งผลกระทบเชิงลบต่อ...",
+          "excerpt_th": "บริษัทยังคงดำเนินงานในสภาพแวดล้อมทางธุรกิจที่ซับซ้อนมากขึ้นเรื่อยๆ โดยแรงกดดันทางเศรษฐกิจมหภาคและภูมิรัฐศาสตร์ทั่วโลก รวมถึงการหยุดชะงักทางการค้า ความผันผวนของอัตราแลกเปลี่ยน และความผันผวนของราคาพลังงาน ล้วนส่งผลต่อสภาพแวดล้อมดังกล่าวในอุตสาหกรรมการท่องเที่ยว ตัวอย่างเช่น เหตุการณ์ในตะวันออกกลางและเม็กซิโกในช่วงปลายไตรมาสที่ 1 ของปี 2026 ส่งผลกระทบเชิงลบต่อ...",
           "excerpt_en": "The Company continues to operate in an increasingly complex business environment and global macroeconomic and geopolitical pressures, including trade disruptions, currency fluctuations and energy price volatility, contributed to this environment for the travel industry. For example, events in the Middle East and Mexico late in the first quarter of 2026 negatively affected th..."
         },
         {
           "topic": "liquidity_capalloc",
           "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
-          "excerpt_th": "แหล่งสภาพคล่องหลักของบริษัทโดยทั่วไปคือกระแสเงินสดจากกิจกรรมดำเนินงาน วงเงินสินเชื่อที่ยังไม่ได้เบิกใช้ ตลอดจนเงินสด รายการเทียบเท่าเงินสด และเงินลงทุนระยะสั้น ซึ่งมีมูลค่า $5.6 billion และ $5.7 billion ณ วันที่ 30 กันยายน 2026 และ 31 ธันวาคม 2025 ตามลำดับ ณ วันที่ 30 กันยายน 2026 ยอดรวมเงินสด รายการเทียบเท่าเงินสด และเงินลงทุนระยะสั้น...",
+          "excerpt_th": "แหล่งสภาพคล่องหลักของเรามักมาจากกระแสเงินสดจากการดำเนินงาน เงินสดที่พร้อมเบิกใช้ภายใต้วงเงินสินเชื่อ รวมถึงยอดเงินสดและรายการเทียบเท่าเงินสดและเงินลงทุนระยะสั้น ซึ่งอยู่ที่ $5.6 billion และ $5.7 billion ณ วันที่ 30 กันยายน 2026 และวันที่ 31 ธันวาคม 2025 ตามลำดับ โดย ณ วันที่ 30 กันยายน 2026 ยอดรวมเงินสดและรายการเทียบเท่าเงินสดและเงินลงทุนระยะสั้น...",
           "excerpt_en": "Our principal sources of liquidity are typically cash flows generated from operations, cash available under our credit facility as well as our cash and cash equivalents and short-term investment balances, which were $5.6 billion and $5.7 billion at September 30, 2026 and December 31, 2025. As of September 30, 2026, the total cash and cash equivalents and short-term investmen..."
-        }
-      ],
-      "valuation_status": "not_ready"
-    },
-    {
-      "ticker": "IDXX",
-      "company": "Idexx Laboratories",
-      "sector": "Health Care",
-      "industry": "Health Care Equipment",
-      "price_usd": 710.73,
-      "pct_from_52w_high": -1.94,
-      "filing_form": "10-Q",
-      "filing_date": "2026-11-02",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000135/idxx-20260930.htm",
-      "fetch_status": "ok",
-      "sec_score": 97,
-      "conviction_score": 44,
-      "total_score": 76,
-      "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า",
-      "metrics": {
-        "revenue_usd": 3571642000.0,
-        "operating_income_usd": 1190500000.0,
-        "cfo_usd": 1063127000.0,
-        "capex_usd": 85560000.0,
-        "sbc_usd": 48644000.0,
-        "true_fcf_usd": 928923000.0,
-        "cash_usd": 197536000.0,
-        "long_term_debt_usd": 299879000.0,
-        "inventory_usd": 390874000.0,
-        "rd_usd": 200034000.0,
-        "operating_margin_pct": 33.33,
-        "true_fcf_yield_pct": 2.22,
-        "forward_pe": 42.1,
-        "roe_pct": 68.9
-      },
-      "business_summary_th": "พัฒนาและจำหน่ายยา เครื่องมือแพทย์ หรือบริการสุขภาพในกลุ่ม Health Care Equipment",
-      "ip_moat_th": "จุดแข็งอยู่ที่สิทธิบัตรยา/เครื่องมือแพทย์ การผ่านอนุมัติ FDA และความเชื่อมั่นของแพทย์",
-      "leadership_summary_th": "นำโดย Mr. Michael G. Erickson Ph.D. — แนะนำตรวจประวัติการทำได้ตามเป้า (Say-Do Ratio) ใน Earnings Call 4 ไตรมาสล่าสุด",
-      "diligence_results": [
-        {
-          "key": "say_do",
-          "label_th": "Say-Do Ratio (4 ไตรมาสล่าสุด)",
-          "status": "pass",
-          "answer_th": "ทำได้ตาม/เกินเป้า 4/4 ไตรมาสล่าสุด (เฉลี่ย +5.8%) — ผู้บริหารส่งมอบผลงานตรงตามที่สัญญา"
-        },
-        {
-          "key": "form4",
-          "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
-          "status": "neutral",
-          "answer_th": "คนในซื้อ 0 ครั้ง ($0) · ขาย 4 ครั้ง ($26M) ใน 6 เดือน (ระดับขายทำกำไรปกติ)"
-        },
-        {
-          "key": "capital_efficiency",
-          "label_th": "ประสิทธิภาพเงินทุน (ROE / ROA)",
-          "status": "pass",
-          "answer_th": "ROE 68.9% · ROA 26.7% — ใช้เงินทุนได้คุ้มค่ามากระดับบริษัทคุณภาพสูง"
-        },
-        {
-          "key": "crisis_test",
-          "label_th": "บททดสอบวิกฤต & จุดจับตา CEO",
-          "status": "pass",
-          "answer_th": "งบดุลแกร่ง (เงินสดรับมือหนี้ได้ดี) ช่วยให้ผู้บริหารมีเกราะกันกระแทกยามตลาดผันผวน"
-        }
-      ],
-      "life_story": {
-        "origin_growth_th": "Idexx Laboratories เป็นบริษัทจดทะเบียนในตลาดสหรัฐฯ กลุ่ม Health Care (Health Care Equipment) ที่เติบโตจนผ่านเกณฑ์เข้าสู่จักรวาลบริษัทชั้นนำและสร้างฐานรายได้ในอุตสาหกรรมเฉพาะทางของตัวเอง",
-        "hardships_th": "ผ่านวัฏจักรดอกเบี้ยขาขึ้นและแรงกดดันเงินเฟ้อช่วงปี 2022–2025 มาได้จนยังยืนหยัดในกลุ่มบริษัทขนาดใหญ่ (แนะนำเช็กประวัติการผ่านวิกฤตและหนี้สินย้อนหลัง 5 ปีเพิ่มเติมในรายงาน 10-K)",
-        "current_challenge_th": "ยังไม่พบธงแดงรุนแรงในงบย้อนหลัง — แรงกดดันหลักมาจากภาวะตลาด/กลุ่มอุตสาหกรรม",
-        "health_th": "สุขภาพการเงินแข็งแรงมาก (ไฟเขียว · คะแนน 97/100) — ทำกำไรและเงินสดเข้าจริง หนี้อยู่ในเกณฑ์ปลอดภัย",
-        "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 96%",
-        "team_th": "นำโดย Mr. Michael G. Erickson Ph.D. (CEO มืออาชีพ) · คนในถือหุ้นเอง 0.2% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (5% ของ FCF)"
-      },
-      "ta_signal_label_th": "รถเริ่มออก (โซนไม้ 1–2)",
-      "support_20d": 672.72,
-      "ma_20d": 707.76,
-      "stop_price": 644.93,
-      "findings": [
-        {
-          "topic": "demand_revenue",
-          "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
-          "excerpt_th": "รายได้ รายได้ที่เพิ่มขึ้นมีสาเหตุหลักมาจากราคาที่รับรู้ได้จริงและปริมาณการขายที่สูงขึ้นในทวีปอเมริกา โดยปริมาณการขายที่เพิ่มขึ้นได้รับอานิสงส์จากความต้องการผลิตภัณฑ์ชุดทดสอบ Colilert และอุปกรณ์เสริมที่เกี่ยวข้องที่ใช้ในการตรวจหาเชื้อโคลิฟอร์มและ E. coli ที่สูงขึ้น นอกจากนี้ การเปลี่ยนแปลงของอัตราแลกเปลี่ยนเงินตราต่างประเทศช่วยหนุนการเติบโตของรายได้เพิ่มขึ้น 0.6%",
-          "excerpt_en": "Revenue . The increase in revenue was primarily due to higher realized prices and higher volumes in the Americas. The increase in volumes benefited from higher demand for Colilert test products and related accessories used in coliform and E. coli testing. Changes in foreign currency exchange rates increased revenue growth by 0.6%."
-        },
-        {
-          "topic": "margins_rd",
-          "label_th": "มาร์จิ้น & งบวิจัย R&D",
-          "excerpt_th": "ค่าใช้จ่ายในการดำเนินงาน ค่าใช้จ่ายในการขายและการตลาดเพิ่มขึ้นมีสาเหตุหลักมาจากค่าใช้จ่ายที่เกี่ยวข้องกับบุคลากรที่สูงขึ้น รวมถึงค่าใช้จ่ายเพื่อสนับสนุนการขยายธุรกิจเชิงพาณิชย์ และค่าเดินทางที่สูงขึ้น ส่วนค่าใช้จ่ายทั่วไปและการบริหารเพิ่มขึ้นมีสาเหตุหลักมาจากค่าที่ปรึกษาและค่าบริการวิชาชีพที่สูงขึ้น ค่าตอบแทนและสวัสดิการที่สูงขึ้น และค่าเสื่อมราคาและค่าตัดจำหน่ายที่สูงขึ้น...",
-          "excerpt_en": "Operating Expenses . Sales and marketing expense increased primarily due to higher personnel-related costs, including costs to support our commercial expansion, and higher travel expenses. General and administrative expense increased primarily due to higher consulting and professional services fees, higher compensation and benefits expenses, and higher depreciation and amort..."
-        },
-        {
-          "topic": "inventory_wc",
-          "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
-          "excerpt_th": "สัญญาซื้อขายเงินตราต่างประเทศล่วงหน้า บริษัทตั้งเป้าหมายที่จะป้องกันความเสี่ยงประมาณ 75% ถึง 85% ของประมาณการความเสี่ยงจากการซื้อและขายสินค้าระหว่างบริษัทในเครือที่เป็นสกุลเงินยูโร ปอนด์สเตอร์ลิง เยนญี่ปุ่น ดอลลาร์แคนาดา และดอลลาร์ออสเตรเลีย ทั้งนี้ บริษัทยังมีความเสี่ยงด้านอัตราแลกเปลี่ยนเพิ่มเติมที่ไม่ได้ป้องกันความเสี่ยงซึ่งเกี่ยวข้องกับธุรกรรมต่างประเทศระหว่างบริษัทในเครือในกรณีที่ไม่สะดวกในทางปฏิบัติ...",
-          "excerpt_en": "Foreign Currency Exchange Contracts : We target to hedge approximately 75 % to 85 % of the estimated exposure from intercompany product purchases and sales denominated in the euro, British pound, Japanese yen, Canadian dollar, and Australian dollar. We have additional unhedged foreign currency exposures related to intercompany foreign transactions where it is not practical t..."
-        },
-        {
-          "topic": "china_geo_risk",
-          "label_th": "ความเสี่ยงจีน / ส่งออก / ภาษีศุลกากร",
-          "excerpt_th": "รายการอื่น ๆ โปรดดู \"Part I, Item 1. Intellectual Property, Including Patents and Licenses\" และ \"Part II. Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations\" ในรายงานประจำปี 2025 สำหรับข้อมูลเพิ่มเติมเกี่ยวกับแนวโน้มการดูแลสุขภาพสัตว์เลี้ยง ความท้าทายด้านห่วงโซ่อุปทานและโลจิสติกส์ ภาวะเศรษฐกิจ การเปลี่ยนแปลง...",
-          "excerpt_en": "Other Items . Refer to “Part I, Item 1. Intellectual Property, Including Patents and Licenses” and “Part II. Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations” included in our 2025 Annual Report for additional information regarding trends in companion animal healthcare, supply chain and logistics challenges, economic conditions, ch..."
-        },
-        {
-          "topic": "liquidity_capalloc",
-          "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
-          "excerpt_th": "บริษัทเข้าซื้อหุ้นสามัญของบริษัทผ่านการซื้อหุ้นคืนในตลาดเปิดเป็นหลัก นอกจากนี้ บริษัทยังรับหุ้นที่พนักงานส่งมอบคืนเพื่อชำระภาษีหัก ณ ที่จ่ายตามกฎหมายเมื่อหุ้นจำกัดสิทธิ์ (Restricted Stock Units) ครบกำหนดสิทธิ์และเมื่อมีการส่งมอบหุ้นรอตัดบัญชี (Deferred Stock Units) ซึ่งในเอกสารนี้เรียกว่าการส่งมอบคืนโดยพนักงาน บริษัทออกหุ้นทุนซื้อคืนเมื่อครบกำหนดสิทธิ์...",
-          "excerpt_en": "We primarily acquire shares of our common stock by repurchases in the open market. We also acquire shares that are surrendered by employees in payment for the statutory withholding taxes due on the vesting of restricted stock units and the settlement of deferred stock units, otherwise referred to herein as employee surrenders. We issue shares of treasury stock upon the vesti..."
-        }
-      ],
-      "valuation_status": "not_ready"
-    },
-    {
-      "ticker": "AAPL",
-      "company": "Apple Inc.",
-      "sector": "Information Technology",
-      "industry": "Technology Hardware, Storage & Peripherals",
-      "price_usd": 337.76,
-      "pct_from_52w_high": -5.8,
-      "filing_form": "10-K",
-      "filing_date": "2026-11-03",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
-      "fetch_status": "ok",
-      "sec_score": 93,
-      "conviction_score": 51,
-      "total_score": 76,
-      "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า",
-      "metrics": {
-        "revenue_usd": 478834000000.0,
-        "operating_income_usd": 158063000000.0,
-        "cfo_usd": 145097000000.0,
-        "capex_usd": 9041000000.0,
-        "sbc_usd": 13789000000.0,
-        "true_fcf_usd": 122267000000.0,
-        "cash_usd": 36305000000.0,
-        "long_term_debt_usd": 68208000000.0,
-        "inventory_usd": 14541000000.0,
-        "rd_usd": 45765000000.0,
-        "operating_margin_pct": 33.01,
-        "true_fcf_yield_pct": 2.5,
-        "forward_pe": 31.95,
-        "roe_pct": 142.3
-      },
-      "business_summary_th": "พัฒนาและจำหน่ายเทคโนโลยี/ซอฟต์แวร์หรือชิ้นส่วนอิเล็กทรอนิกส์ในกลุ่ม Technology Hardware, Storage & Peripherals",
-      "ip_moat_th": "จุดแข็งหลักอยู่ที่สิทธิบัตรเทคโนโลยี, ซอฟต์แวร์ที่ลูกค้าย้ายหนียาก (Switching Cost) และเงินลงทุน R&D สะสม",
-      "leadership_summary_th": "นำโดย Mr. John  Ternus — แนะนำตรวจประวัติการทำได้ตามเป้า (Say-Do Ratio) ใน Earnings Call 4 ไตรมาสล่าสุด",
-      "diligence_results": [
-        {
-          "key": "say_do",
-          "label_th": "Say-Do Ratio (4 ไตรมาสล่าสุด)",
-          "status": "pass",
-          "answer_th": "ทำได้ตาม/เกินเป้า 4/4 ไตรมาสล่าสุด (เฉลี่ย +5.6%) — ผู้บริหารส่งมอบผลงานตรงตามที่สัญญา"
-        },
-        {
-          "key": "form4",
-          "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
-          "status": "warn",
-          "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 25 ครั้ง ($171M) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
-        },
-        {
-          "key": "capital_efficiency",
-          "label_th": "ประสิทธิภาพเงินทุน (ROE / ROA)",
-          "status": "pass",
-          "answer_th": "ROE 142.3% · ROA 25.9% — ใช้เงินทุนได้คุ้มค่ามากระดับบริษัทคุณภาพสูง"
-        },
-        {
-          "key": "crisis_test",
-          "label_th": "บททดสอบวิกฤต & จุดจับตา CEO",
-          "status": "warn",
-          "answer_th": "ต้องจับตาการรับมือช่วงเศรษฐกิจชะลอ — เช็กการซื้อ/ขายหุ้นของคนใน (Form 4) และทิศทาง ROIC ว่าดีขึ้นหรือแย่ลง"
-        }
-      ],
-      "life_story": {
-        "origin_growth_th": "Apple Inc. เป็นบริษัทจดทะเบียนในตลาดสหรัฐฯ กลุ่ม Information Technology (Technology Hardware, Storage & Peripherals) ที่เติบโตจนผ่านเกณฑ์เข้าสู่จักรวาลบริษัทชั้นนำและสร้างฐานรายได้ในอุตสาหกรรมเฉพาะทางของตัวเอง",
-        "hardships_th": "ผ่านวัฏจักรดอกเบี้ยขาขึ้นและแรงกดดันเงินเฟ้อช่วงปี 2022–2025 มาได้จนยังยืนหยัดในกลุ่มบริษัทขนาดใหญ่ (แนะนำเช็กประวัติการผ่านวิกฤตและหนี้สินย้อนหลัง 5 ปีเพิ่มเติมในรายงาน 10-K)",
-        "current_challenge_th": "ยังไม่พบธงแดงรุนแรงในงบย้อนหลัง — แรงกดดันหลักมาจากภาวะตลาด/กลุ่มอุตสาหกรรม",
-        "health_th": "สุขภาพการเงินแข็งแรงมาก (ไฟเขียว · คะแนน 93/100) — ทำกำไรและเงินสดเข้าจริง หนี้อยู่ในเกณฑ์ปลอดภัย",
-        "backers_th": "มีกองทุนสถาบันถือหุ้นอยู่ 66%",
-        "team_th": "นำโดย Mr. John  Ternus (CEO มืออาชีพ) · คนในถือหุ้นเอง 1.7% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (10% ของ FCF)"
-      },
-      "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
-      "support_20d": 323.2,
-      "ma_20d": 344.9,
-      "stop_price": 312.06,
-      "findings": [
-        {
-          "topic": "demand_revenue",
-          "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
-          "excerpt_th": "ณ วันที่ 26 กันยายน 2026 และ 27 กันยายน 2025 บริษัทมีรายได้รอการรับรู้รวม $14.8 billion และ $13.7 billion ตามลำดับ ณ วันที่ 26 กันยายน 2026 บริษัทคาดว่าจะรับรู้รายได้รอการรับรู้ 65% ในระยะเวลาน้อยกว่าหนึ่งปี 22% ภายในหนึ่งถึงสองปี 11% ภายในสองถึงสามปี และ 2% ในระยะเวลามากกว่าสามปี",
-          "excerpt_en": "As of September 26, 2026 and September 27, 2025, the Company had total deferred revenue of $ 14.8 billion and $ 13.7 billion, respectively. As of September 26, 2026, the Company expects 65 % of total deferred revenue to be realized in less than a year, 22 % within one-to-two years, 11 % within two-to-three years and 2 % in greater than three years."
-        },
-        {
-          "topic": "margins_rd",
-          "label_th": "มาร์จิ้น & งบวิจัย R&D",
-          "excerpt_th": "กำไรขั้นต้นและอัตรากำไรขั้นต้นของกลุ่มผลิตภัณฑ์เพิ่มขึ้นในปี 2026 เมื่อเทียบกับปี 2025 โดยมีสาเหตุหลักมาจากสัดส่วนผลิตภัณฑ์และการได้รับคืนภาษีศุลกากร แม้จะถูกหักล้างบางส่วนด้วยต้นทุนที่สูงขึ้น รวมถึงหน่วยความจำ",
-          "excerpt_en": "Products gross margin and gross margin percentage increased during 2026 compared to 2025 primarily due to product mix and tariff refunds, partially offset by higher costs, including memory."
-        },
-        {
-          "topic": "inventory_wc",
-          "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
-          "excerpt_th": "บริษัทบันทึกการปรับลดมูลค่าสินค้าคงเหลือสำหรับผลิตภัณฑ์และส่วนประกอบหากต้นทุนสูงกว่ามูลค่าสุทธิที่จะได้รับ บริษัททบทวนการด้อยค่าของสินทรัพย์อื่น ๆ รวมถึงสินทรัพย์ถาวรที่ตั้งอยู่ในโรงงานของซัพพลายเออร์ เงินจ่ายล่วงหน้าค่าสินค้าคงเหลือ และสินทรัพย์ระยะยาวอื่น ๆ เมื่อใดก็ตามที่มีเหตุการณ์หรือสถานการณ์ที่บ่งชี้ว่าสินทรัพย์อาจไม่สามารถเรียกคืนมูลค่าได้ แม้ว่าบริษัทจะเชื่อว่า...",
-          "excerpt_en": "The Company records a write-down for product and component inventories if cost exceeds net realizable value. The Company reviews other assets, including capital assets held at its suppliers’ facilities, inventory prepayments and other long-lived assets, for impairment whenever events or circumstances indicate the assets may not be recoverable. Although the Company believes i..."
-        },
-        {
-          "topic": "china_geo_risk",
-          "label_th": "ความเสี่ยงจีน / ส่งออก / ภาษีศุลกากร",
-          "excerpt_th": "ตั้งแต่ไตรมาสที่สองของปี 2025 เป็นต้นมา มีการประกาศเรียกเก็บภาษีศุลกากรใหม่สำหรับสินค้านำเข้ามายังสหรัฐฯ ซึ่งรวมถึงภาษีศุลกากรเพิ่มเติมสำหรับสินค้านำเข้าจากจีนแผ่นดินใหญ่ อินเดีย ญี่ปุ่น เกาหลีใต้ ไต้หวัน เวียดนาม และสหภาพยุโรป (“EU”) และประเทศอื่น ๆ เพื่อเป็นการตอบโต้ หลายประเทศได้เรียกเก็บหรือขู่ว่าจะเรียกเก็บภาษีศุลกากรตอบโต้สำหรับสินค้านำเข้าจากสหรัฐฯ และมาตรการตอบโต้อื่น ๆ...",
-          "excerpt_en": "Beginning in the second quarter of 2025, new tariffs were announced on imports to the U.S., including additional tariffs on imports from China mainland, India, Japan, South Korea, Taiwan, Vietnam and the European Union (“EU”), among others. In response, several countries have imposed, or threatened to impose, reciprocal tariffs on imports from the U.S. and other retaliatory..."
-        },
-        {
-          "topic": "liquidity_capalloc",
-          "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
-          "excerpt_th": "ในเดือนเมษายน 2026 บริษัทประกาศโครงการซื้อหุ้นคืนใหม่มูลค่าสูงสุด $100 billion และปรับเพิ่มเงินปันผลรายไตรมาสจาก $0.26 เป็น $0.27 ต่อหุ้น เริ่มตั้งแต่เดือนพฤษภาคม 2026 ในระหว่างปี 2026 บริษัทซื้อหุ้นสามัญคืนเป็นมูลค่า $85.8 billion และจ่ายเงินปันผลรวมถึงสิ่งเทียบเท่าเงินปันผลจำนวน $15.7 billion",
-          "excerpt_en": "In April 2026, the Company announced a new share repurchase program of up to $100 billion and raised its quarterly dividend from $0.26 to $0.27 per share beginning in May 2026. During 2026, the Company repurchased $85.8 billion of its common stock and paid dividends and dividend equivalents of $15.7 billion."
-        }
-      ],
-      "valuation_status": "not_ready"
-    },
-    {
-      "ticker": "JKHY",
-      "company": "Jack Henry & Associates",
-      "sector": "Financials",
-      "industry": "Transaction & Payment Processing Services",
-      "price_usd": 152.39,
-      "pct_from_52w_high": -19.64,
-      "filing_form": "10-Q",
-      "filing_date": "2026-11-06",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/779152/000077915226000098/jkhy-20260930.htm",
-      "fetch_status": "ok",
-      "sec_score": 94,
-      "conviction_score": 44,
-      "total_score": 74,
-      "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า",
-      "metrics": {
-        "revenue_usd": 701547000.0,
-        "operating_income_usd": 207071000.0,
-        "cfo_usd": 161253000.0,
-        "capex_usd": 26960000.0,
-        "sbc_usd": 4914000.0,
-        "true_fcf_usd": 129379000.0,
-        "cash_usd": 25356000.0,
-        "long_term_debt_usd": 85000000.0,
-        "inventory_usd": null,
-        "rd_usd": 45781000.0,
-        "operating_margin_pct": 29.52,
-        "true_fcf_yield_pct": 4.84,
-        "forward_pe": 19.08,
-        "roe_pct": 24.3
-      },
-      "business_summary_th": "ให้บริการทางการเงิน การชำระเงิน สินเชื่อ หรือการลงทุนในกลุ่ม Transaction & Payment Processing Services",
-      "ip_moat_th": "จุดแข็งอยู่ที่ใบอนุญาต (Regulatory License), เครือข่ายผู้ใช้งาน และต้นทุนเงินทุนที่ต่ำกว่าคู่แข่ง",
-      "leadership_summary_th": "นำโดย Mr. Gregory R. Adelson — แนะนำตรวจประวัติการทำได้ตามเป้า (Say-Do Ratio) ใน Earnings Call 4 ไตรมาสล่าสุด",
-      "diligence_results": [
-        {
-          "key": "say_do",
-          "label_th": "Say-Do Ratio (4 ไตรมาสล่าสุด)",
-          "status": "pass",
-          "answer_th": "ทำได้ตาม/เกินเป้า 4/4 ไตรมาสล่าสุด (เฉลี่ย +10.0%) — ผู้บริหารส่งมอบผลงานตรงตามที่สัญญา"
-        },
-        {
-          "key": "form4",
-          "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
-          "status": "neutral",
-          "answer_th": "คนในซื้อ 0 ครั้ง ($0) · ขาย 1 ครั้ง ($159,696) ใน 6 เดือน (ระดับขายทำกำไรปกติ)"
-        },
-        {
-          "key": "capital_efficiency",
-          "label_th": "ประสิทธิภาพเงินทุน (ROE / ROA)",
-          "status": "pass",
-          "answer_th": "ROE 24.3% · ROA 13.3% — ใช้เงินทุนได้คุ้มค่ามากระดับบริษัทคุณภาพสูง"
-        },
-        {
-          "key": "crisis_test",
-          "label_th": "บททดสอบวิกฤต & จุดจับตา CEO",
-          "status": "warn",
-          "answer_th": "ต้องจับตาการรับมือช่วงเศรษฐกิจชะลอ — เช็กการซื้อ/ขายหุ้นของคนใน (Form 4) และทิศทาง ROIC ว่าดีขึ้นหรือแย่ลง"
-        }
-      ],
-      "life_story": {
-        "origin_growth_th": "ก่อตั้งปี 1976 ที่รัฐมิสซูรี สหรัฐฯ โดย Jack Henry และ Jerry Hall เติบโตเป็นผู้ให้บริการระบบแกนกลางธนาคาร (Core Banking) ให้ธนาคารชุมชนและสหกรณ์ออมทรัพย์กว่า 7,500 แห่งในสหรัฐฯ",
-        "hardships_th": "เคยผ่านวิกฤตแฮมเบอร์เกอร์ปี 2008 และวิกฤตธนาคารภูมิภาคปี 2023 (SVB) แต่ลูกค้าธนาคารเปลี่ยนระบบ Core Banking ยากมาก ทำให้รายได้ประจำยังคงมั่นคง",
-        "current_challenge_th": "ราคาหุ้นกำลังพักฐานย่อตัว -19.6% จากจุดสูงสุด 52 สัปดาห์ · ยังไม่พบธงแดงรุนแรงในงบย้อนหลัง — แรงกดดันหลักมาจากภาวะตลาด/กลุ่มอุตสาหกรรม",
-        "health_th": "สุขภาพการเงินแข็งแรงมาก (ไฟเขียว · คะแนน 94/100) — ทำกำไรและเงินสดเข้าจริง หนี้อยู่ในเกณฑ์ปลอดภัย",
-        "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 107% · ฐานลูกค้าธนาคารชุมชนสหรัฐฯ ที่ต่อสัญญายาวนาน (Retention > 99%) เป็นเกราะคุ้มกันรายได้",
-        "team_th": "นำโดย Mr. Gregory R. Adelson (CEO มืออาชีพ) · คนในถือหุ้นเอง 0.6% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (4% ของ FCF)"
-      },
-      "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
-      "support_20d": 141.35,
-      "ma_20d": 166.02,
-      "stop_price": 132.28,
-      "findings": [
-        {
-          "topic": "demand_revenue",
-          "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
-          "excerpt_th": "Jack Henry & Associates, Inc. เป็นบริษัทเทคโนโลยีทางการเงินครบวงจรที่มีสำนักงานใหญ่ในเมือง Monett รัฐ Missouri มีพนักงานประจำและพนักงานพาร์ทไทม์ประมาณ 7,300 คนทั่วประเทศ และเป็นผู้ให้บริการชั้นนำด้านโซลูชันเทคโนโลยีและบริการประมวลผลการชำระเงินสำหรับธนาคารชุมชน ธนาคารระดับภูมิภาค และสหกรณ์ออมทรัพย์เป็นหลัก โซลูชันของบริษัทให้บริการลูกค้าประมาณ 7,200 ราย...",
-          "excerpt_en": "Jack Henry & Associates, Inc. is a well-rounded financial technology company headquartered in Monett, Missouri, that employs approximately 7,300 full-time and part-time associates nationwide, and is a leading provider of technology solutions and payment processing services primarily to community and regional banks and credit unions. Our solutions serve approximately 7,200 cl..."
-        },
-        {
-          "topic": "margins_rd",
-          "label_th": "มาร์จิ้น & งบวิจัย R&D",
-          "excerpt_th": "ค่าใช้จ่ายด้านการวิจัยและพัฒนาเพิ่มขึ้น 16.6% ในไตรมาสแรกของปีงบประมาณ 2027 เมื่อเทียบกับไตรมาสแรกของปีงบประมาณก่อนหน้า เมื่อหักค่าใช้จ่ายด้านการวิจัยและพัฒนาของบริษัทที่เข้าซื้อกิจการในปีงบประมาณก่อนหน้าจำนวน $658 สำหรับไตรมาสปัจจุบันออก จะคิดเป็นการเพิ่มขึ้น 14.9% เมื่อเทียบกับไตรมาสเดียวกันของปีก่อน โดยมีสาเหตุหลักมาจาก...",
-          "excerpt_en": "Research and development expense increased 16.6% for the first quarter of fiscal 2027 compared to the prior fiscal year first quarter. Total research and development costs less research and development costs for the company acquired in the prior fiscal year of $658 for the current fiscal quarter, results in a 14.9% increase, quarter over quarter. This increase was primarily..."
-        },
-        {
-          "topic": "inventory_wc",
-          "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
-          "excerpt_th": "มูลค่ายุติธรรมของสินทรัพย์หมุนเวียนที่ได้มารวมถึงลูกหนี้การค้าจำนวน $1,866 ซึ่งไม่มีรายการใดที่คาดว่าจะเก็บเงินไม่ได้",
-          "excerpt_en": "The fair value of current assets acquired included accounts receivable of $ 1,866 , none of which were expected to be uncollectible."
-        },
-        {
-          "topic": "liquidity_capalloc",
-          "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
-          "excerpt_th": "โดยทั่วไปบริษัทใช้ทรัพยากรที่มีอยู่และเงินทุนจากการดำเนินงานเพื่อตอบสนองความต้องการด้านเงินทุน รายจ่ายฝ่ายทุนรวม $26,960 และ $8,880 สำหรับงวดสามเดือนสิ้นสุดวันที่ 30 กันยายน 2026 และ 30 กันยายน 2025 ตามลำดับ ส่วนใหญ่ใช้สำหรับอุปกรณ์เพิ่มเติมและการปรับปรุงสิ่งอำนวยความสะดวกที่มีอยู่ โดยใช้เงินทุนจาก...",
-          "excerpt_en": "The Company generally uses existing resources and funds generated from operations to meet its capital requirements. Capital expenditures totaling $26,960 and $8,880 for the fiscal three months ended September 30, 2026, and September 30, 2025, respectively, were made primarily for additional equipment and the improvement of existing facilities. These additions were funded fro..."
-        }
-      ],
-      "valuation_status": "not_ready"
-    },
-    {
-      "ticker": "VLTO",
-      "company": "Veralto",
-      "sector": "Industrials",
-      "industry": "Environmental & Facilities Services",
-      "price_usd": 115.45,
-      "pct_from_52w_high": -4.06,
-      "filing_form": "10-Q",
-      "filing_date": "2026-10-30",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000048/vlto-20261002.htm",
-      "fetch_status": "ok",
-      "sec_score": 94,
-      "conviction_score": 44,
-      "total_score": 74,
-      "one_line_verdict_th": "พื้นฐานงบ SEC แกร่งและสร้างเงินสดจริง — น่าจัดเป็นคิวต้นๆ สำหรับเจาะลึกธุรกิจและโมเดลประเมินมูลค่า",
-      "metrics": {
-        "revenue_usd": 4405000000.0,
-        "operating_income_usd": 951000000.0,
-        "cfo_usd": 845000000.0,
-        "capex_usd": 43000000.0,
-        "sbc_usd": 61000000.0,
-        "true_fcf_usd": 741000000.0,
-        "cash_usd": 1785000000.0,
-        "long_term_debt_usd": 2671000000.0,
-        "inventory_usd": 340000000.0,
-        "rd_usd": 210000000.0,
-        "operating_margin_pct": 21.59,
-        "true_fcf_yield_pct": 3.5,
-        "forward_pe": 23.76,
-        "roe_pct": 33.0
-      },
-      "business_summary_th": "ผลิตอุปกรณ์โครงสร้างพื้นฐาน พลังงาน วัตถุดิบ หรือบริการวิศวกรรมในกลุ่ม Environmental & Facilities Services",
-      "ip_moat_th": "จุดแข็งอยู่ที่โรงงาน/โครงข่ายที่สร้างใหม่ได้ยาก (Tangible Assets) + มาตรฐานวิศวกรรมและขนาดเศรษฐกิจ",
-      "leadership_summary_th": "นำโดย Ms. Jennifer L. Honeycutt — แนะนำตรวจประวัติการทำได้ตามเป้า (Say-Do Ratio) ใน Earnings Call 4 ไตรมาสล่าสุด",
-      "diligence_results": [
-        {
-          "key": "say_do",
-          "label_th": "Say-Do Ratio (4 ไตรมาสล่าสุด)",
-          "status": "pass",
-          "answer_th": "ทำได้ตาม/เกินเป้า 4/4 ไตรมาสล่าสุด (เฉลี่ย +7.8%) — ผู้บริหารส่งมอบผลงานตรงตามที่สัญญา"
-        },
-        {
-          "key": "form4",
-          "label_th": "Form 4 (คนในซื้อ-ขายจริง 6 เดือน)",
-          "status": "warn",
-          "answer_th": "คนในซื้อ 0 ครั้ง แต่รินขาย 7 ครั้ง ($7M) ใน 6 เดือน — ยังไม่เห็นผู้บริหารควักเงินซื้อสวน"
-        },
-        {
-          "key": "capital_efficiency",
-          "label_th": "ประสิทธิภาพเงินทุน (ROE / ROA)",
-          "status": "pass",
-          "answer_th": "ROE 33.0% · ROA 10.0% — ใช้เงินทุนได้คุ้มค่ามากระดับบริษัทคุณภาพสูง"
-        },
-        {
-          "key": "crisis_test",
-          "label_th": "บททดสอบวิกฤต & จุดจับตา CEO",
-          "status": "pass",
-          "answer_th": "งบดุลแกร่ง (เงินสดรับมือหนี้ได้ดี) ช่วยให้ผู้บริหารมีเกราะกันกระแทกยามตลาดผันผวน"
-        }
-      ],
-      "life_story": {
-        "origin_growth_th": "Veralto เป็นบริษัทจดทะเบียนในตลาดสหรัฐฯ กลุ่ม Industrials (Environmental & Facilities Services) ที่เติบโตจนผ่านเกณฑ์เข้าสู่จักรวาลบริษัทชั้นนำและสร้างฐานรายได้ในอุตสาหกรรมเฉพาะทางของตัวเอง",
-        "hardships_th": "ผ่านวัฏจักรดอกเบี้ยขาขึ้นและแรงกดดันเงินเฟ้อช่วงปี 2022–2025 มาได้จนยังยืนหยัดในกลุ่มบริษัทขนาดใหญ่ (แนะนำเช็กประวัติการผ่านวิกฤตและหนี้สินย้อนหลัง 5 ปีเพิ่มเติมในรายงาน 10-K)",
-        "current_challenge_th": "ยังไม่พบธงแดงรุนแรงในงบย้อนหลัง — แรงกดดันหลักมาจากภาวะตลาด/กลุ่มอุตสาหกรรม",
-        "health_th": "สุขภาพการเงินแข็งแรงมาก (ไฟเขียว · คะแนน 94/100) — ทำกำไรและเงินสดเข้าจริง หนี้อยู่ในเกณฑ์ปลอดภัย",
-        "backers_th": "กองทุนสถาบันรายใหญ่ถือหุ้นสนับสนุนแน่นถึง 102%",
-        "team_th": "นำโดย Ms. Jennifer L. Honeycutt (CEO มืออาชีพ) · คนในถือหุ้นเอง 0.2% · คุมการแจกหุ้นพนักงาน (SBC) ได้ดี (8% ของ FCF)"
-      },
-      "ta_signal_label_th": "รอปิดเหนือ MA20 (เตรียมไม้ 1–2)",
-      "support_20d": 112.79,
-      "ma_20d": 117.63,
-      "stop_price": 109.21,
-      "findings": [
-        {
-          "topic": "demand_revenue",
-          "label_th": "รายได้ & ความต้องการลูกค้า (MD&A)",
-          "excerpt_th": "กลุ่มธุรกิจ Water Quality บริษัทยังคงคาดว่ายอดขายจะเติบโตจากการขับเคลื่อนของปัจจัยพื้นฐานระยะยาวเชิงบวกในตลาดเทศบาลและอุตสาหกรรมทั่วโลก การดำเนินงานเชิงพาณิชย์ที่มีวินัย และนวัตกรรมผลิตภัณฑ์ ผลการดำเนินงานของกลุ่มธุรกิจคาดว่าจะได้รับอานิสงส์จากความต้องการที่มั่นคงในภาคเทศบาลซึ่งขับเคลื่อนด้วยรายได้ประจำจากฐานลูกค้าที่ติดตั้งไปแล้วขนาดใหญ่ ขณะที่ความต้องการในภาคอุตสาหกรรมขับเคลื่อนโดยตลาดปลายทางในแต่ละภูมิภาค...",
-          "excerpt_en": "Water Quality: we continue to expect sales growth led by positive secular growth drivers across municipal and industrial markets globally, disciplined commercial execution, and product innovation. Segment performance is expected to benefit from steady municipal demand driven by recurring revenue from a large installed base, while industrial demand is driven by regional end-m..."
-        },
-        {
-          "topic": "margins_rd",
-          "label_th": "มาร์จิ้น & งบวิจัย R&D",
-          "excerpt_th": "Veralto ใช้เครื่องมือ VES เพื่อปรับปรุงความสามารถในการทำกำไรและกระแสเงินสด ซึ่งสนับสนุนความสามารถในการขยายตลาดเป้าหมายและยกระดับสถานะทางการตลาดผ่านการลงทุนในด้านต่าง ๆ เช่น องค์กรเชิงพาณิชย์ และการวิจัยและพัฒนา (“R&D”) รวมถึงซอฟต์แวร์และโซลูชันดิจิทัล นอกจากนี้ กระแสเงินสดของบริษัทยังสนับสนุนการเข้าซื้อกิจการเพื่อเสริมสร้างขีดความสามารถของผลิตภัณฑ์...",
-          "excerpt_en": "Veralto uses VES tools to improve our profitability and cash flows, which support our ability to expand our addressable market and improve our market position through investments in areas such as our commercial organization and research and development (“R&D”), including software and digital solutions. Our cash flows also support acquisitions to enhance our product capabilit..."
-        },
-        {
-          "topic": "inventory_wc",
-          "label_th": "สินค้าคงคลัง & ลูกหนี้ (Inventory / WC)",
-          "excerpt_th": "• กระแสเงินสดจากการดำเนินงานเพิ่มขึ้น $79 million หรือ 10% ในช่วงเก้าเดือนสิ้นสุดวันที่ 2 ตุลาคม 2026 เมื่อเทียบกับช่วงเดียวกันของปี 2025 โดยได้รับแรงหนุนหลักจากกำไรสุทธิที่สูงขึ้น แม้จะถูกหักล้างบางส่วนด้วยการเปลี่ยนแปลงของเงินทุนหมุนเวียนสุทธิ",
-          "excerpt_en": "• Operating cash flows increased $79 million, or 10%, during the nine-month period ended October 2, 2026 as compared to the comparable period in 2025, primarily driven by higher net earnings, partially offset by changes in net working capital."
-        },
-        {
-          "topic": "china_geo_risk",
-          "label_th": "ความเสี่ยงจีน / ส่งออก / ภาษีศุลกากร",
-          "excerpt_th": "ต้นทุนขายเพิ่มขึ้น $41 million หรือ 7.3% และเพิ่มขึ้น $105 million หรือ 6.4% เมื่อเทียบกับช่วงเดียวกันของปีก่อน สำหรับงวดสามเดือนและเก้าเดือนสิ้นสุดวันที่ 2 ตุลาคม 2026 ตามลำดับ โดยมีสาเหตุหลักมาจากปริมาณการขายที่สูงขึ้นเมื่อเทียบกับปีก่อน และต้นทุนแรงงานและวัตถุดิบที่เพิ่มขึ้น แม้จะถูกหักล้างบางส่วนด้วยประสิทธิภาพการผลิตด้านแรงงานและโสหุ้ยที่ดีขึ้น...",
-          "excerpt_en": "Cost of sales increased by $41 million, or 7.3%, and by $105 million, or 6.4%, on a year-over-year basis during the three and nine-month periods ended October 2, 2026, respectively, as compared to the comparable periods in 2025, driven primarily by higher year-over-year sales volumes and increased labor and material costs, partially offset by improved labor and overhead prod..."
-        },
-        {
-          "topic": "liquidity_capalloc",
-          "label_th": "สภาพคล่อง, หนี้สิน & การคืนเงินผู้ถือหุ้น",
-          "excerpt_th": "บริษัทตอบสนองความต้องการสภาพคล่องระยะสั้นที่ไม่เพียงพอจากกระแสเงินสดดำเนินงานและเงินสดที่มีอยู่ด้วยการออกตั๋วแลกเงิน (Commercial Paper) ภายใต้โครงการออกตั๋วแลกเงินเป็นหลัก โดยได้รับการสนับสนุนด้านเครดิตจากวงเงินสินเชื่อหมุนเวียนแบบไม่มีหลักประกันจำนวน $1.5 billion (“Credit Facility”)",
-          "excerpt_en": "The Company satisfies short-term liquidity needs not met through operating cash flow and available cash primarily through issuances of commercial paper under its commercial paper program. Credit support for the commercial paper program is provided by the Company's $ 1.5 billion unsecured revolving credit facility (the “Credit Facility”)."
         }
       ],
       "valuation_status": "not_ready"

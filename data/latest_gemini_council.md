@@ -1,99 +1,170 @@
-AI Research Council — Stock Me Memo
-Run ID: 2026-12-20-001 | Market As-Of: 2026-12-18
-สถานะรวม: หุ้นทั้ง 3 ตัวอยู่ในสถานะ Valuation=not_ready จึงยังไม่สามารถแนะนำ Buy หรือ Implementation-ready ได้ (เน้นคัดกรองคุณภาพและระบุจุดตรวจสอบเพิ่มเติม)
-### 1. ADBE (Adobe Inc.) — Status: B | Light: GREEN
-Price: $205.09 (52W DD: -42.64%) | FwdPE: 6.66 | Regime: cash_compounder
+Run ID: 2026-12-21-001 | Market As-Of: 2026-12-21
+สถานะการตัดสินใจรวม: ทุกบริษัทมี Valuation=not_ready จึงไม่อนุญาตให้แนะนำ Buy หรือจัดอยู่ในกลุ่ม Implementation-ready (คงสถานะติดตาม/วิเคราะห์เชิงโครงสร้างเท่านั้น)
+### 1. ADBE (Adobe Inc.)
+Price=$202.61 | 52W DD: -43.33% | Status=B | Light=GREEN | Regime=cash_compounder | RedFlags=[]
 -
-1.
-Business Quality & Capital Allocation
-เครื่องจักรผลิตเงินสดระดับสูงด้วย OpMargin 35.45% และการแปลงกำไรเป็นเงินสดดีเยี่ยม (CFO/OpInc 1.09x) ใช้ CapEx ต่ำมาก (CapEx/CFO 2.35%) ทำให้กระแสเงินสดอิสระ (Owner Earnings) เบื้องต้นแข็งแกร่งและแทบไม่มีภาระหนี้ (NetDebt/CFO 0.04x) อย่างไรก็ตาม จุดหักคะแนนสำคัญคือ SBC/CFO 20.69% ซึ่งกดดัน Owner Earnings ที่แท้จริงของผู้ถือหุ้นรายย่อยอย่างมีนัยสำคัญ
+(1) Business Quality & Capital Allocation
 -
-2.
-Behavioral Mispricing
-ราคาปรับตัวลงแรง (52W DD: -42.64%) จน FwdPE เหลือเพียง 6.66 เทียบกับคุณภาพ OpMargin และงบดุลระดับนี้ สะท้อนว่าตลาดกำลัง Price-in ความเสี่ยงเชิงโครงสร้างหรือการเสื่อมถอยของคูเมือง (Moat Erosion) อย่างหนักหน่วงมากกว่าการปรับฐานปกติ
+ธุรกิจผลิตเงินสดแข็งแกร่งมาก (OpMargin=35.45%, CFO/OpInc=1.09x) และงบดุลแทบไม่มีหนี้สุทธิ (NetDebt/CFO=0.04x)
 -
-3.
-Devil's Advocate 3 ปี
-หากประมาณการกำไรใน FwdPE 6.66 พังทลายในอีก 3 ปีข้างหน้า อาจเกิดจากการสูญเสียอำนาจการตั้งราคา (Pricing Power) จน OpMargin หดตัวลงอย่างถาวร ขณะที่บริษัทยังคงจ่าย SBC/CFO ในระดับสูงเกิน 20% ทำให้ผู้ถือหุ้นโดนเจือจาง (Dilution) สวนทางกับกระแสเงินสดที่ชะลอตัว
+CapEx/CFO=2.35% สะท้อนโมเดล Asset-light ไม่ใช่ทั้ง Strategic Reinvestment ที่ใช้ CapEx หนักหรือ Leveraged CapEx แต่มีประเด็นสำคัญด้าน Owner Earnings คือ SBC/CFO=20.69% ซึ่งกดทับกระแสเงินสดสุทธิที่แท้จริงของผู้ถือหุ้น (True Owner Earnings หลังหัก SBC และ CapEx จะต่ำกว่า CFO ที่รายงานอย่างมีนัยสำคัญ)
 -
-4.
-Falsifiers ที่ตรวจได้จริง
+(2) Behavioral Mispricing
 -
-OpMargin หลุดต่ำกว่า 35.45% ต่อเนื่องหลายไตรมาส (สัญญาณการเสีย Pricing Power)
+ราคาหุ้นปรับตัวลงหนัก (52W DD: -43.33%) สวนทางกับอัตรากำไรจากการดำเนินงาน (35.45%) และการแปลงเป็นเงินสด (1.09x) ที่ยังสูง ส่งผลให้ FwdPE=6.58 ซึ่งเป็นระดับที่ตลาดสะท้อนความกังวลต่อการเติบโตในอนาคตหรือแรงกดดันเชิงโครงสร้างอย่างรุนแรง
 -
-CFO/OpInc ลดลงต่ำกว่า 1.0x (คุณภาพกำไรถดถอย)
+(3) Devil's Advocate (3 ปี)
 -
-SBC/CFO ไม่ลดลงจากระดับ 20.69% หรือขยับสูงขึ้นเมื่อราคาหุ้นร่วง
+คู่แข่งหรือเทคโนโลยีใหม่ที่ลดอุปสรรคในการเข้าสู่ตลาดอาจกัดกร่อนอำนาจการตั้งราคาของซอฟต์แวร์หลัก ทำให้ OpMargin หดตัวลงจาก 35.45%
 -
-5.
-Value Trap / Data Flags
+หากการเติบโตชะลอตัวลงในขณะที่ SBC/CFO ยังคงสูงใกล้ 20.69% ต้นทุนค่าตอบแทนพนักงานจะกลืนกินสัดส่วนกระแสเงินสดของผู้ถือหุ้นมากขึ้นเรื่อยๆ
 -
-Not a Leveraged CapEx Trap: ไม่ใช่กับดักหนี้หรือการทุ่ม CapEx (CapEx/CFO 2.35%, NetDebt/CFO 0.04x) แต่มีความเสี่ยง SBC-adjusted Owner Earnings Trap และ Earnings Cliff Risk (ต้องเช็กว่า FwdPE 6.66 มาจากตัวหาร E ที่ยังไม่ได้ปรับลดหรือไม่)
+(4) Falsifiers ที่ตรวจได้จริง
 -
-Data Flags: Valuation=not_ready (ยังไม่มี Fair Value) | ขาดข้อมูลการเติบโตของรายได้/กำไร, ROIC, และสัดส่วน Buyback เทียบกับ SBC (เพื่อดูว่าลด Dilution ได้จริงหรือไม่)
-### 2. EXPE (Expedia Group) — Status: B | Light: GREEN
-Price: $234.95 (52W DD: -30.48%) | FwdPE: 9.44 | Regime: cash_compounder
+OpMargin หลุดระดับต่ำกว่า 35% ต่อเนื่อง หรือ CFO/OpInc ลดลงต่ำกว่า 1.0x
 -
-1.
-Business Quality & Capital Allocation
-อัตรากำไรจากการดำเนินงานอยู่ที่ OpMargin 18.75% แต่เด่นด้านการดึงเงินสดเข้ามาในระบบ (CFO/OpInc 1.79x) ซึ่งเป็นลักษณะเฉพาะของโมเดลเงินสดหมุนเวียน (Float/Working Capital Advantage) งบดุลแข็งแกร่งระดับเงินสดสุทธิ (NetDebt/CFO -0.06x) และคุม SBC/CFO ได้ดีกว่า ADBE ที่ 7.93% การลงทุนอยู่ที่ CapEx/CFO 14.7% ซึ่งจัดเป็น Strategic Reinvestment ได้ตราบใดที่เงินสดหลักยังแข็งแกร่งและไร้หนี้
+SBC/CFO ไม่ลดลงจาก 20.69% เมื่อเทียบกับการเติบโตของ CFO หรือ NetDebt/CFO เพิ่มขึ้นจากการกู้ยืมเพื่อซื้อหุ้นคืนชดเชย Dilution
 -
-2.
-Behavioral Mispricing
-ตลาดกดราคาลง -30.48% จากจุดสูงสุดในรอบ 52 สัปดาห์จน FwdPE อยู่ที่ 9.44 ทั้งที่มีสถานะเงินสดสุทธิ (NetDebt/CFO -0.06x) และผลิต CFO สูงกว่ากำไรดำเนินงานถึง 1.79x เป็นไปได้ว่าตลาดกังวลความผันผวนของภาคการท่องเที่ยว (Consumer Discretionary) และความเสี่ยงของเงินสดที่ผูกกับ Working Capital
+(5) Value Trap / Data Flags
 -
-3.
-Devil's Advocate 3 ปี
-ในภาวะเศรษฐกิจชะลอตัว ("When the Tide Goes Out") ตัวเลข CFO/OpInc 1.79x อาจพลิกกลับด้านอย่างรวดเร็วหากยอดจองล่วงหน้า (Deferred Revenue) หดตัว ทำให้เงินสดไหลออกแทนที่จะไหลเข้า ประกอบกับ CapEx/CFO 14.7% อาจกลายเป็น Maintenance CapEx ที่ต้องจ่ายเพื่อป้องกันส่วนแบ่งตลาดแทนที่จะสร้างการเติบโตใหม่ (ROIIC ต่ำ)
+Valuation Flag: Valuation=not_ready (ห้ามระบุ Fair Value หรือแนะนำ Buy)
 -
-4.
-Falsifiers ที่ตรวจได้จริง
+Data Gaps / Flags: FwdPE=6.58 บนหุ้น Software ที่ OpMargin=35.45% และ 52W DD: -43.33% ถือเป็นสัญญาณผิดปกติที่ต้องตรวจสอบความถูกต้อง/ความสดใหม่ของประมาณการกำไร (Stale estimate หรือ One-time item) รวมถึงยังขาดข้อมูลอัตราการเติบโตของรายได้ (Revenue Growth), ยอดซื้อหุ้นคืน (Share Buyback) และจำนวนหุ้นปรับลด (Diluted Share Count) เพื่อประเมินว่า SBC/CFO=20.69% ถูกชดเชยครบหรือไม่
+### 2. HAS (Hasbro)
+Price=$105.07 | 52W DD: -14.78% | Status=B | Light=GREEN | Regime=cash_compounder | RedFlags=[]
 -
-CFO/OpInc หลุดลงต่ำกว่า 1.0x (สัญญาณ Working Capital ไหลย้อนกลับ)
+(1) Business Quality & Capital Allocation
 -
-NetDebt/CFO พลิกจากติดลบ (-0.06x) เป็นบวกอย่างมีนัยสำคัญ
+OpMargin=27.85% อยู่ในเกณฑ์ดี แต่คุณภาพการแปลงกำไรเป็นเงินสดต่ำที่สุดในกลุ่ม (CFO/OpInc=0.87x) ซึ่งอาจเกิดจากเงินทุนหมุนเวียน (Working Capital) หรือรายการที่ไม่ใช่เงินสด
 -
-CapEx/CFO ขยับสูงขึ้นจาก 14.7% แต่ OpMargin ไม่ขยายตัวเกิน 18.75%
+ภาระหนี้สุทธิสูงที่สุดในกลุ่ม (NetDebt/CFO=1.46x) ขณะที่ CapEx/CFO=7.79% และ SBC/CFO=7.55% อยู่ในระดับจัดการได้ ไม่เข้าข่าย Leveraged CapEx ที่ใช้เงินกู้ทุ่มลงทุนหนัก แต่ก็ยังไม่เห็นการลงทุน Growth CapEx เชิงรุกแบบ Strategic Reinvestment ชัดเจน
 -
-5.
-Value Trap / Data Flags
+(2) Behavioral Mispricing
 -
-Strategic Reinvestment Check: ณ ปัจจุบันงบดุลยังไม่เป็น Leveraged CapEx (NetDebt/CFO -0.06x) แต่ต้องพิสูจน์ว่า CapEx/CFO 14.7% ให้ผลตอบแทน ROIIC สูงพอ ไม่ใช่แค่ค่าใช้จ่ายพยุงระบบ
+ตลาดย่อตัวจำกัด (52W DD: -14.78%) และซื้อขายที่ FwdPE=14.99 สะท้อนว่าตลาดไม่ได้เทขายด้วยความตื่นตระหนกเหมือน ADBE หรือ EQT แต่มองเป็นหุ้น Consumer Discretionary ที่ฟื้นตัวหรือประคองตัวตามวัฏจักร
 -
-Data Flags: Valuation=not_ready (ยังไม่มี Fair Value) | ขาดข้อมูลแยกแยะระหว่าง Working Capital Timing กับ Owner Earnings ที่ยั่งยืนจริง รวมถึงข้อมูล Maintenance vs. Growth CapEx
-### 3. JKHY (Jack Henry & Associates) — Status: B | Light: GREEN
-Price: $152.39 (52W DD: -19.64%) | FwdPE: 19.08 | Regime: cash_compounder
+(3) Devil's Advocate (3 ปี)
 -
-1.
-Business Quality & Capital Allocation
-ธุรกิจมีคุณภาพมาร์จิ้นสูง (OpMargin 29.52%) หนี้ต่ำมาก (NetDebt/CFO 0.09x) และมีวินัยด้านผลตอบแทนผู้บริหารที่ยอดเยี่ยมที่สุดในกลุ่ม (SBC/CFO 3.05%) จุดที่ต้องจับตาคือ CFO/OpInc 0.78x (ต่ำที่สุดในกลุ่ม) ควบคู่กับ CapEx/CFO 16.72% (สูงที่สุดในกลุ่ม) ซึ่งบ่งชี้ถึงช่วง Strategic Reinvestment (ลงทุนโครงสร้างพื้นฐาน/ซอฟต์แวร์) หรือมีรายการค้างรับที่ดึงเงินสดช้ากว่ากำไร
+ภาวะกำลังซื้อผู้บริโภคชะลอตัวอาจทำให้สต็อกสินค้าค้างและกดดัน CFO/OpInc ให้ต่ำกว่า 0.87x ต่อไป หากรายได้อ่อนตัวลงในขณะที่มีหนี้ NetDebt/CFO=1.46x ความยืดหยุ่นในการจัดสรรทุนจะลดลง
 -
-2.
-Behavioral Mispricing
-ราคาหุ้นปรับตัวลงน้อยที่สุดในกลุ่ม (52W DD: -19.64%) และยังซื้อขายที่ FwdPE 19.08 (แพงกว่า ADBE และ EXPE ชัดเจน) สะท้อนว่าตลาดยังคงให้พรีเมียมกับความมั่นคงของกลุ่มโครงสร้างพื้นฐานทางการเงิน แต่ก็ทำให้ Margin of Safety เบื้องต้นบางกว่าอีก 2 ตัว
+อัตรากำไร 27.85% อาจไม่ยั่งยืนหากเกิดจากสัดส่วนรายได้ลิขสิทธิ์/ดิจิทัลเฉพาะช่วงเวลา หรือหากต้นทุนการผลิตและโลจิสติกส์ปรับตัวขึ้น
 -
-3.
-Devil's Advocate 3 ปี
-หาก CFO/OpInc 0.78x ไม่สามารถฟื้นตัวกลับเข้าใกล้ 1.0x ได้ในอีก 3 ปี และ CapEx/CFO 16.72% ยังคงกดดันกระแสเงินสดอิสระต่อเนื่อง นั่นหมายความว่าเงินลงทุนเหล่านี้ไม่ได้สร้าง ROIIC ตามที่หวัง แต่เป็นการเปลี่ยนจากธุรกิจ Asset-light เป็น Capital-intensive มากขึ้น ซึ่งจะทำให้ตลาดลดระดับ Multiple จาก FwdPE 19.08 ลงอย่างแรง
+(4) Falsifiers ที่ตรวจได้จริง
 -
-4.
-Falsifiers ที่ตรวจได้จริง
+CFO/OpInc ยังคงต่ำกว่า 1.0x ติดต่อกันหลายไตรมาส (บ่งชี้ปัญหากำไรทางบัญชีไม่เป็นเงินสด)
 -
-CFO/OpInc แช่ต่ำกว่า 0.85x ต่อเนื่องหลายไตรมาสโดยไม่มีคำอธิบายด้าน Timing ที่สมเหตุสมผล
+NetDebt/CFO ปรับตัวสูงเกิน 1.46x หรือ OpMargin อ่อนตัวลงอย่างมีนัยสำคัญจาก 27.85%
 -
-CapEx/CFO พุ่งเกิน 16.72% ขณะที่ NetDebt/CFO เร่งตัวขึ้นจาก 0.09x
+(5) Value Trap / Data Flags
 -
-OpMargin ลดลงต่ำกว่าระดับ 29.52%
+Valuation Flag: Valuation=not_ready (ห้ามระบุ Fair Value หรือแนะนำ Buy)
 -
-5.
-Value Trap / Data Flags
+Data Gaps / Flags: ข้อมูลไม่แสดงสัดส่วนหนี้สินที่ครบกำหนดชำระ (Debt Maturity), ดอกเบี้ยจ่าย (Interest Coverage), และรายละเอียดสาเหตุที่ CFO/OpInc=0.87x (ต้องตรวจ Working Capital / Inventory) รวมถึงยังไม่มีข้อมูลการจ่ายเงินปันผลซึ่งเป็นตัวแปรสำคัญต่อการจัดสรรทุน
+### 3. EQT (EQT Corporation)
+Price=$46.35 | 52W DD: -31.15% | Status=B | Light=GREEN | Regime=cash_compounder | RedFlags=[]
 -
-Strategic Reinvestment Watch: ด้วยงบดุลที่สะอาด (NetDebt/CFO 0.09x) และ SBC/CFO ต่ำมาก (3.05%) จึงยังไม่เข้าข่าย Leveraged CapEx Trap แต่เป็นกรณี รอพิสูจน์ ROIIC จากการลงทุน CapEx/CFO 16.72% และต้องหาสาเหตุที่ CFO/OpInc ต่ำกว่า 1.0x (0.78x)
+(1) Business Quality & Capital Allocation
 -
-Data Flags: Valuation=not_ready (ยังไม่มี Fair Value) | ขาดข้อมูลแยกสาเหตุของ CFO/OpInc 0.78x (Working Capital, ภาษี, หรือ Capitalized Software) รวมถึงข้อมูล ROIIC ย้อนหลังและอัตราการเติบโต
-### สรุปข้อควรระวังของชุดข้อมูล (Portfolio-level Data Flags)
+มี OpMargin=41.52%, CFO/OpInc=1.79x และ SBC/CFO=1.3% (วินัยด้าน SBC ดีที่สุดในกลุ่ม) ขณะที่ NetDebt/CFO=0.79x อยู่ในระดับต่ำและควบคุมได้
 -
-Missing Core Metrics: ข้อมูลชุดนี้ยังขาด Fair Value (valuation_status=not_ready), Revenue/EPS Growth, ROIC/ROIIC, และ Maintenance vs. Growth CapEx สำหรับทั้ง 3 บริษัท
+จุดเด่นที่ต้องแยกแยะให้ชัดคือ CapEx/CFO=36.56% ซึ่งสูงกว่าอีกสองบริษัทมาก เนื่องจากธรรมชาติของธุรกิจ Energy ที่ต้องใช้เงินลงทุนสูงในการรักษาและขยายกำลังการผลิต ภายใต้ฐานะการเงิน NetDebt/CFO=0.79x และเงินสดจากการดำเนินงานที่แข็งแรง สถานะนี้จึงใกล้เคียงการ Reinvest มากกว่า Leveraged CapEx แต่ข้อมูลที่มีอยู่ยังไม่สามารถแยก Maintenance CapEx ออกจาก Growth CapEx ได้ จึงยังไม่สามารถยืนยัน ROIIC ของเงินลงทุนส่วนเพิ่มได้
 -
-Market As-Of: ตัวเลขราคาและ Ratio อ้างอิง ณ วันที่ 2026-12-18 ก่อนตัดสินใจจริงต้องรออัปเดตตัวเลข Fair Value และตรวจสอบงบการเงินล่าสุด (10-K / 10-Q) เพื่อยืนยัน SBC, Working Capital, และ CapEx ในแต่ละตัว
-### ต้องการเจาะลึกข้อมูลจุดไหนเพิ่มเติมเพื่อเตรียมความพร้อมก่อนประเมิน Fair Value:
+(2) Behavioral Mispricing
+-
+ราคาหุ้นปรับฐานลงแรง (52W DD: -31.15%) แม้ตัวเลขผลการดำเนินงานในอดีตจะดูโดดเด่นมาก (OpMargin=41.52%, CFO/OpInc=1.79x) สะท้อนพฤติกรรมตลาดที่มักกังวลต่อความผันผวนของราคาสินค้าโภคภัณฑ์ (Energy Cycle) และความไม่แน่นอนของกระแสเงินสดอิสระหลังหัก CapEx สูง
+-
+(3) Devil's Advocate (3 ปี)
+-
+ด้วยสถานะ CapEx/CFO=36.56% หากราคาพลังงานในตลาดโลกลดลง กระแสเงินสดจากการดำเนินงาน (CFO) จะหดตัวเร็วกว่าต้นทุนการขุดเจาะและรักษาหลุมผลิต ทำให้ Free Cash Flow เหือดแห้งได้อย่างรวดเร็ว
+-
+ค่า CFO/OpInc=1.79x ที่สูงผิดปกติในธุรกิจพลังงานมักมีรายการค่าเสื่อมราคา (DD&A) และผลกระทบจาก Hedging เข้ามาเกี่ยวข้อง ซึ่งไม่ได้การันตีว่า Owner Earnings หลังหัก Maintenance CapEx จะสูงเท่า CFO
+-
+(4) Falsifiers ที่ตรวจได้จริง
+-
+NetDebt/CFO ขยับสูงขึ้นจาก 0.79x แสดงว่ากระแสเงินสดไม่พอรองรับ CapEx และต้องพึ่งพาหนี้สินเพิ่ม
+-
+CapEx/CFO พุ่งสูงขึ้นเกิน 36.56% ขณะที่ OpMargin ลดลงจาก 41.52% (สัญญาณของการลงเงินเพิ่มในภาวะที่ผลตอบแทนลดลง)
+-
+(5) Value Trap / Data Flags
+-
+Valuation Flag: Valuation=not_ready (ห้ามระบุ Fair Value หรือแนะนำ Buy)
+-
+Data Gaps / Flags: ความเสี่ยงของการใช้ป้ายกำกับ Regime=cash_compounder กับหุ้น Energy ซึ่งโดยธรรมชาติเป็น Cyclical Commodity หากฐานกำไร (OpMargin=41.52%, FwdPE=14.71) อยู่ใกล้จุดสูงสุดของวัฏจักร อาจเกิดกับดัก P/E ต่ำบนกำไร Peak และข้อมูลปัจจุบันขาดการแยก Maintenance vs Growth CapEx รวมถึงข้อมูลปริมาณสำรอง (Reserves) และนโยบาย Hedging เพื่อคำนวณ True Owner Earnings
+### สรุปเปรียบเทียบ Data Flags & ความพร้อม
+Ticker
+ |
+ราคา (52W DD)
+ |
+OpMargin
+ |
+CFO/OpInc
+ |
+SBC/CFO
+ |
+NetDebt/CFO
+ |
+CapEx/CFO
+ |
+FwdPE
+ |
+สถานะ
+ |
+จุดตรวจสอบหลักก่อนประเมิน Fair Value
+ADBE
+ |
+$202.61 (-43.33%)
+ |
+35.45%
+ |
+1.09x
+ |
+20.69%
+ |
+0.04x
+ |
+2.35%
+ |
+6.58
+ |
+not_ready
+ |
+ตรวจความสดใหม่ของ FwdPE=6.58 และผล Dilution จาก SBC/CFO=20.69%
+HAS
+ |
+$105.07 (-14.78%)
+ |
+27.85%
+ |
+0.87x
+ |
+7.55%
+ |
+1.46x
+ |
+7.79%
+ |
+14.99
+ |
+not_ready
+ |
+ตรวจสาเหตุ CFO/OpInc=0.87x (Working Capital) และตารางชำระหนี้
+EQT
+ |
+$46.35 (-31.15%)
+ |
+41.52%
+ |
+1.79x
+ |
+1.30%
+ |
+0.79x
+ |
+36.56%
+ |
+14.71
+ |
+not_ready
+ |
+แยก Maintenance vs Growth CapEx และตรวจความเสี่ยงวัฏจักรพลังงาน
+### ขั้นต่อไปสำหรับการคัดกรองรอบนี้:
