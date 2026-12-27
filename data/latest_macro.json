@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "fetched_at_utc": "2026-12-26T23:02:03Z",
-  "market_asof_date": "2026-12-26",
+  "fetched_at_utc": "2026-12-27T23:02:22Z",
+  "market_asof_date": "2026-12-27",
   "coverage": {
     "symbols_ok": 13,
     "symbols_total": 13
@@ -73,16 +73,16 @@
       "name_th": "ธนาคารกลางยุโรป (ECB)",
       "proxy_symbol": "EURUSD=X",
       "proxy_label": "อัตราแลกเปลี่ยน EUR/USD (Market-Implied)",
-      "primary_value": 1.067,
+      "primary_value": 1.07,
       "primary_unit": "USD",
       "secondary_value": 106.06,
       "secondary_label": "Dollar Index (DXY)",
-      "chg_5d": 0.03,
-      "chg_20d": -2.69,
+      "chg_5d": -0.28,
+      "chg_20d": -2.47,
       "chg_unit": "pct",
       "watch_signal_th": "ดูค่าเงินยูโรเทียบดอลลาร์ (EUR/USD) เพื่อวัดส่วนต่างดอกเบี้ยสหรัฐฯ–ยุโรป",
       "how_it_affects_stocks_th": "บริษัทยักษ์ใหญ่ใน S&P 500 ขายของในยุโรปเยอะ หากยูโรอ่อนหนักเมื่อเทียบกับดอลลาร์ รายได้จากยุโรปเมื่อแปลงกลับเป็นดอลลาร์จะหดตัว (FX Headwind)",
-      "current_reading_th": "EUR/USD เคลื่อนไหวทรงตัวที่ 1.067 (5 วัน +0.03%, 20 วัน -2.69%) ยังไม่เกิดความต่างด้านดอกเบี้ยรุนแรง"
+      "current_reading_th": "EUR/USD เคลื่อนไหวทรงตัวที่ 1.070 (5 วัน -0.28%, 20 วัน -2.47%) ยังไม่เกิดความต่างด้านดอกเบี้ยรุนแรง"
     },
     {
       "code": "BOJ",
@@ -93,12 +93,12 @@
       "primary_unit": "JPY",
       "secondary_value": null,
       "secondary_label": null,
-      "chg_5d": -0.21,
-      "chg_20d": 1.63,
+      "chg_5d": 0.19,
+      "chg_20d": 1.59,
       "chg_unit": "pct",
       "watch_signal_th": "จับตา USD/JPY — ตัววัดความเสี่ยง 'Yen Carry Trade' ที่เขย่าตลาดหุ้นโลกได้ในข้ามคืน",
       "how_it_affects_stocks_th": "กองทุนโลกชอบกู้เงินเยนดอกเบี้ยต่ำมาซื้อหุ้นสหรัฐฯ หาก BOJ ส่งสัญญาณขึ้นดอกเบี้ยจนเงินเยนแข็งค่าเร็ว (USD/JPY ร่วงแรง) กองทุนจะถูกบังคับขายหุ้นสหรัฐฯ เพื่อนำเงินไปคืนหนี้เยน",
-      "current_reading_th": "USD/JPY อยู่ที่ 161.81 (5 วัน -0.21%, 20 วัน +1.63%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
+      "current_reading_th": "USD/JPY อยู่ที่ 161.81 (5 วัน +0.19%, 20 วัน +1.59%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
     },
     {
       "code": "PBOC",
