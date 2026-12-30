@@ -1,146 +1,126 @@
-Run ID: 2026-12-29-001 | Market As-Of: 2026-12-29
-สถานะภาพรวม: หุ้นทั้ง 5 ตัวมี valuation_status = not_ready ห้ามตีความเป็นคำแนะนำ Buy หรือ Implementation-ready เด็ดขาด ให้ใช้เป็นกรอบคัดกรองคุณภาพธุรกิจ พฤติกรรมตลาด และความเสี่ยงโครงสร้างเท่านั้น
-### 1. VRT (Vertiv) — Status: B | Light: GREEN | Regime: cash_compounder
-(Price: $183.45 | 52W DD: -51.19% | FwdPE: 18.48)
+Run ID: 2026-12-30-001 | Market As-Of: 2026-12-30
+สถานะรวมของชุดข้อมูล: หุ้นทั้ง 5 ตัวมี valuation_status = not_ready ห้ามแนะนำ Buy หรือ Implementation-ready ทุกตัว รายงานนี้ใช้เฉพาะตัวเลขที่ให้มาเท่านั้น ไม่มีการแต่งราคาเป้าหมายหรือ Fair Value เพิ่มเติม
+### 1. MU (Micron Technology)
+Status=B | Light=GREEN | Regime=cash_compounder | Price=$698.22 (52W DD: -42.44%) | Valuation=not_ready
 -
-1.
-Business Quality & Capital Allocation: โครงสร้างกระแสเงินสดแข็งแกร่งมาก (CFO/OpInc = 1.29x) แปลงกำไรจากการดำเนินงานเป็นเงินสดได้เกิน 100% ควบคู่กับ OpMargin = 20.14% งบดุลอยู่ในสถานะเงินสดสุทธิ (NetDebt/CFO = -0.17x) การลงทุน CapEx/CFO = 15.97% อยู่ระดับต่ำ และมีการจ่ายหุ้นให้พนักงานต่ำมาก (SBC/CFO = 1.9%) ทำให้ Owner Earnings คุณภาพสูง โดยไม่เจือจางผู้ถือหุ้น
+(1) Business Quality & Capital Allocation: ตัวเลขชุดนี้สะท้อนสถานะกระแสเงินสดแข็งแกร่งมาก (OpMargin=82.94%, CFO/OpInc=0.91x) การเจือจางจาก SBC ต่ำมาก (SBC/CFO=0.96%) ฐานะการเงินเป็นเงินสดสุทธิ (NetDebt/CFO=-0.3x) และใช้ CapEx เพียง 27.38% ของ CFO จึงจัดเป็น cash_compounder คุณภาพสูงในงวดข้อมูลนี้
 -
-2.
-Behavioral Mispricing: ราคาร่วงลงหนัก -51.19% จากจุดสูงสุด 52 สัปดาห์ แม้พื้นฐานเงินสดและงบดุลยังอยู่ในระดับ GREEN และซื้อขายที่ FwdPE = 18.48 บ่งชี้ว่าตลาดกำลังตอบสนองต่อความกังวลด้านวัฏจักร (เช่น การชะลอตัวของคำสั่งซื้อ Data Center/โครงสร้างพื้นฐาน AI) หรือการบีบตัวของ Multiple (Multiple Compression) มากกว่าการพังทลายของกระแสเงินสดปัจจุบัน
+(2) Behavioral Mispricing: ราคาปรับลดลงจากจุดสูงสุด 52 สัปดาห์ถึง -42.44% ขณะที่ FwdPE=3.36 ซึ่งตลาดกำลังตีราคาในลักษณะ Peak-earnings skepticism หรือกังวลว่าการเติบโตของกำไรรอบนี้จะไม่ยั่งยืน
 -
-3.
-Devil's Advocate 3 ปี: ในอีก 3 ปีข้างหน้า ความเสี่ยงหลักคือการพึ่งพา Megatrend ของ CapEx ในฝั่ง Data Center หากลูกค้าองค์กรขนาดใหญ่ลดงบลงทุนพร้อมกัน คำสั่งซื้อของ VRT อาจหดตัวแรงจนกดดัน OpMargin ให้ต่ำกว่า 20% และทำให้ตัวเลข FwdPE = 18.48 กลายเป็นราคาที่แพงบนฐานกำไรขาลง
+(3) Devil's Advocate 3 ปี: ในมุมความเสี่ยง 3 ปีข้างหน้า อัตรากำไร 82.94% เป็นระดับที่สูงมากผิดปกติสำหรับธุรกิจเซมิคอนดักเตอร์ที่มีรอบวัฏจักร (cyclical) หากอุปทานส่วนเกินกลับเข้ามาหรือราคาขายอ่อนตัว กำไรและ CFO อาจหดตัวลงเร็ว ทำให้ FwdPE=3.36 กลายเป็นกับดักมูลค่า (ต่ำเพราะตัวหาร E กำลังจะลดลง)
 -
-4.
-Falsifiers ที่ตรวจได้จริง:
+(4) Falsifiers ที่ตรวจได้จริง:
 -
-CFO/OpInc ลดลงต่ำกว่า 1.0x ติดต่อกัน 2 ไตรมาส (สัญญาณลูกหนี้การค้าหรือสินค้าคงคลังบวม)
+ติดตามว่า OpMargin หลุดลงจากระดับ 82.94% อย่างมีนัยสำคัญในงบการเงินรอบถัดไปหรือไม่
 -
-OpMargin หลุดต่ำกว่า 15% ต่อเนื่อง
+ตรวจสอบว่า CapEx/CFO ขยับสูงขึ้นจาก 27.38% จนกินกระแสเงินสดอิสระหรือไม่
 -
-NetDebt/CFO พลิกจากติดลบ (เงินสดสุทธิ) เป็นบวกเกิน 1.5x
+ดูว่า NetDebt/CFO พลิกจากติดลบ (-0.3x) กลับมาเป็นหนี้สุทธิหรือไม่
 -
-5.
-Value Trap / Data Flags:
+(5) Value Trap / Data Flags:
 -
-ไม่มี RedFlags ในชุดข้อมูล
+Valuation Flag: valuation_status = not_ready (ยังห้ามสรุปว่าถูกจริงหรือแนะนำ Buy)
 -
-Data Gap: ขาดข้อมูลอัตราการเติบโตของรายได้, Backlog, และตัวเลขแยก Maintenance CapEx vs Growth CapEx เพื่อคำนวณ Owner Earnings เชิงลึกและ ROIIC รวมถึง valuation_status = not_ready
-### 2. AMAT (Applied Materials) — Status: B | Light: GREEN | Regime: cash_compounder
-(Price: $298.04 | 52W DD: -58.67% | FwdPE: 12.02)
+Cyclicality / Peak-Margin Flag: ตัวเลข OpMargin=82.94% และ FwdPE=3.36 ไม่มีข้อมูลย้อนหลังเฉลี่ยเต็มวัฏจักรมาเทียบ เพื่อยืนยันว่าไม่ใช่ยอดคลื่น (peak cycle)
 -
-1.
-Business Quality & Capital Allocation: ความสามารถในการทำกำไรสูง (OpMargin = 32.19%) งบดุลปลอดภัยด้วยเงินสดสุทธิ (NetDebt/CFO = -0.23x) แต่คุณภาพการแปลงกำไรเป็นเงินสดเริ่มตึงตัวเล็กน้อย (CFO/OpInc = 0.80x) ขณะที่ CapEx/CFO = 30.13% และ SBC/CFO = 8.11% ซึ่งต้องหักออกเมื่อประเมิน Owner Earnings ที่แท้จริง
+RedFlags จากระบบ: [] (ไม่มี)
+### 2. EXE (Expand Energy)
+Status=B | Light=GREEN | Regime=cash_compounder | Price=$82.53 (52W DD: -26.2%) | Valuation=not_ready
 -
-2.
-Behavioral Mispricing: เป็นหุ้นที่ Drawdown ลึกที่สุดในชุดข้อมูล (-58.67%) และ FwdPE ถูกกดลงมาเหลือ 12.02 ซึ่งสะท้อนการรับรู้ความกลัวของตลาดต่อวัฏจักรเซมิคอนดักเตอร์ขาลง หรือความเสี่ยงด้านข้อจำกัดทางการค้า/ภูมิรัฐศาสตร์ แต่ในมุมธุรกิจยังไม่ใช่บริษัทที่มีปัญหาสภาพคล่อง
+(1) Business Quality & Capital Allocation: ธุรกิจสร้างเงินสดได้ดีเยี่ยมเทียบกับกำไรจากการดำเนินงาน (OpMargin=26.61%, CFO/OpInc=1.65x) กด SBC ต่ำมาก (SBC/CFO=0.71%) หนี้อยู่ในระดับควบคุมได้ (NetDebt/CFO=0.72x) และใช้ CapEx/CFO=49.16% แสดงว่ายังเหลือกระแสเงินสดอิสระเกือบครึ่งหนึ่งของ CFO หลังหักงบลงทุน
 -
-3.
-Devil's Advocate 3 ปี: ความเสี่ยงสูงสุดคือการที่ FwdPE = 12.02 เป็นเพียง "Peak Earnings Illusion" (ค่า E อยู่ในจุดสูงสุดของรอบวัฏจักร) หากโรงงานผลิตชิปชะลอคำสั่งซื้อเครื่องจักรต่อเนื่อง 2–3 ปี รายได้จะหดตัวแรงและกดดัน Operating Leverage ทำให้ OpMargin ร่วงลงเร็วกว่าที่ตลาดคาด
+(2) Behavioral Mispricing: ราคาลงมา -26.2% จากจุดสูงสุด 52 สัปดาห์ และซื้อขายที่ FwdPE=11.4 สะท้อนความระมัดระวังของตลาดต่อความผันผวนของกลุ่มพลังงานและความไม่แน่นอนของกำไรในอนาคต
 -
-4.
-Falsifiers ที่ตรวจได้จริง:
+(3) Devil's Advocate 3 ปี: แม้ CFO/OpInc=1.65x จะดูแข็งแรง แต่ CapEx/CFO=49.16% หมายถึงธุรกิจยังต้องใช้เงินลงทุนสูงเพื่อรักษาหรือขยายกำลังการผลิต หากราคาพลังงานตกต่ำลงในอีก 3 ปีข้างหน้า กระแสเงินสดอิสระอาจหดตัวเร็ว ขณะที่หนี้ 0.72x จะเริ่มหนักขึ้นเมื่อตัวหาร (CFO) ลดลง
 -
-CFO/OpInc ลดลงต่ำกว่า 0.70x (สัญญาณ Working Capital ตึงตัวรุนแรง)
+(4) Falsifiers ที่ตรวจได้จริง:
 -
-OpMargin ต่ำกว่า 25%
+ตรวจสอบว่า CFO/OpInc ลดลงต่ำกว่า 1.0x หรือไม่
 -
-CapEx/CFO พุ่งเกิน 40% สวนทางกับรายได้ที่ชะลอตัว
+ติดตามว่า CapEx/CFO พุ่งทะลุระดับ 49.16% จนเบียดบังกระแสเงินสดอิสระหรือไม่
 -
-5.
-Value Trap / Data Flags:
+ดูว่า NetDebt/CFO ขยับสูงขึ้นจาก 0.72x หรือไม่
 -
-ไม่มี RedFlags ในชุดข้อมูล
+(5) Value Trap / Data Flags:
 -
-Data Gap / Risk Flag: ตัวเลข CFO/OpInc = 0.80x ต่ำกว่า 1.0x ต้องตรวจสอบในงบ SEC ว่าเป็นจังหวะปกติของเงินทุนหมุนเวียนหรือสินค้าคงคลังค้าง และไม่มีข้อมูลสัดส่วนรายได้แยกตามภูมิภาคหรือ Services (Recurring) vs Equipment เพื่อแยกความเสี่ยงวัฏจักร | valuation_status = not_ready
-### 3. MU (Micron Technology) — Status: B | Light: GREEN | Regime: cash_compounder
-(Price: $712.35 | 52W DD: -41.27% | FwdPE: 3.43)
+Valuation Flag: valuation_status = not_ready
 -
-1.
-Business Quality & Capital Allocation: ตัวเลขปัจจุบันดูโดดเด่นระดับสุดขั้ว (OpMargin = 82.94%, CFO/OpInc = 0.91x, SBC/CFO = 0.96%, NetDebt/CFO = -0.30x) และใช้ CapEx/CFO = 27.38% จัดสรรเงินทุนได้อย่างมีวินัยในรอบนี้ ทำให้งบดุลเป็นเงินสดสุทธิแข็งแกร่ง
+Data Gap Flag: ไม่มีตัวเลขแยกสัดส่วน Maintenance CapEx vs Growth CapEx ทำให้ยังแยกไม่ได้ชัดเจนว่า 49.16% เป็นงบประคองกำลังการผลิตหรือขยายฐานกำไร
 -
-2.
-Behavioral Mispricing: ราคาลง -41.27% แต่ซื้อขายที่ FwdPE = 3.43 ซึ่งเป็นพฤติกรรมคลาสสิกของตลาดต่อหุ้น Commodity/Memory (DRAM/NAND/HBM): ตลาดมักให้ค่า P/E ต่ำที่สุดเมื่ออัตรากำไรอยู่ในจุดสูงสุด (Super-cycle peak) เพราะคาดการณ์ล่วงหน้าว่ากำไรกำลังจะกลับสู่ค่าเฉลี่ย (Mean Reversion)
+RedFlags จากระบบ: [] (ไม่มี)
+### 3. RKT (Rocket Companies)
+Status=B | Light=YELLOW | Regime=insufficient_data | Price=$14.61 (52W DD: -37.67%) | Valuation=not_ready
 -
-3.
-Devil's Advocate 3 ปี: ในมุม Warren Buffett ธุรกิจ Memory มีความเสี่ยงสูงมากจาก Over-supply เมื่อคู่แข่งในอุตสาหกรรมเร่งขยายกำลังการผลิตตามกัน หากอุปทานล้นตลาด ราคาชิปจะดิ่งลงอย่างรวดเร็ว ทำให้ OpMargin จากระดับ 82.94% ร่วงกลับลงไปใกล้จุดคุ้มทุนหรือขาดทุน และทำให้ CapEx กลายเป็นภาระคงที่ทันที
+(1) Business Quality & Capital Allocation: ข้อมูลคุณภาพกำไรหลักขาดหาย (OpMargin=None%, CFO/OpInc=Nonex) จึงยังไม่สามารถประเมินกำลังการทำกำไรเชิงดำเนินงานได้อย่างสมบูรณ์ จุดที่ต้องระวังคือ SBC/CFO=10.16% และภาระหนี้ที่สูงที่สุดในกลุ่ม (NetDebt/CFO=2.35x) แม้ CapEx/CFO=4.71% จะต่ำก็ตาม
 -
-4.
-Falsifiers ที่ตรวจได้จริง:
+(2) Behavioral Mispricing: หุ้นร่วง -37.67% จากจุดสูงสุด 52 สัปดาห์ แต่ยังซื้อขายที่ FwdPE=22.64 ซึ่งสูงกว่าทั้ง MU และ EXE ทั้งที่ Regime=insufficient_data สะท้อนว่าตลาดอาจกำลังคาดหวังการฟื้นตัวของกำไรล่วงหน้า (rebound expectations)
 -
-OpMargin ลดลงต่ำกว่า 40% (สัญญาณราคาขายเฉลี่ย ASP พังทลาย)
+(3) Devil's Advocate 3 ปี: ในกลุ่มการเงินที่มี NetDebt/CFO=2.35x และ SBC/CFO=10.16% หากสภาพแวดล้อมธุรกิจไม่เอื้ออำนวยให้กำไรฟื้นตัวตามที่ FwdPE=22.64 คาดไว้ บริษัทอาจเผชิญทั้งแรงกดดันจากภาระหนี้และการเจือจางผู้ถือหุ้นต่อเนื่องไปอีก 3 ปี
 -
-CapEx/CFO พุ่งเกิน 50% ขณะที่กระแสเงินสดเริ่มหดตัว
+(4) Falsifiers ที่ตรวจได้จริง:
 -
-NetDebt/CFO เปลี่ยนจากเงินสดสุทธิเป็นหนี้สุทธิเกิน 1.0x
+การเติมข้อมูล OpMargin และ CFO/OpInc ให้ครบเพื่อยืนยันคุณภาพกำไรจริง
 -
-5.
-Value Trap / Data Flags:
+ติดตามว่า NetDebt/CFO ลดลงจาก 2.35x ได้จริงหรือไม่
 -
-ไม่มี RedFlags ในชุดข้อมูล
+ตรวจสอบว่า SBC/CFO ลดลงจากระดับ 10.16% หรือไม่
 -
-Severe Value Trap Warning (Cyclical Peak): FwdPE = 3.43 คู่กับ OpMargin = 82.94% เป็น สัญญาณเตือนคลาสสิกของ Peak-of-Cycle Valuation Trap ห้ามใช้ FwdPE ต่ำเป็นเหตุผลในการประเมินมูลค่าโดยไม่ทำ Normalized Mid-Cycle Earnings
+(5) Value Trap / Data Flags:
 -
-Data Verification Flag: ตัวเลข Price = $712.35, OpMargin = 82.94%, และ FwdPE = 3.43 มีลักษณะสุดโต่งมาก ต้องตรวจสอบความถูกต้องของแหล่งข้อมูล/รอบปีบัญชี (Stale/Anomaly check) ก่อนนำไปใช้ต่อ | valuation_status = not_ready
-### 4. GOOGL (Alphabet Inc. Class A) — Status: C | Light: YELLOW | Regime: strategic_reinvestment
-(Price: $285.55 | 52W DD: -28.93% | FwdPE: 18.44)
+Critical Data Gap: Regime=insufficient_data, OpMargin=None%, CFO/OpInc=Nonex (ข้อมูลหลักไม่ครบสำหรับกรอบ Owner Earnings)
 -
-1.
-Business Quality & Capital Allocation: จัดอยู่ในกลุ่ม Strategic Reinvestment ไม่ใช่กับดักหนี้สิน (Leveraged CapEx) เพราะธุรกิจหลักยังผลิตเงินสดได้มหาศาล (OpMargin = 33.88%, CFO/OpInc = 1.05x) และงบดุลยังมีหนี้สินระดับต่ำมาก (NetDebt/CFO = 0.40x) อย่างไรก็ตาม CapEx/CFO = 103.78% แปลว่าบริษัทกำลังนำกระแสเงินสดจากการดำเนินงานทั้งหมด (และเกินเล็กน้อย) ไปลงทุนโครงสร้างพื้นฐาน ทำให้ Free Cash Flow / Owner Earnings ระยะสั้นถูกบีบลงใกล้ศูนย์หรือติดลบ ซ้ำเติมด้วย SBC/CFO = 18.35% ซึ่งเจือจางส่วนของผู้ถือหุ้นอย่างมีนัยสำคัญ
+Leverage & Dilution Flag: หนี้ NetDebt/CFO=2.35x สูงกว่าเพื่อนในรายการ และ SBC/CFO=10.16% ค่อนข้างสูง
 -
-2.
-Behavioral Mispricing: ราคาลดลง -28.93% ที่ FwdPE = 18.44 ตลาดกำลังลดระดับการให้มูลค่า (De-rating) จากความกังวลว่าเม็ดเงิน CapEx มหาศาลจะสร้างผลตอบแทน (ROIIC) ได้ไม่คุ้มค่า รวมถึงแรงกดดันต่อธุรกิจ Search หลัก
+Valuation Flag: valuation_status = not_ready
 -
-3.
-Devil's Advocate 3 ปี: ความเสี่ยงสำคัญคือการ "ติดหล่ม CapEx" หากต้องทุ่ม CapEx/CFO เกิน 80%–100% ไปตลอด 3 ปีข้างหน้าเพื่อรักษาส่วนแบ่งตลาด (Defensive CapEx แทนที่จะเป็น Growth CapEx) ค่าเสื่อมราคาจะทยอยเข้ามากดดัน OpMargin ให้ต่ำกว่า 30% ขณะที่เงินสดอิสระไม่กลับคืนสู่ผู้ถือหุ้น
+RedFlags จากระบบ: [] (ไม่มี)
+### 4. GOOGL (Alphabet Inc. - Class A)
+Status=C | Light=YELLOW | Regime=strategic_reinvestment | Price=$282.05 (52W DD: -29.81%) | Valuation=not_ready
 -
-4.
-Falsifiers ที่ตรวจได้จริง:
+(1) Business Quality & Capital Allocation: ธุรกิจหลักแข็งแกร่งมาก (OpMargin=33.88%, CFO/OpInc=1.05x) และงบดุลปลอดภัย (NetDebt/CFO=0.4x) จัดเป็นกลุ่ม Strategic Reinvestment ไม่ใช่กับดักมูลค่าหรือ Leveraged CapEx เพราะใช้กระแสเงินสดจากธุรกิจหลักที่แกร่งและหนี้ต่ำมารองรับการลงทุน CapEx/CFO=103.78% เพื่อรอพิสูจน์ผลตอบแทนจากเงินลงทุนใหม่ (ROIIC) อย่างไรก็ตาม SBC/CFO=18.35% สูงมาก ซึ่งกัดกร่อน Owner Earnings ที่แท้จริงของผู้ถือหุ้น
 -
-CapEx/CFO ยังคงสูงกว่า 85% ติดต่อกันเกิน 4 ไตรมาสโดยที่ OpMargin ลดลงต่ำกว่า 28%
+(2) Behavioral Mispricing: ราคาปรับฐาน -29.81% จากจุดสูงสุด 52 สัปดาห์ มาอยู่ที่ FwdPE=18.21 สะท้อนความกังวลของตลาดต่อการที่ CapEx/CFO เกิน 100% (กระแสเงินสดอิสระติดลบชั่วคราวในช่วงเร่งลงทุน) รวมถึงต้นทุน SBC/CFO=18.35%
 -
-NetDebt/CFO เพิ่มขึ้นเกิน 1.0x (เริ่มต้องกู้ยืมเพื่อถม CapEx)
+(3) Devil's Advocate 3 ปี: ความเสี่ยงหลักคือ หากการลงทุนหนักระดับ CapEx/CFO=103.78% ไม่สามารถสร้างผลตอบแทนส่วนเพิ่ม (ROIIC) ได้ทันภายใน 3 ปี ค่าเสื่อมราคาที่พุ่งสูงขึ้นจะกดดัน OpMargin ให้ต่ำกว่า 33.88% และเมื่อบวกกับ SBC/CFO=18.35% จะทำให้กระแสเงินสดสุทธิที่เหลือถึงผู้ถือหุ้นแท้จริงอ่อนแอลงมาก
 -
-SBC/CFO สูงเกิน 20% โดยไม่มีการเติบโตของกระแสเงินสดสุทธิชดเชย
+(4) Falsifiers ที่ตรวจได้จริง:
 -
-5.
-Value Trap / Data Flags:
+ติดตามว่า CapEx/CFO ลดลงต่ำกว่า 100% หรือไม่ หรือหากยังเกิน 100% รายได้/กำไรจากการลงทุนใหม่เริ่มเร่งตัวขึ้นหรือไม่
 -
-ไม่มี RedFlags ในชุดข้อมูล
+ดูว่า OpMargin ยังยืนระดับ 33.88% ได้หรือเริ่มโดนค่าเสื่อมราคากดดัน
 -
-Capital Allocation Flag: Light = YELLOW มีเหตุผลชัดเจนจาก CapEx/CFO = 103.78% และ SBC/CFO = 18.35%
+ตรวจสอบว่า NetDebt/CFO ยังคุมอยู่ที่ระดับต่ำ (0.4x) หรือต้องเริ่มก่อหนี้เพิ่มเพื่อถม CapEx
 -
-Data Gap: ขาดข้อมูลผลตอบแทนจากส่วนทุนลงทุนใหม่ (ROIIC) และสัดส่วน Maintenance CapEx vs Strategic Growth CapEx เพื่อตัดสินว่า CapEx รอบนี้เป็นการสร้างป้อมปราการหรือการเผาเงินป้องกันฐานเดิม | valuation_status = not_ready
-### 5. GOOG (Alphabet Inc. Class C) — Status: C | Light: YELLOW | Regime: strategic_reinvestment
-(Price: $281.75 | 52W DD: -29.25% | FwdPE: 18.19)
+ติดตามว่า SBC/CFO ลดลงจาก 18.35% หรือไม่
 -
-1.
-Business Quality & Capital Allocation: พื้นฐานกิจการและกระแสเงินสด เหมือนกับ GOOGL ทุกประการ (OpMargin = 33.88%, CFO/OpInc = 1.05x, SBC/CFO = 18.35%, NetDebt/CFO = 0.40x, CapEx/CFO = 103.78%) เป็นการลงทุนเชิงกลยุทธ์ (Strategic Reinvestment) บนฐานธุรกิจหลักที่แข็งแกร่งและหนี้ต่ำ แต่ Free Cash Flow ระยะสั้นถูกดูดกลืนไปกับการลงทุนทั้งหมด
+(5) Value Trap / Data Flags:
 -
-2.
-Behavioral Mispricing: ราคาอยู่ที่ $281.75 (52W DD: -29.25%, FwdPE: 18.19) ซื้อขายต่ำกว่า GOOGL ($285.55, FwdPE: 18.44) อยู่เล็กน้อยซึ่งสะท้อนส่วนต่างด้านสิทธิในการออกเสียง (Non-voting share class) ขณะที่ความกังวลหลักของตลาดยังคงเป็นเรื่อง ROIIC ของ CapEx เช่นเดียวกับ Class A
+Strategic Reinvestment vs. Trap Note: แยกชัดเจนว่าเป็น strategic_reinvestment (หนี้ต่ำ + เงินสดหลักแกร่ง) ไม่ใช่ Leveraged CapEx แต่ยังรอพิสูจน์ ROIIC
 -
-3.
-Devil's Advocate 3 ปี: ความเสี่ยงเชิงโครงสร้างเหมือน GOOGL ทุกประการ คือการที่ CapEx กลายเป็นต้นทุนป้องกันตัวถาวรจนกดดัน OpMargin ผ่านค่าเสื่อมราคาในอีก 3 ปีข้างหน้า และทำให้ SBC/CFO = 18.35% กัดกินส่วนแบ่งผู้ถือหุ้นรายย่อยอย่างต่อเนื่องโดยไม่มีสิทธิออกเสียง
+SBC Drag Flag: SBC/CFO=18.35% สูงที่สุดในรายการนี้ เมื่อรวมกับ CapEx/CFO=103.78% ต้องระวังเรื่องการเจือจางและการคำนวณ Owner Earnings
 -
-4.
-Falsifiers ที่ตรวจได้จริง:
+Valuation Flag: valuation_status = not_ready
 -
-ใช้เกณฑ์เดียวกับ GOOGL: CapEx/CFO ค้างสูงเกิน 85% พร้อม OpMargin หลุด 28%
+RedFlags จากระบบ: [] (ไม่มี)
+### 5. GOOG (Alphabet Inc. - Class C)
+Status=C | Light=YELLOW | Regime=strategic_reinvestment | Price=$278.39 (52W DD: -30.09%) | Valuation=not_ready
 -
-NetDebt/CFO เกิน 1.0x
+(1) Business Quality & Capital Allocation: ปัจจัยพื้นฐานเหมือน GOOGL ทุกประการ (OpMargin=33.88%, CFO/OpInc=1.05x, NetDebt/CFO=0.4x, SBC/CFO=18.35%, CapEx/CFO=103.78%) จัดอยู่ในกลุ่ม Strategic Reinvestment เช่นเดียวกัน (ธุรกิจหลักแกร่ง + หนี้ต่ำ ลงทุนหนักรอพิสูจน์ ROIIC)
 -
-ส่วนต่างราคา (Spread) ระหว่าง GOOG กับ GOOGL ขยายกว้างผิดปกติเกินระดับสภาพคล่องปกติ
+(2) Behavioral Mispricing: ราคาลง -30.09% จากจุดสูงสุด 52 สัปดาห์ อยู่ที่ $278.39 (FwdPE=17.97) ต่ำกว่า Class A เล็กน้อยตามโครงสร้างหุ้นคนละคลาส ทำให้ตลาดสะท้อนความกังวลชุดเดียวกับ GOOGL เรื่อง CapEx/CFO=103.78% และ SBC/CFO=18.35%
 -
-5.
-Value Trap / Data Flags:
+(3) Devil's Advocate 3 ปี: ความเสี่ยง 3 ปีเหมือน GOOGL ทุกประการ คือความเสี่ยงที่ ROIIC จากงบลงทุนขนาดใหญ่จะต่ำกว่าต้นทุนเงินทุน ค่าเสื่อมราคากดดัน OpMargin=33.88% และ SBC/CFO=18.35% ยังคงกัดกินกระแสเงินสดของผู้ถือหุ้นต่อเนื่อง
 -
-ไม่มี RedFlags ในชุดข้อมูล
+(4) Falsifiers ที่ตรวจได้จริง:
 -
-Capital Allocation & Data Gap: สถานะ YELLOW จาก CapEx/CFO = 103.78% และ SBC/CFO = 18.35% เช่นเดียวกับ GOOGL และขาดข้อมูล ROIIC / การแยก Growth vs Maintenance CapEx | valuation_status = not_ready
-### สรุปการคัดกรองเบื้องต้น (Regime Summary)
+ใช้เกณฑ์เดียวกับ GOOGL: ดูการชะลอตัวของ CapEx/CFO จาก 103.78%, ความทนทานของ OpMargin=33.88%, ระดับหนี้ NetDebt/CFO=0.4x, และการควบคุม SBC/CFO=18.35%
 -
-Cash Compounders (GREEN): VRT และ AMAT มีกระแสเงินสดเป็นบวกและหนี้สุทธิติดลบ (โดย VRT คุณภาพการแปลงเงินสดดีที่สุดที่ 1.29x และ SBC ต่ำมาก ส่วน AMAT ต้องติดตาม Working Capital) | MU อยู่ในสถานะ GREEN ตามตัวเลขย้อนหลัง แต่ต้องระวัง Peak-Cycle Trap จาก OpMargin 82.94% และ FwdPE 3.43 อย่างสูงสุด
+(5) Value Trap / Data Flags:
 -
-Strategic Reinvestment (YELLOW): GOOGL และ GOOG ไม่ใช่ Leveraged CapEx เพราะ NetDebt/CFO = 0.40x และธุรกิจหลักยังแกร่ง (OpMargin 33.88%) แต่ Owner Earnings ระยะสั้นถูกจำกัดหนัก จาก CapEx/CFO = 103.78% และ SBC/CFO = 18.35% ต้องรอพิสูจน์ ROIIC ในงบการเงินรอบถัดไปก่อนประเมินมูลค่า
+Strategic Reinvestment vs. Trap Note: เป็น strategic_reinvestment ที่รอพิสูจน์ ROIIC ไม่ใช่ Leveraged CapEx
+-
+SBC Drag Flag: SBC/CFO=18.35% สูงมากสำหรับกรอบ Owner Earnings
+-
+Valuation Flag: valuation_status = not_ready
+-
+RedFlags จากระบบ: [] (ไม่มี)
