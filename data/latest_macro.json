@@ -1,55 +1,55 @@
 {
   "schema_version": "1.0",
-  "fetched_at_utc": "2026-12-30T23:01:24Z",
-  "market_asof_date": "2026-12-30",
+  "fetched_at_utc": "2026-12-31T23:01:13Z",
+  "market_asof_date": "2026-12-31",
   "coverage": {
     "symbols_ok": 13,
     "symbols_total": 13
   },
   "key_gauges": {
     "vix": {
-      "value": 16.82,
-      "asof_date": "2026-12-30",
-      "chg_1d": 8.17,
-      "chg_5d": -3.05,
-      "chg_20d": -12.67,
+      "value": 17.69,
+      "asof_date": "2026-12-31",
+      "chg_1d": 5.17,
+      "chg_5d": 12.82,
+      "chg_20d": -3.75,
       "unit": "pct",
       "status": "ok"
     },
     "us_3m_yield": {
-      "value": 4.303,
-      "asof_date": "2026-12-30",
-      "chg_1d": -2.2,
-      "chg_5d": -2.7,
-      "chg_20d": 9.6,
+      "value": 4.307,
+      "asof_date": "2026-12-31",
+      "chg_1d": 0.4,
+      "chg_5d": -2.8,
+      "chg_20d": 9.2,
       "unit": "bp",
       "status": "ok"
     },
     "us_10y_yield": {
-      "value": 5.056,
-      "asof_date": "2026-12-30",
-      "chg_1d": -0.8,
-      "chg_5d": 4.5,
-      "chg_20d": 0.2,
+      "value": 5.2,
+      "asof_date": "2026-12-31",
+      "chg_1d": 14.4,
+      "chg_5d": 17.2,
+      "chg_20d": 12.4,
       "unit": "bp",
       "status": "ok"
     },
-    "yield_curve_10y_3m_pct": 0.75,
+    "yield_curve_10y_3m_pct": 0.89,
     "dxy": {
-      "value": 106.96,
-      "asof_date": "2026-12-30",
-      "chg_1d": 0.14,
-      "chg_5d": 0.8,
-      "chg_20d": 2.14,
+      "value": 107.45,
+      "asof_date": "2026-12-31",
+      "chg_1d": 0.42,
+      "chg_5d": 1.01,
+      "chg_20d": 2.49,
       "unit": "pct",
       "status": "ok"
     }
   },
   "investor_regime": {
-    "regime": "neutral",
-    "regime_label_th": "🟡 โหมดเลือกตัวเล่น / รอดูทิศทาง (Selective / Neutral)",
-    "mentor_takeaway_th": "ตลาดไม่ได้ตื่นตระหนกทั้งกระดาน แต่เงินกำลังหมุนสลับกลุ่ม (Sector Rotation) ระหว่าง Tech กับกลุ่มป้องกันความเสี่ยง — คำสอนพี่เลี้ยง: เหมาะมากกับการค่อยๆ แกะงบ Top 3 โดยไม่ต้องรีบเคาะซื้อจนกว่าจะทำ Fair Value เสร็จ",
-    "score": 0
+    "regime": "risk_off",
+    "regime_label_th": "🔴 โหมดระมัดระวัง / หลบภัย (Risk-Off)",
+    "mentor_takeaway_th": "นักลงทุนกำลังลดความเสี่ยง (ความผันผวน VIX สูงขึ้น หรือเงินไหลหลบเข้าทองคำ/ดอลลาร์/พันธบัตร) — คำสอนพี่เลี้ยง: ช่วงนี้ 'หุ้นรวยปลอม' จะร่วงหนักสุด ให้ถือเงินสดรอดูและคัดเฉพาะหุ้น Green ที่งบเงินสดแกร่งเท่านั้น",
+    "score": -3
   },
   "central_banks": [
     {
@@ -57,64 +57,64 @@
       "name_th": "ธนาคารกลางสหรัฐฯ (Fed)",
       "proxy_symbol": "^TNX / ^IRX",
       "proxy_label": "US 10Y & 3M Treasury Yield (Market-Implied)",
-      "primary_value": 5.056,
+      "primary_value": 5.2,
       "primary_unit": "%",
-      "secondary_value": 4.303,
+      "secondary_value": 4.307,
       "secondary_label": "US 3M T-Bill",
-      "chg_5d": 4.5,
-      "chg_20d": 0.2,
+      "chg_5d": 17.2,
+      "chg_20d": 12.4,
       "chg_unit": "bp",
       "watch_signal_th": "จับตาบอนด์ยีลด์ 10 ปี (^TNX) และ 3 เดือน (^IRX) เพราะเป็นต้นทุนเงินของทั้งโลก",
       "how_it_affects_stocks_th": "ถ้ายีลด์พุ่งแรง = ต้นทุนกู้ยืมแพงขึ้น หุ้น Tech/Growth ที่หวังกำไรในอนาคตจะถูกกด P/E ลงทันที กลับกันถ้ายีลด์นิ่งหรือค่อยๆ ลง หุ้นคุณภาพดีที่มีกระแสเงินสดจริงจะฟื้นตัวได้ไว",
-      "current_reading_th": "ดอกเบี้ยระยะสั้น 3M อยู่ที่ 4.30% และ 10Y อยู่ที่ 5.06% (DXY 5 วัน +0.80%) — ตลาดอยู่ในโหมดรอดูท่าที Fed"
+      "current_reading_th": "บอนด์ยีลด์ 10 ปีสหรัฐฯ ดีดขึ้น +17 bps ใน 5 วัน (อยู่ที่ 5.20%) ตลาดกำลังกังวลว่า Fed อาจลดดอกเบี้ยช้าหรือตึงตัวนานขึ้น กดดันหุ้นเติบโตสูง"
     },
     {
       "code": "ECB",
       "name_th": "ธนาคารกลางยุโรป (ECB)",
       "proxy_symbol": "EURUSD=X",
       "proxy_label": "อัตราแลกเปลี่ยน EUR/USD (Market-Implied)",
-      "primary_value": 1.06,
+      "primary_value": 1.054,
       "primary_unit": "USD",
-      "secondary_value": 106.96,
+      "secondary_value": 107.45,
       "secondary_label": "Dollar Index (DXY)",
-      "chg_5d": -0.99,
-      "chg_20d": -2.59,
+      "chg_5d": -1.53,
+      "chg_20d": -2.94,
       "chg_unit": "pct",
       "watch_signal_th": "ดูค่าเงินยูโรเทียบดอลลาร์ (EUR/USD) เพื่อวัดส่วนต่างดอกเบี้ยสหรัฐฯ–ยุโรป",
       "how_it_affects_stocks_th": "บริษัทยักษ์ใหญ่ใน S&P 500 ขายของในยุโรปเยอะ หากยูโรอ่อนหนักเมื่อเทียบกับดอลลาร์ รายได้จากยุโรปเมื่อแปลงกลับเป็นดอลลาร์จะหดตัว (FX Headwind)",
-      "current_reading_th": "EUR/USD เคลื่อนไหวทรงตัวที่ 1.060 (5 วัน -0.99%, 20 วัน -2.59%) ยังไม่เกิดความต่างด้านดอกเบี้ยรุนแรง"
+      "current_reading_th": "เงินยูโรอ่อนค่าลง -1.53% ใน 5 วัน (อยู่ที่ 1.054) สะท้อนตลาดมอง ECB มีแนวโน้มผ่อนคลายกว่าหรือเศรษฐกิจยุโรปยังเปราะบางกว่าสหรัฐฯ"
     },
     {
       "code": "BOJ",
       "name_th": "ธนาคารกลางญี่ปุ่น (BOJ)",
       "proxy_symbol": "USDJPY=X",
       "proxy_label": "อัตราแลกเปลี่ยน USD/JPY (Yen Carry Proxy)",
-      "primary_value": 162.39,
+      "primary_value": 162.75,
       "primary_unit": "JPY",
       "secondary_value": null,
       "secondary_label": null,
-      "chg_5d": 0.43,
-      "chg_20d": 1.74,
+      "chg_5d": 0.71,
+      "chg_20d": 1.27,
       "chg_unit": "pct",
       "watch_signal_th": "จับตา USD/JPY — ตัววัดความเสี่ยง 'Yen Carry Trade' ที่เขย่าตลาดหุ้นโลกได้ในข้ามคืน",
       "how_it_affects_stocks_th": "กองทุนโลกชอบกู้เงินเยนดอกเบี้ยต่ำมาซื้อหุ้นสหรัฐฯ หาก BOJ ส่งสัญญาณขึ้นดอกเบี้ยจนเงินเยนแข็งค่าเร็ว (USD/JPY ร่วงแรง) กองทุนจะถูกบังคับขายหุ้นสหรัฐฯ เพื่อนำเงินไปคืนหนี้เยน",
-      "current_reading_th": "USD/JPY อยู่ที่ 162.39 (5 วัน +0.43%, 20 วัน +1.74%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
+      "current_reading_th": "USD/JPY อยู่ที่ 162.75 (5 วัน +0.71%, 20 วัน +1.27%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
     },
     {
       "code": "PBOC",
       "name_th": "ธนาคารกลางจีน (PBOC)",
       "proxy_symbol": "USDCNY=X",
       "proxy_label": "อัตราแลกเปลี่ยน USD/CNY (China Liquidity Proxy)",
-      "primary_value": 6.653,
+      "primary_value": 6.654,
       "primary_unit": "CNY",
       "secondary_value": null,
       "secondary_label": null,
-      "chg_5d": -0.78,
-      "chg_20d": -0.16,
+      "chg_5d": -0.76,
+      "chg_20d": -0.14,
       "chg_unit": "pct",
       "watch_signal_th": "ดูทิศทางเงินหยวน (USD/CNY) เพื่อประเมินแรงกระตุ้นเศรษฐกิจและกำลังซื้อของจีน",
       "how_it_affects_stocks_th": "นโยบายอัดฉีดสภาพคล่องของจีนส่งผลตรงต่อหุ้นสินค้าโภคภัณฑ์ (เช่น ทองแดง FCX), ชิป/ฮาร์ดแวร์ และแบรนด์สินค้าฟุ่มเฟือยสหรัฐฯ ที่มีฐานลูกค้าในเอเชีย",
-      "current_reading_th": "USD/CNY ย่อลง -0.78% (หยวนแข็งมาที่ 6.653) สัญญาณบวกต่อความเชื่อมั่นภาคอุตสาหกรรม วัสดุพื้นฐาน และตลาดเกิดใหม่"
+      "current_reading_th": "USD/CNY ย่อลง -0.76% (หยวนแข็งมาที่ 6.654) สัญญาณบวกต่อความเชื่อมั่นภาคอุตสาหกรรม วัสดุพื้นฐาน และตลาดเกิดใหม่"
     }
   ],
   "investor_trends": [
@@ -122,65 +122,65 @@
       "symbol": "SPY",
       "title_th": "S&P 500 (ตลาดหุ้นสหรัฐฯ ภาพรวม)",
       "mentor_note_th": "ตัวแทนเงินทุนสถาบันในหุ้นใหญ่ 500 บริษัท",
-      "value": 729.61,
-      "asof_date": "2026-12-30",
-      "chg_1d_pct": -0.9,
-      "chg_5d_pct": 0.12,
-      "chg_20d_pct": -0.96,
+      "value": 723.41,
+      "asof_date": "2026-12-31",
+      "chg_1d_pct": -0.85,
+      "chg_5d_pct": -1.5,
+      "chg_20d_pct": -1.77,
       "status": "ok"
     },
     {
       "symbol": "QQQ",
       "title_th": "Nasdaq 100 (หุ้น Tech & AI)",
       "mentor_note_th": "วัดความกล้าของนักลงทุนต่อหุ้นเติบโตและธีม AI",
-      "value": 669.63,
-      "asof_date": "2026-12-30",
-      "chg_1d_pct": -0.75,
-      "chg_5d_pct": 0.07,
-      "chg_20d_pct": 0.12,
+      "value": 662.52,
+      "asof_date": "2026-12-31",
+      "chg_1d_pct": -1.06,
+      "chg_5d_pct": -2.18,
+      "chg_20d_pct": -0.39,
       "status": "ok"
     },
     {
       "symbol": "IWM",
       "title_th": "Russell 2000 (หุ้นขนาดกลาง-เล็ก)",
       "mentor_note_th": "สะท้อนความเชื่อมั่นเศรษฐกิจในประเทศและต้นทุนดอกเบี้ย",
-      "value": 262.45,
-      "asof_date": "2026-12-30",
-      "chg_1d_pct": -1.55,
-      "chg_5d_pct": -1.18,
-      "chg_20d_pct": -4.36,
+      "value": 259.94,
+      "asof_date": "2026-12-31",
+      "chg_1d_pct": -0.96,
+      "chg_5d_pct": -2.56,
+      "chg_20d_pct": -5.77,
       "status": "ok"
     },
     {
       "symbol": "HYG",
       "title_th": "High-Yield Bond (หุ้นกู้ผลตอบแทนสูง)",
       "mentor_note_th": "สัญญาณเตือนล่วงหน้า: ถ้า HYG ร่วงแรง แปลว่าเจ้าหนี้เริ่มกลัวบริษัทหนี้ท่วมผิดนัดชำระ",
-      "value": 76.08,
-      "asof_date": "2026-12-30",
-      "chg_1d_pct": -0.26,
-      "chg_5d_pct": -0.05,
-      "chg_20d_pct": 0.34,
+      "value": 75.58,
+      "asof_date": "2026-12-31",
+      "chg_1d_pct": -0.66,
+      "chg_5d_pct": -0.81,
+      "chg_20d_pct": -0.43,
       "status": "ok"
     },
     {
       "symbol": "TLT",
       "title_th": "พันธบัตรรัฐบาลสหรัฐฯ 20 ปี+",
       "mentor_note_th": "ถ้า TLT พุ่งพร้อมหุ้นร่วง = เงินไหลหนีความเสี่ยงเข้าพันธบัตร (Safe Haven)",
-      "value": 79.17,
-      "asof_date": "2026-12-30",
-      "chg_1d_pct": -0.35,
-      "chg_5d_pct": -0.89,
-      "chg_20d_pct": -0.49,
+      "value": 77.79,
+      "asof_date": "2026-12-31",
+      "chg_1d_pct": -1.74,
+      "chg_5d_pct": -2.63,
+      "chg_20d_pct": -2.12,
       "status": "ok"
     },
     {
       "symbol": "GLD",
       "title_th": "ทองคำ (Gold ETF)",
       "mentor_note_th": "ตัววัดความกังวลเงินเฟ้อ ความเสี่ยงภูมิรัฐศาสตร์ และการลดค่าเงิน",
-      "value": 322.23,
-      "asof_date": "2026-12-30",
-      "chg_1d_pct": -0.62,
-      "chg_5d_pct": -2.26,
+      "value": 326.88,
+      "asof_date": "2026-12-31",
+      "chg_1d_pct": 1.44,
+      "chg_5d_pct": -1.34,
       "chg_20d_pct": -2.54,
       "status": "ok"
     }
@@ -190,40 +190,40 @@
       {
         "sector": "Energy",
         "sector_th": "พลังงาน",
-        "median_5d_pct": 2.1,
+        "median_5d_pct": 1.93,
         "triggered": 5
-      },
-      {
-        "sector": "Industrials",
-        "sector_th": "อุตสาหกรรม",
-        "median_5d_pct": 0.76,
-        "triggered": 24
       },
       {
         "sector": "Health Care",
         "sector_th": "การแพทย์และสุขภาพ",
-        "median_5d_pct": 0.7,
+        "median_5d_pct": -0.27,
         "triggered": 8
+      },
+      {
+        "sector": "Consumer Staples",
+        "sector_th": "สินค้าอุปโภคบริโภคจำเป็น",
+        "median_5d_pct": -0.42,
+        "triggered": 5
       }
     ],
     "weakest": [
       {
-        "sector": "Communication Services",
-        "sector_th": "การสื่อสารและสื่อ",
-        "median_5d_pct": -0.53,
-        "triggered": 9
+        "sector": "Real Estate",
+        "sector_th": "อสังหาริมทรัพย์",
+        "median_5d_pct": -2.24,
+        "triggered": 3
       },
       {
-        "sector": "Consumer Discretionary",
-        "sector_th": "สินค้าฟุ่มเฟือย",
-        "median_5d_pct": -0.43,
-        "triggered": 18
+        "sector": "Industrials",
+        "sector_th": "อุตสาหกรรม",
+        "median_5d_pct": -2.12,
+        "triggered": 25
       },
       {
-        "sector": "Utilities",
-        "sector_th": "สาธารณูปโภค",
-        "median_5d_pct": 0.08,
-        "triggered": 2
+        "sector": "Information Technology",
+        "sector_th": "เทคโนโลยีสารสนเทศ",
+        "median_5d_pct": -2.06,
+        "triggered": 45
       }
     ]
   },
