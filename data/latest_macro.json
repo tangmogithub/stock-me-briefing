@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "fetched_at_utc": "2026-12-31T23:01:13Z",
-  "market_asof_date": "2026-12-31",
+  "fetched_at_utc": "2027-01-01T23:01:19Z",
+  "market_asof_date": "2027-01-01",
   "coverage": {
     "symbols_ok": 13,
     "symbols_total": 13
@@ -36,11 +36,11 @@
     },
     "yield_curve_10y_3m_pct": 0.89,
     "dxy": {
-      "value": 107.45,
+      "value": 107.44,
       "asof_date": "2026-12-31",
-      "chg_1d": 0.42,
+      "chg_1d": 0.41,
       "chg_5d": 1.01,
-      "chg_20d": 2.49,
+      "chg_20d": 2.48,
       "unit": "pct",
       "status": "ok"
     }
@@ -75,30 +75,30 @@
       "proxy_label": "อัตราแลกเปลี่ยน EUR/USD (Market-Implied)",
       "primary_value": 1.054,
       "primary_unit": "USD",
-      "secondary_value": 107.45,
+      "secondary_value": 107.44,
       "secondary_label": "Dollar Index (DXY)",
-      "chg_5d": -1.53,
-      "chg_20d": -2.94,
+      "chg_5d": -1.22,
+      "chg_20d": -2.77,
       "chg_unit": "pct",
       "watch_signal_th": "ดูค่าเงินยูโรเทียบดอลลาร์ (EUR/USD) เพื่อวัดส่วนต่างดอกเบี้ยสหรัฐฯ–ยุโรป",
       "how_it_affects_stocks_th": "บริษัทยักษ์ใหญ่ใน S&P 500 ขายของในยุโรปเยอะ หากยูโรอ่อนหนักเมื่อเทียบกับดอลลาร์ รายได้จากยุโรปเมื่อแปลงกลับเป็นดอลลาร์จะหดตัว (FX Headwind)",
-      "current_reading_th": "เงินยูโรอ่อนค่าลง -1.53% ใน 5 วัน (อยู่ที่ 1.054) สะท้อนตลาดมอง ECB มีแนวโน้มผ่อนคลายกว่าหรือเศรษฐกิจยุโรปยังเปราะบางกว่าสหรัฐฯ"
+      "current_reading_th": "เงินยูโรอ่อนค่าลง -1.22% ใน 5 วัน (อยู่ที่ 1.054) สะท้อนตลาดมอง ECB มีแนวโน้มผ่อนคลายกว่าหรือเศรษฐกิจยุโรปยังเปราะบางกว่าสหรัฐฯ"
     },
     {
       "code": "BOJ",
       "name_th": "ธนาคารกลางญี่ปุ่น (BOJ)",
       "proxy_symbol": "USDJPY=X",
       "proxy_label": "อัตราแลกเปลี่ยน USD/JPY (Yen Carry Proxy)",
-      "primary_value": 162.75,
+      "primary_value": 162.55,
       "primary_unit": "JPY",
       "secondary_value": null,
       "secondary_label": null,
-      "chg_5d": 0.71,
-      "chg_20d": 1.27,
+      "chg_5d": 0.46,
+      "chg_20d": 1.23,
       "chg_unit": "pct",
       "watch_signal_th": "จับตา USD/JPY — ตัววัดความเสี่ยง 'Yen Carry Trade' ที่เขย่าตลาดหุ้นโลกได้ในข้ามคืน",
       "how_it_affects_stocks_th": "กองทุนโลกชอบกู้เงินเยนดอกเบี้ยต่ำมาซื้อหุ้นสหรัฐฯ หาก BOJ ส่งสัญญาณขึ้นดอกเบี้ยจนเงินเยนแข็งค่าเร็ว (USD/JPY ร่วงแรง) กองทุนจะถูกบังคับขายหุ้นสหรัฐฯ เพื่อนำเงินไปคืนหนี้เยน",
-      "current_reading_th": "USD/JPY อยู่ที่ 162.75 (5 วัน +0.71%, 20 วัน +1.27%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
+      "current_reading_th": "USD/JPY อยู่ที่ 162.55 (5 วัน +0.46%, 20 วัน +1.23%) — แรงกระแทกจาก Yen Carry Trade ยังอยู่ในระดับปกติ"
     },
     {
       "code": "PBOC",
@@ -110,7 +110,7 @@
       "secondary_value": null,
       "secondary_label": null,
       "chg_5d": -0.76,
-      "chg_20d": -0.14,
+      "chg_20d": -0.09,
       "chg_unit": "pct",
       "watch_signal_th": "ดูทิศทางเงินหยวน (USD/CNY) เพื่อประเมินแรงกระตุ้นเศรษฐกิจและกำลังซื้อของจีน",
       "how_it_affects_stocks_th": "นโยบายอัดฉีดสภาพคล่องของจีนส่งผลตรงต่อหุ้นสินค้าโภคภัณฑ์ (เช่น ทองแดง FCX), ชิป/ฮาร์ดแวร์ และแบรนด์สินค้าฟุ่มเฟือยสหรัฐฯ ที่มีฐานลูกค้าในเอเชีย",
@@ -202,21 +202,15 @@
       {
         "sector": "Consumer Staples",
         "sector_th": "สินค้าอุปโภคบริโภคจำเป็น",
-        "median_5d_pct": -0.42,
+        "median_5d_pct": -0.37,
         "triggered": 5
       }
     ],
     "weakest": [
       {
-        "sector": "Real Estate",
-        "sector_th": "อสังหาริมทรัพย์",
-        "median_5d_pct": -2.24,
-        "triggered": 3
-      },
-      {
         "sector": "Industrials",
         "sector_th": "อุตสาหกรรม",
-        "median_5d_pct": -2.12,
+        "median_5d_pct": -2.1,
         "triggered": 25
       },
       {
@@ -224,6 +218,12 @@
         "sector_th": "เทคโนโลยีสารสนเทศ",
         "median_5d_pct": -2.06,
         "triggered": 45
+      },
+      {
+        "sector": "Real Estate",
+        "sector_th": "อสังหาริมทรัพย์",
+        "median_5d_pct": -2.02,
+        "triggered": 3
       }
     ]
   },
